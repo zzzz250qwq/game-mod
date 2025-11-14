@@ -1,0 +1,5 @@
+<ThingDefs><List>
+	<ThingDef Type="Npc" Name="Npc_YGDragon"  Parent="NpcBase">
+		<BindModifier>modifier_yaoforcehuman</BindModifier>
+	</ThingDef>
+</List></ThingDefs>

@@ -1,0 +1,14 @@
+﻿<Esotericas><List>
+	<Esoterica Name="WJ_1">
+		<DisplayName>深渊符篆</DisplayName>
+		<Desc>一张神秘的符篆，隐隐约约可以看到这道符篆指向远方...</Desc>
+		<Hide>1</Hide>
+		<Element>None</Element>
+		<Type>None</Type>
+		<Difficulty>0</Difficulty>
+		<EffectDesc>获得地点信息：\n异界深渊</EffectDesc>
+		<Places>
+			<li>Place_WJ1</li>
+		</Places>
+	</Esoterica>
+</List></Esotericas>

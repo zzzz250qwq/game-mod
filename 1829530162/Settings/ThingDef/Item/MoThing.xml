@@ -1,0 +1,168 @@
+﻿<ThingDefs><List>
+	<ThingDef Type="Item" Name="WJMOSHEN_NormalAttack" Parent="NormalAttackBase">
+	<ThingName>魔神攻击</ThingName>
+	<Rate>12</Rate>		
+	<ElementKind>None</ElementKind>
+	<NotRandom>2</NotRandom>
+	<Item>		
+		<Equip>
+			<Damage>200</Damage>
+			<AttackSpeed>1</AttackSpeed>
+			<AttackRange>300</AttackRange>
+			<WeaponKind>Bow</WeaponKind>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.45" DescTags="震伤(严重)"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.45" DescTags="震伤(普通)"/>
+				<li PartKind="Flesh" Name="Cut3" Rate="0.35" DescTags="震伤(轻微)"/>
+				<li PartKind="Bone" Name="Fracture1" Rate="0.2" DescTags="骨裂"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="Atk" HitPoint="20" Bip="Bip_Lhand4"/>
+				<li Name="Atk2" HitPoint="9" Bip="Bip_Rhand4"/>
+			</AtkAnis>
+		</Equip>
+	</Item>
+	</ThingDef>
+	
+
+	<ThingDef Type="Item" Name="MOKUI_WeaponAxeRing" Parent="WeaponBase">
+	<ThingName>环</ThingName>
+	<TexPath>res\Sprs\object\object_weaponhuan01</TexPath>
+	<NotRandom>2</NotRandom>
+	<MaxStack>1</MaxStack>
+	<Desc>普遍使用的环装武器，也可以经过特殊手法炼制成魔傀套装之一的魔傀兵器。</Desc>
+	<Item Lable="Weapon">
+		<FabaoSuffix>环</FabaoSuffix>
+		<PhysicalLables>
+			<li>Sharp</li>
+		</PhysicalLables>
+		<Equip>
+			<Damage>8</Damage>
+			<AttackSpeed>2</AttackSpeed>
+			<AttackRange>1.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.1"/>
+				<li PartKind="Flesh" Name="Cut3" Rate="0.5"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.1"/>
+				<li PartKind="Bone" Name="Fracture2" Rate="0.1"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="kszdpugong1" HitPoint="13"/>
+				<li Name="kszdpugong2" HitPoint="11"/>
+				<li Name="kszdpugong3" HitPoint="25"/>
+				<li Name="kszdpugong4" HitPoint="15"/>
+			</AtkAnis>
+			<WeaponKind>Glove</WeaponKind>
+			<ModPath>Mod/Prop/Weapon/weapon_huan1</ModPath>
+		</Equip>
+	</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="GONGKUI_WeaponAxeRing" Parent="WeaponBase">
+	<ThingName>环</ThingName>
+	<TexPath>res\Sprs\object\object_weaponhuan01</TexPath>
+	<NotRandom>2</NotRandom>
+	<MaxStack>1</MaxStack>
+	<Desc>普遍使用的环装武器，可以当武器也可以当工傀专用的控制环。</Desc>
+	<Item Lable="Weapon">
+		<FabaoSuffix>环</FabaoSuffix>
+		<PhysicalLables>
+			<li>Sharp</li>
+		</PhysicalLables>
+		<Equip>
+			<Damage>8</Damage>
+			<AttackSpeed>2</AttackSpeed>
+			<AttackRange>1.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.1"/>
+				<li PartKind="Flesh" Name="Cut3" Rate="0.5"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.1"/>
+				<li PartKind="Bone" Name="Fracture2" Rate="0.1"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="kszdpugong1" HitPoint="13"/>
+				<li Name="kszdpugong2" HitPoint="11"/>
+				<li Name="kszdpugong3" HitPoint="25"/>
+				<li Name="kszdpugong4" HitPoint="15"/>
+			</AtkAnis>
+			<WeaponKind>Glove</WeaponKind>
+			<ModPath>Mod/Prop/Weapon/weapon_huan1</ModPath>
+		</Equip>
+	</Item>
+	</ThingDef>
+
+<!--
+	<ThingDef Type="Item" Name="MOSHENJIAN" Parent="WeaponBase">
+	<ThingName>魔神剑</ThingName>
+	<ModPath>SwordMod/MOSHENJIAN/sword_body.FBX</ModPath>
+	<Rate>12</Rate>
+	<Beauty>100</Beauty>
+	<NotRandom>2</NotRandom>
+	<KeepModelColor>1</KeepModelColor>
+	<MaxStack>1</MaxStack>
+	<Desc>传说中被封印在魔界最深处的魔剑，由于其怨气太大，几乎没有任何人能够使用。</Desc>
+	<Item Lable="Weapon">
+			<Equip>
+				<ModPath>SwordMod/MOSHENJIAN/sword_body.FBX</ModPath>
+			</Equip>
+	</Item>
+	</ThingDef>
+-->
+
+	<ThingDef Type="Item" Name="WJ_LingStone" Parent="RockBase">
+	<TexPath>Spr/Object/mohualingshi.png</TexPath>
+	<ThingName>魔化灵石</ThingName>	
+	<Desc>用魔气浸染大量灵石而成的魔化灵石，食用可以提升修为和参悟，由于其魔性较强，一段时间只能吃一颗，否则会身体会有抗性。</Desc>
+	<Rate>8</Rate>
+	<Beauty>10</Beauty>
+	<NoElementKind>1</NoElementKind>
+	<ElementKind>None</ElementKind>
+	<Item Lable="LingStone">
+		<PhysicalLables>
+			<li>Heavy1</li>
+			<li>Hard1</li>
+		</PhysicalLables>
+		<BeMaterial>
+				<NamePrefix>魔石</NamePrefix>
+				<CostMultiplier>1</CostMultiplier>
+				
+				<RateWhenBeMain>6</RateWhenBeMain>
+				<WorkSpeedCoefficientWhenBeMain>1.4</WorkSpeedCoefficientWhenBeMain>
+			
+				<BeautyWhenBeMain>8</BeautyWhenBeMain>
+				<ElementPowerWhenBeMain>0</ElementPowerWhenBeMain>
+		</BeMaterial>
+		<Elixir>
+			<Ling>2500</Ling>
+			<Script>GameMain:GetMod("WJGONG"):LingStone();</Script>
+			<Modifier>WJ_MoHuaLingShi</Modifier>
+		</Elixir>
+	</Item>
+	<Ling>
+		<AddionLing>0</AddionLing>
+		<AddionRadius>1</AddionRadius>
+		<AddionFailing>1</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0</Attenuation>
+		<Absorption>0</Absorption>
+		<Accommodate>0</Accommodate>
+	</Ling>
+	<Element>
+		<Kind>None</Kind>
+		<Value>0</Value>         
+		<Radius>1</Radius>
+		<Failing>0</Failing>
+		<FailRadius>0</FailRadius>
+	</Element>
+	
+	<Light>
+		<Value>30</Value>
+		<Failing>0.6</Failing>
+		<FailRadius>1</FailRadius>
+		<Radius>2</Radius>
+		<Color>358BA7FF</Color>
+	</Light>
+	</ThingDef>
+	
+</List></ThingDefs>

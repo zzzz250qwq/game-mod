@@ -1,0 +1,128 @@
+﻿<ThingDefs><List>
+	<ThingDef Type="Item" Name="Item_MiBao_TIANXIEJIAN" Parent="MiBaoBase">
+		<ThingName>天邪云剑</ThingName>
+		<TexPath>Spr\object\object_tianxiejian.png</TexPath>	
+		<FabaoTexPath>Spr\object\object_tianxiejian.png</FabaoTexPath>
+		<Desc>用上古邪神本命灵源制作而成，有毁天灭地之能。</Desc>
+		<Rate>26</Rate>
+		<ElementKind>None</ElementKind>
+		<Item Kind="Equipment">
+			<PhysicalLables>
+				<li>GreatThing_KnockD</li>
+				<li>GreatThing_KnockD</li>
+				<li>GreatThing_KnockD</li>
+				<li>GreatThing_KnockD</li>
+				<li>GreatThing_KnockD</li>
+				<li>GreatThing_KnockD</li>
+				<li>GreatThing_KnockD</li>
+				<li>GreatThing_KnockD</li>
+				<li>GreatThing_KnockD</li>
+				<li>GreatThing_KnockD</li>
+				<li>GreatThing_KnockD</li>
+				<li>GreatThing_Rot</li>
+				<li>GreatThing_Fly</li>
+				<li>GreatThing_LingD</li>
+                                <li>GreatThing_AttackD</li>
+                                <li>GreatThing_AttackD</li>
+                                <li>GreatThing_AttackD</li>
+                                <li>GreatThing_AttackD</li>
+                                <li>GreatThing_AttackD</li>
+                                <li>GreatThing_AttackD</li>
+                                <li>GreatThing_AttackD</li>
+                                <li>GreatThing_AttackD</li>
+                                <li>GreatThing_AttackD</li>
+                                <li>GreatThing_AttackD</li>
+                                <li>GreatThing_AttackD</li>
+                                <li>GreatThing_AttackD</li>
+                                <li>GreatThing_AttackD</li>
+                                <li>GreatThing_AttackD</li>
+                                <li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_KnockD</li>
+			</PhysicalLables>
+			<BeMade>
+				<CostItems>
+                                        <Item name = "Item_BingYuanShenSword" count = "1"/>
+					<Item name = "Item_XianMoSword" count = "1"/>
+                                        <Item name = "Item_FanMieSword" count = "1"/> 
+                                        <Item name = "Item_NingTuSword" count = "1"/> 
+                                        <Item name = "Item_QingMuSword" count = "1"/> 
+                                        <Item name = "Item_XuanYuanSword" count = "1"/> 
+ 
+				</CostItems> -->
+				<Quality>1000</Quality>
+			</BeMade> 
+			<Equip>
+				<ModPath>Mod/Prop/Weapon/weapon_jian11</ModPath> -->
+				<ModPath>Mod/Prop/Weapon/weapon_jian11</ModPath>
+<!-- 				<ToolModifier>Modifier_Item_MX_QingYuanJian</ToolModifier> -->
+			</Equip>
+			<Fabao>
+			    <ActiveCondition>
+				   <Condition eventid = "KillCount" des = "携带胚胎击杀10个生灵" needcount = "10" />
+				</ActiveCondition>
+				<SpecialAbility>
+				     <Ability Kind="HitCountCostSkill" nParam1="2"  sParam1="DamageSkill_4" Desc="【还气生朝】：每2次攻击会对目标敌人发动一次法术"/>
+                                     <Ability Kind="HitCountAddMirror" nParam1="6" nParam2="1" fParam1="9999" Desc="【承气分光剑】：每攻击6次，产生1道剑光分化，持续9999秒"/>			     
+                                     <Ability Kind="HitCountAddDamage" nParam1="5" sParam1="Body" sParam2="FivePoison" Desc="【穿云剑】：每5次攻击修行者本体，会穿透护盾造成额外伤害。"/>
+
+                                     <Ability Kind="HitSameFabaoAndEffect" nParam1="2" nParam2="1" Desc="【败灭剑】：每攻击同一个法宝2次，可使其失效，持续时间与其品阶有关。"/>
+
+                                     <Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="2" nParam1="2" Desc="【庚金剑】：与法宝拼斗时，造成3倍伤害。"/>
+	
+                                     <Ability Kind="AtkRateDamageAddp" fParam1="0.7" fParam2="54" nParam1="0" Desc="【狂血剑】：造成伤害时，有70%的几率造成30倍伤害。"/>
+
+                                     <Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="4" nParam1="1" Desc="【透体剑】：攻击敌方本体时，造成5倍伤害。"/>
+
+                                     <Ability Kind="HitAddRecovery" fParam1="1"  Desc="【翻涌剑】：造成伤害的100%会补充为法宝自身的灵气。"/>
+
+                                     <Ability Kind="AtkRateDamageAddp" fParam1="0.7" fParam2="5" nParam1="1" nParam2="1" Desc="【滔天残气剑】：攻击敌方本体时有70%几率额外造成目标当前灵气500%的附加伤害。"/>
+
+				     <Ability Kind="Sync_AddEquptData" sParam1="NpcFight_FabaoPowerAddP" fParam2="100" nParam1="1" Desc="【玄天剑气】：从根本上提高自身法宝威力加成10000%"/> 
+			     	     <Ability Kind="Sync_AddEquptData" sParam1="NpcFight_FabaoRepelResistanceAddV" fParam2="100" nParam1="1" Desc="【玄天剑御】：从根本上提高自身法宝抗击退10000"/>			    
+		     	 	     <Ability Kind="Sync_AddEquptData" sParam1="NpcFight_FabaoLingRecoverAddP" fParam2="100" nParam1="1" Desc="【玄天剑灵】：从根本上提高自身法宝灵气恢复10000%"/>
+                                     <Ability Kind="Sync_AddEquptData" sParam1="NpcFight_FabaoRepelDistanceAddV" fParam2="100" nParam1="1" Desc="【玄天剑毁】：从根本上提高自身法宝击退距离10000%"/>
+	
+ 
+ -->
+
+				</SpecialAbility>
+			</Fabao>
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+		</Element>
+	</ThingDef>
+
+	
+
+</List></ThingDefs>

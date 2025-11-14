@@ -1,0 +1,39 @@
+<ThingDefs><List>
+
+<ThingDef Type="Building" Name="jianxianmu" Parent="BuildingBase">
+	<ThingName>剑仙墓</ThingName>
+	<TexPath>Building\jianxianmu.png</TexPath>
+	<Desc>太古某剑仙喜好收藏飞剑，经勘探你找到了他衣冠冢的入口</Desc>
+	<TexScale>0.5</TexScale>
+	<ColliderKind>NoPass</ColliderKind>
+	<Collider>
+		<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+		<Data>
+		[0,1,1,1,0],
+		[1,1,1,1,1],
+		[1,1,2,1,1],
+		[1,1,4,1,1],
+		</Data>
+		<Offset>
+			<y>0</y>
+			<x>0</x>
+		</Offset>
+	</Collider>
+	<Building>
+		<MaxCount>1</MaxCount>
+		<BePackage>0</BePackage>
+		<BeMade>
+			<WorkToMake>300</WorkToMake>
+			<Quality>0</Quality>
+			<StuffCategories>
+				<Stuff name = "RockBlock"/>
+			</StuffCategories>
+			<CostStuffCount>300</CostStuffCount>
+		</BeMade>	
+	</Building>
+	<StoryBnts>
+		<li Name="探索" Desc="探索剑仙墓的剑仙遗产。" Story="Story_wajuejianxianmu" Cost="10" Icon="res/Sprs/ui/icon_hand" Appoint="3"/>
+	</StoryBnts>
+	</ThingDef>
+
+</List></ThingDefs>

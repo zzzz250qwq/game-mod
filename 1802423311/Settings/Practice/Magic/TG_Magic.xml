@@ -1,0 +1,15 @@
+﻿<Magics><List>
+
+
+	<Magic Name="TG_Magic_1">
+		<DisplayName>血魔降临</DisplayName>
+		<Desc>消耗十年寿命，短时间提高自身能力且恢复灵气值。</Desc>
+		<Icon>Spr\Ui\TG_a4.png</Icon>
+		<Param1>0</Param1><!--施法时间-->
+		<CostAge>10</CostAge>
+		<EnableFlag>FLAG_AbsorbGong_9</EnableFlag>
+		<CMD>AbsorbGong_9</CMD>
+	</Magic>
+	
+
+</List></Magics>

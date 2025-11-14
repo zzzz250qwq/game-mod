@@ -1,0 +1,27 @@
+﻿<FeatureDefs><List>
+		<Feature Name="WuGen" Type="Backstory">
+		<DisplayName>无道根者</DisplayName>
+		<Desc>此人身体中完全没有一点道根，这使得[IT]修炼任何功法都异常缓慢。但上天往往也会因此无视他的作为。</Desc>
+		<ModifierDef>
+			<BaseFive>-1,-1,-1,-1,-1</BaseFive>
+			<Properties>
+                                                <li Name="DeepPracticeSpeedSpecialCoefficient" AddP="-0.5"/>
+                                                <li Name="GodPenaltyAddV" AddV="-20"/>
+                                                </Properties>
+		</ModifierDef>
+	</Feature>
+
+		<Feature Name="HongMeng" Type="Backstory">
+		<DisplayName>鸿蒙传承</DisplayName>
+		<Desc>[IT]获取了天地鸿蒙之运的传承，身上肩负着庞大的使命，虽然太古鸿蒙诀威力很强，但是修炼的资源往往比其他人要多几十倍，[IT]的修仙之路遥遥无期，请努力培养。</Desc>
+		<ModifierDef>
+			<BaseFive>2,2,2,2,2</BaseFive>
+			<Properties>
+                                                <li Name="DeepPracticeSpeedSpecialCoefficient" AddP="3"/>
+			<li Name="MindStateBaseValue" AddV="30"/>
+                                                <li Name="GodPenaltyAddV" AddV="-20"/>
+                                                </Properties>
+		</ModifierDef>
+	</Feature>
+
+</List></FeatureDefs>

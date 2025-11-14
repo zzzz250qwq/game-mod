@@ -1,0 +1,86 @@
+﻿<ThingDefs>
+  <List>
+
+    <ThingDef Type="Item" Name="Item_YangSiS" Parent="ClothBase">
+      <TexPath>res\Sprs\object\object_ApieceOfCloth</TexPath>
+      <ThingName>天蚕丝</ThingName>
+      <Desc>灵气高度凝聚而成的结晶丝，拥有灵气，制作衣服可以有效阻隔灵气伤害。</Desc>
+      <MaxStack>500000</MaxStack>
+      <Beauty>666</Beauty>
+      <Rate>20</Rate>
+      <NoElementKind>1</NoElementKind>
+      <ElementKind>None</ElementKind>
+      <Item Lable="Cloth">
+        <NotRandom>1</NotRandom>
+        <FuelMultiplier>1</FuelMultiplier>
+        <BeMaterial>
+          <RateWhenBeMain>8</RateWhenBeMain>
+          <ClothesColorID>100</ClothesColorID>
+          <CostMultiplier>1</CostMultiplier>
+          <NamePrefix>★天★</NamePrefix>
+          <LingShieldWhenBeMain>0.1</LingShieldWhenBeMain>
+          <TemperatureMaxAddWhenBeMain>450</TemperatureMaxAddWhenBeMain>
+          <TemperatureMinAddWhenBeMain>-600</TemperatureMinAddWhenBeMain>
+          <ColorWhenBeMain>FFFFFFFF</ColorWhenBeMain>
+          <ColorWhenBeFloor>F9F9F9FF</ColorWhenBeFloor>
+          <MaxHitPointsPerNum>200</MaxHitPointsPerNum>
+          <LingNumberRate>0.7</LingNumberRate>
+          <BurningPointWhenBeMain>9999</BurningPointWhenBeMain>
+          <FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>
+          <BeautyWhenBeMain>150</BeautyWhenBeMain>
+          <WorktoMakeRate>1</WorktoMakeRate>
+          <WorktoBuildRate>1</WorktoBuildRate>
+        </BeMaterial>
+        <Rot>
+          <RotSpeed>0</RotSpeed>
+          <DaysToRotStart>0</DaysToRotStart>
+          <TempMin>0</TempMin>
+          <LingMax>0</LingMax>
+        </Rot>
+        <PhysicalLables>
+          <li>GreatThing_Ling</li>
+          <li>Light1</li>
+          <li>Soft2</li>
+        </PhysicalLables>
+        <BeMade>
+          <WorkToMake>200</WorkToMake>
+          <CostItems>
+            <Item name="Item_Cotton" count="40" />
+          </CostItems>
+        </BeMade>
+        <Prices>
+          <TalkType>5</TalkType>
+          <BaseCount>0</BaseCount>
+          <li PriceTag="School">
+            <BuyPrice Value="8" />
+            <SalePrice Value="5" />
+          </li>
+          <li PriceTag="Trade">
+            <BuyPrice Value="10" />
+            <SalePrice Value="6" />
+          </li>
+          <li PriceTag="Auction">
+            <BuyPrice Value="100" />
+            <SalePrice Value="0" />
+          </li>
+        </Prices>
+      </Item>
+      <Element>
+        <Kind>None</Kind>
+        <Value>0</Value>
+        <Radius>1</Radius>
+        <Failing>0</Failing>
+        <FailRadius>0</FailRadius>
+      </Element>
+      <Ling>
+        <AddionLing>0</AddionLing>
+        <AddionRadius>1</AddionRadius>
+        <AddionFailing>0</AddionFailing>
+        <AddionFailRadius>0</AddionFailRadius>
+        <Attenuation>0.03</Attenuation>
+        <Absorption>0.2</Absorption>
+        <Accommodate>0.65</Accommodate>
+      </Ling>
+    </ThingDef>
+  </List>
+</ThingDefs>

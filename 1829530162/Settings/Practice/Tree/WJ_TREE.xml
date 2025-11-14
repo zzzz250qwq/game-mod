@@ -1,0 +1,1208 @@
+﻿<SkillTree><List>	
+
+	<Node Name="WJ_A1" Gong="Gong_WJ">
+		<DisplayName>屠道魔启【一阶】</DisplayName>
+		<Esoterica>WJ_Esoterica_A1</Esoterica>
+		<Level>Qi</Level>
+		<Index>5</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Layers>
+			<li>WJ_A2</li>
+			<li>WJ_A3</li>
+		</Layers>
+		<PreUnit>
+		<!--	<li></li>-->
+		</PreUnit>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="WJ_A2" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A2</Esoterica>
+		<DisplayName>屠道魔启【二阶】</DisplayName>
+		<Level>None</Level>
+	</Node>
+
+	<Node Name="WJ_A3" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A3</Esoterica>
+		<DisplayName>屠道魔启【三阶】</DisplayName>
+		<Level>None</Level>
+	</Node>
+
+	<Node Name="WJ_A4" Gong="Gong_WJ">
+		<DisplayName>    魔染  【一阶】</DisplayName>
+		<Esoterica>WJ_Esoterica_A4</Esoterica>
+		<Level>Qi</Level>
+		<Index>1</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Layers>
+			<li>WJ_A5</li>
+			<li>WJ_A6</li>
+			<li>WJ_A7</li>
+			<li>WJ_A8</li>
+		</Layers>
+		<PreUnit>
+			<li>WJ_A1</li>
+		</PreUnit>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+
+	<Node Name="WJ_A5" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A5</Esoterica>
+		<DisplayName>    魔染  【二阶】</DisplayName>
+		<Level>None</Level>
+		<LingMax>2000</LingMax>
+	</Node>
+
+	<Node Name="WJ_A6" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A6</Esoterica>
+		<DisplayName>    魔染  【三阶】</DisplayName>
+		<Level>None</Level>
+		<LingMax>20000</LingMax>
+		<GoldLevel>9</GoldLevel>
+	</Node>
+
+	<Node Name="WJ_A7" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A7</Esoterica>
+		<DisplayName>    魔染  【四阶】</DisplayName>
+		<Level>None</Level>
+		<LingMax>250000</LingMax>
+		<GoldLevel>5</GoldLevel>
+	</Node>
+
+	<Node Name="WJ_A8" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A8</Esoterica>
+		<DisplayName>    魔染  【五阶】</DisplayName>
+		<Level>None</Level>
+		<LingMax>1000000</LingMax>
+		<GoldLevel>1</GoldLevel>
+	</Node>
+
+	<Node Name="WJ_Z1" Gong="Gong_WJ">
+		<Level>God2</Level>
+		<Index>9</Index>
+		<Line>1,0,0,2,0,0,0,0</Line>
+	</Node>
+
+	<Node Name="WJ_Z2" Gong="Gong_WJ">
+		<Level>Dan2</Level>
+		<Index>3</Index>
+		<Line>0,0,0,0,0,1,2,0</Line>
+	</Node>
+
+	<Node Name="WJ_Z3" Gong="Gong_WJ">
+		<Level>Dan2</Level>
+		<Index>7</Index>
+		<Line>0,0,0,0,0,0,2,1</Line>
+	</Node>
+
+	<Node Name="WJ_A9" Gong="Gong_WJ">
+		<DisplayName>  魔染-战  【一阶】</DisplayName>
+		<Esoterica>WJ_Esoterica_A9</Esoterica>
+		<Level>Dan2</Level>
+		<Index>4</Index>
+		<Line>0,0,0,0,1,1,0,1</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Layers>
+			<li>WJ_A10</li>
+			<li>WJ_A11</li>
+		</Layers>
+		<PreUnit>
+			<li>WJ_A6</li>
+		</PreUnit>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>20000</LingMax>
+		<GoldLevel>5</GoldLevel>
+	</Node>
+
+	<Node Name="WJ_A10" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A10</Esoterica>
+		<DisplayName>  魔染-战  【二阶】</DisplayName>
+		<Level>None</Level>
+		<LingMax>250000</LingMax>
+		<GoldLevel>3</GoldLevel>
+	</Node>
+
+	<Node Name="WJ_A11" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A11</Esoterica>
+		<DisplayName>  魔染-战  【三阶】</DisplayName>
+		<Level>None</Level>
+		<LingMax>1000000</LingMax>
+		<GoldLevel>1</GoldLevel>
+	</Node>
+
+	<Node Name="WJ_A12" Gong="Gong_WJ">
+		<DisplayName>  魔染-法  【一阶】</DisplayName>
+		<Esoterica>WJ_Esoterica_A12</Esoterica>
+		<Level>Dan2</Level>
+		<Index>5</Index>
+		<Line>0,0,0,0,1,1,2,1</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Layers>
+			<li>WJ_A13</li>
+			<li>WJ_A14</li>
+		</Layers>
+		<PreUnit>
+			<li>WJ_A6</li>
+		</PreUnit>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>20000</LingMax>
+		<GoldLevel>5</GoldLevel>
+	</Node>
+
+	<Node Name="WJ_A13" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A13</Esoterica>
+		<DisplayName>  魔染-法  【二阶】</DisplayName>
+		<Level>None</Level>
+		<LingMax>250000</LingMax>
+		<GoldLevel>3</GoldLevel>
+	</Node>
+
+	<Node Name="WJ_A14" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A14</Esoterica>
+		<DisplayName>  魔染-法  【三阶】</DisplayName>
+		<Level>None</Level>
+		<LingMax>1000000</LingMax>
+		<GoldLevel>1</GoldLevel>
+	</Node>
+
+	<Node Name="WJ_A15" Gong="Gong_WJ">
+		<DisplayName>  魔染-护  【一阶】</DisplayName>
+		<Esoterica>WJ_Esoterica_A15</Esoterica>
+		<Level>Dan2</Level>
+		<Index>6</Index>
+		<Line>0,0,0,0,1,1,0,1</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Layers>
+			<li>WJ_A16</li>
+			<li>WJ_A17</li>
+		</Layers>
+		<PreUnit>
+			<li>WJ_A6</li>
+		</PreUnit>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>20000</LingMax>
+		<GoldLevel>5</GoldLevel>
+	</Node>
+
+	<Node Name="WJ_A16" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A16</Esoterica>
+		<DisplayName>  魔染-护  【二阶】</DisplayName>
+		<Level>None</Level>
+		<LingMax>250000</LingMax>
+		<GoldLevel>3</GoldLevel>
+	</Node>
+
+	<Node Name="WJ_A17" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A17</Esoterica>
+		<DisplayName>  魔染-护  【三阶】</DisplayName>
+		<Level>None</Level>
+		<LingMax>1000000</LingMax>
+		<GoldLevel>1</GoldLevel>
+	</Node>
+
+	<Node Name="WJ_A18" Gong="Gong_WJ">
+		<DisplayName>魔神降临【极】</DisplayName>
+		<Esoterica>WJ_Esoterica_A18</Esoterica>
+		<Level>God2</Level>
+		<Index>2</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>10,10,10,10,10</FiveBase>
+		<Layers>
+			<li>WJ_A92</li>
+		</Layers>
+		<PreUnit>
+			<li>WJ_A8</li>
+		</PreUnit>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>10000000</LingMax>
+		<GoldLevel>1</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="WJ_A19" Gong="Gong_WJ">
+		<DisplayName>染魔锋芒【一阶】</DisplayName>
+		<Esoterica>WJ_Esoterica_A19</Esoterica>
+		<Level>Dan2</Level>
+		<Index>11</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>5,5,5,5,5</FiveBase>
+		<Layers>
+			<li>WJ_A20</li>
+			<li>WJ_A21</li>
+			<li>WJ_A111</li>
+		</Layers>
+		<PreUnit>
+			<li>WJ_A6</li>
+		</PreUnit>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>0</LingMax>
+		<GoldLevel>0</GoldLevel>
+		<GodCount>0</GodCount>
+	</Node>
+
+	<Node Name="WJ_A20" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A20</Esoterica>
+		<DisplayName>染魔利刃【二阶】</DisplayName>
+		<Level>None</Level>
+		<LingMax>250000</LingMax>
+		<GoldLevel>3</GoldLevel>
+	</Node>
+
+	<Node Name="WJ_A21" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A21</Esoterica>
+		<DisplayName>染魔夺命【三阶】</DisplayName>
+		<Level>None</Level>
+		<LingMax>1000000</LingMax>
+		<GoldLevel>1</GoldLevel>
+	</Node>
+
+	<Node Name="WJ_A111" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A34</Esoterica>
+		<DisplayName>天魔乱舞【四阶】</DisplayName>
+		<Level>None</Level>
+		<LingMax>5000000</LingMax>
+		<GoldLevel>1</GoldLevel>
+	</Node>
+
+	<Node Name="WJ_A22" Gong="Gong_WJ">
+		<DisplayName>魔胎护盾【一阶】</DisplayName>
+		<Esoterica>WJ_Esoterica_A22</Esoterica>
+		<Level>Dan1</Level>
+		<Index>11</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<FiveBase>0,0,0,0,0</FiveBase>
+		<Layers>
+			<li>WJ_A23</li>
+			<li>WJ_A24</li>
+		</Layers>
+		<PreUnit>
+			<li>WJ_A5</li>
+			<li>WJ_A45</li>
+		</PreUnit>
+		<Skills>
+			<!--<li Name="" Level="1"/>-->
+		</Skills>
+		<LingMax>100000</LingMax>
+		<GoldLevel>5</GoldLevel>
+	</Node>
+
+	<Node Name="WJ_A23" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A23</Esoterica>
+		<DisplayName>魔婴附体【二阶】</DisplayName>
+		<Level>None</Level>
+		<LingMax>250000</LingMax>
+		<GoldLevel>3</GoldLevel>
+	</Node>
+
+	<Node Name="WJ_A24" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A24</Esoterica>
+		<DisplayName>魔神护体【三阶】</DisplayName>
+		<Level>None</Level>
+		<LingMax>1000000</LingMax>
+		<GoldLevel>1</GoldLevel>
+	</Node>
+
+
+
+
+	<Node Name="WJ_A27" Gong="Gong_WJ">
+		<DisplayName>  命消魂  【一阶】</DisplayName>
+		<Esoterica>WJ_Esoterica_A27</Esoterica>
+		<Level>God</Level>
+		<Index>11</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<Layers>
+			<li>WJ_A28</li>
+			<li>WJ_A29</li>
+			<li>WJ_A30</li>
+			<li>WJ_A31</li>
+		</Layers>
+		<PreUnit>
+			<li>WJ_A4</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A28" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A28</Esoterica>
+		<DisplayName>  命消魂  【二阶】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A5</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A29" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A29</Esoterica>
+		<DisplayName>  命消魂  【三阶】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A6</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A30" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A30</Esoterica>
+		<DisplayName>  命消魂  【四阶】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A7</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A31" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A31</Esoterica>
+		<DisplayName>  命消魂  【战极】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A8</li>
+		</PreUnit>
+	</Node>
+
+
+	<Node Name="WJ_A35" Gong="Gong_WJ">
+		<DisplayName>    五极  【神识】</DisplayName>
+		<Esoterica>WJ_Esoterica_A35</Esoterica>
+		<Level>Dan1</Level>
+		<Index>3</Index>
+		<Line>0,0,0,0,1,1,0,0</Line>
+		<Layers>
+			<li>WJ_A40</li>
+		</Layers>
+		<PreUnit>
+			<li>WJ_A2</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A36" Gong="Gong_WJ">
+		<DisplayName>    五极  【根骨】</DisplayName>
+		<Esoterica>WJ_Esoterica_A36</Esoterica>
+		<Level>Dan1</Level>
+		<Index>4</Index>
+		<Line>0,0,0,0,1,1,2,1</Line>
+		<Layers>
+			<li>WJ_A41</li>
+		</Layers>
+		<PreUnit>
+			<li>WJ_A2</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A37" Gong="Gong_WJ">
+		<DisplayName>    五极  【魅力】</DisplayName>
+		<Esoterica>WJ_Esoterica_A37</Esoterica>
+		<Level>Dan1</Level>
+		<Index>5</Index>
+		<Line>0,0,0,0,1,1,2,1</Line>
+		<Layers>
+			<li>WJ_A42</li>
+		</Layers>
+		<PreUnit>
+			<li>WJ_A2</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A38" Gong="Gong_WJ">
+		<DisplayName>    五极  【悟性】</DisplayName>
+		<Esoterica>WJ_Esoterica_A38</Esoterica>
+		<Level>Dan1</Level>
+		<Index>6</Index>
+		<Line>0,0,0,0,1,1,2,1</Line>
+		<Layers>
+			<li>WJ_A43</li>
+		</Layers>
+		<PreUnit>
+			<li>WJ_A2</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A39" Gong="Gong_WJ">
+		<DisplayName>    五极  【机缘】</DisplayName>
+		<Esoterica>WJ_Esoterica_A39</Esoterica>
+		<Level>Dan1</Level>
+		<Index>7</Index>
+		<Line>0,0,0,0,1,0,0,1</Line>
+		<Layers>
+			<li>WJ_A44</li>
+		</Layers>
+		<PreUnit>
+			<li>WJ_A2</li>
+		</PreUnit>
+	</Node>
+
+
+	<Node Name="WJ_A40" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A40</Esoterica>
+		<DisplayName>    无极  【神识】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A3</li>
+			<li>WJ_A35</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A41" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A41</Esoterica>
+		<DisplayName>    无极  【根骨】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A3</li>
+			<li>WJ_A36</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A42" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A42</Esoterica>
+		<DisplayName>    无极  【魅力】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A3</li>
+			<li>WJ_A37</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A43" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A43</Esoterica>
+		<DisplayName>    无极  【悟性】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A3</li>
+			<li>WJ_A38</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A44" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A44</Esoterica>
+		<DisplayName>    无极  【机缘】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A3</li>
+			<li>WJ_A39</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A45" Gong="Gong_WJ">
+		<DisplayName>五维无极【一阶】</DisplayName>
+		<Esoterica>WJ_Esoterica_A45</Esoterica>
+		<Level>Dan1</Level>
+		<Index>9</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<Layers>
+			<li>WJ_A46</li>
+			<li>WJ_A47</li>
+			<li>WJ_A48</li>
+			<li>WJ_A49</li>
+		</Layers>
+		<PreUnit>
+			<li>WJ_A35</li>
+			<li>WJ_A36</li>
+			<li>WJ_A37</li>
+			<li>WJ_A38</li>
+			<li>WJ_A39</li>
+			<li>WJ_A53</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A46" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A46</Esoterica>
+		<DisplayName>五维无极【二阶】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A5</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A47" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A47</Esoterica>
+		<DisplayName>五维无极【三阶】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A6</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A48" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A48</Esoterica>
+		<DisplayName>五维无极【四阶】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A7</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A49" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A49</Esoterica>
+		<DisplayName>五维无极【五阶】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A8</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A51" Gong="Gong_WJ">
+		<DisplayName>寿元鼎炉【一阶】</DisplayName>
+		<Esoterica>WJ_Esoterica_A51</Esoterica>
+		<Level>Qi</Level>
+		<Index>11</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<Layers>
+			<li>WJ_A52</li>
+			<li>WJ_A71</li>
+			<li>WJ_A72</li>
+		</Layers>
+		<PreUnit>
+			<li>WJ_A1</li>
+			<li>WJ_A4</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A52" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A52</Esoterica>
+		<DisplayName>寿元鼎炉【二阶】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A5</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_Z6" Gong="Gong_WJ">
+		<Level>Qi</Level>
+		<Index>10</Index>
+		<Line>0,1,0,2,0,0,0,0</Line>
+	</Node>
+
+	<Node Name="WJ_Z7" Gong="Gong_WJ">
+		<Level>God</Level>
+		<Index>10</Index>
+		<Line>0,2,0,1,0,0,0,0</Line>
+	</Node>
+
+	<Node Name="WJ_A53" Gong="Gong_WJ">
+		<DisplayName>修为无极【一阶】</DisplayName>
+		<Esoterica>WJ_Esoterica_A53</Esoterica>
+		<Level>Qi</Level>
+		<Index>9</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<Layers>
+			<li>WJ_A54</li>
+			<li>WJ_A55</li>
+			<li>WJ_A56</li>
+			<li>WJ_A57</li>
+		</Layers>
+		<PreUnit>
+			<li>WJ_A51</li>
+			<li>WJ_A1</li>
+			<li>WJ_A4</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A54" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A54</Esoterica>
+		<DisplayName>修为无极【二阶】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A5</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A55" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A55</Esoterica>
+		<DisplayName>修为无极【三阶】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A6</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A56" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A56</Esoterica>
+		<DisplayName>修为无极【四阶】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A7</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A57" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A57</Esoterica>
+		<DisplayName>修为无极【五阶】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A8</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A59" Gong="Gong_WJ">
+		<DisplayName>金丹无极【一阶】</DisplayName>
+		<Esoterica>WJ_Esoterica_A59</Esoterica>
+		<Level>Dan2</Level>
+		<Index>9</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<Layers>
+			<li>WJ_A60</li>
+			<li>WJ_A61</li>
+			<li>WJ_A62</li>
+			<li>WJ_A63</li>
+		</Layers>
+		<PreUnit>
+			<li>WJ_A3</li>
+			<li>WJ_A6</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A60" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A60</Esoterica>
+		<DisplayName>金丹无极【二阶】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A6</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A61" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A61</Esoterica>
+		<DisplayName>金丹无极【三阶】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A7</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A62" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A62</Esoterica>
+		<DisplayName>金丹无极【四阶】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A7</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A63" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A63</Esoterica>
+		<DisplayName>金丹无极【五阶】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A8</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A65" Gong="Gong_WJ">
+		<DisplayName>寿命无极【一阶】</DisplayName>
+		<Esoterica>WJ_Esoterica_A65</Esoterica>
+		<Level>God</Level>
+		<Index>9</Index>
+		<Line>0,0,0,0,1,0,1,0</Line>
+		<Layers>
+			<li>WJ_A66</li>
+			<li>WJ_A67</li>
+			<li>WJ_A68</li>
+			<li>WJ_A69</li>
+		</Layers>
+		<PreUnit>
+			<li>WJ_A2</li>
+			<li>WJ_A5</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A66" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A66</Esoterica>
+		<DisplayName>寿命无极【二阶】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A5</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A67" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A67</Esoterica>
+		<DisplayName>寿命无极【三阶】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A6</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A68" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A68</Esoterica>
+		<DisplayName>寿命无极【四阶】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A7</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A69" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A69</Esoterica>
+		<DisplayName>寿命无极【五阶】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A8</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A71" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A71</Esoterica>
+		<DisplayName>炉鼎无极【三阶】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A6</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A72" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A72</Esoterica>
+		<DisplayName>炉鼎无极【四阶】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A7</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_Z4" Gong="Gong_WJ">
+		<Level>God</Level>
+		<Index>4</Index>
+		<Line>0,0,0,0,0,1,0,1</Line>
+	</Node>
+
+	<Node Name="WJ_Z5" Gong="Gong_WJ">
+		<Level>God</Level>
+		<Index>6</Index>
+		<Line>0,0,0,0,0,1,0,1</Line>
+	</Node>
+
+	<Node Name="WJ_Z8" Gong="Gong_WJ">
+		<Level>Dan1</Level>
+		<Index>10</Index>
+		<Line>0,2,0,1,0,0,0,0</Line>
+	</Node>
+
+	<Node Name="WJ_Z9" Gong="Gong_WJ">
+		<Level>Dan2</Level>
+		<Index>10</Index>
+		<Line>0,2,0,1,0,0,0,0</Line>
+	</Node>
+
+	<Node Name="WJ_A74" Gong="Gong_WJ">
+		<DisplayName>御器之极【一阶】</DisplayName>
+		<Esoterica>WJ_Esoterica_A74</Esoterica>
+		<Level>God</Level>
+		<Index>3</Index>
+		<Line>0,0,0,0,1,1,0,0</Line>
+		<Layers>
+			<li>WJ_A77</li>
+			<li>WJ_A80</li>
+			<li>WJ_A83</li>
+		</Layers>
+		<PreUnit>
+			<li>WJ_A7</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A75" Gong="Gong_WJ">
+		<DisplayName>术法之极【一阶】</DisplayName>
+		<Esoterica>WJ_Esoterica_A75</Esoterica>
+		<Level>God</Level>
+		<Index>5</Index>
+		<Line>0,0,0,0,1,1,2,1</Line>
+		<Layers>
+			<li>WJ_A78</li>
+			<li>WJ_A81</li>
+			<li>WJ_A84</li>
+		</Layers>
+		<PreUnit>
+			<li>WJ_A7</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A76" Gong="Gong_WJ">
+		<DisplayName>护体之极【一阶】</DisplayName>
+		<Esoterica>WJ_Esoterica_A76</Esoterica>
+		<Level>God</Level>
+		<Index>7</Index>
+		<Line>0,0,0,0,1,0,0,1</Line>
+		<Layers>
+			<li>WJ_A79</li>
+			<li>WJ_A82</li>
+			<li>WJ_A85</li>
+		</Layers>
+		<PreUnit>
+			<li>WJ_A7</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A77" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A77</Esoterica>
+		<DisplayName>御器之极【二阶】</DisplayName>
+		<Level>None</Level>
+	</Node>
+
+	<Node Name="WJ_A78" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A78</Esoterica>
+		<DisplayName>术法之极【二阶】</DisplayName>
+		<Level>None</Level>
+	</Node>
+
+	<Node Name="WJ_A79" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A79</Esoterica>
+		<DisplayName>护体之极【二阶】</DisplayName>
+		<Level>None</Level>
+	</Node>
+
+	<Node Name="WJ_A80" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A80</Esoterica>
+		<DisplayName>御器之极【三阶】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A8</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A81" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A81</Esoterica>
+		<DisplayName>术法之极【三阶】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A8</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A82" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A82</Esoterica>
+		<DisplayName>护体之极【三阶】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A8</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A83" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A83</Esoterica>
+		<DisplayName>御器无极【四阶】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A18</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A84" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A84</Esoterica>
+		<DisplayName>术法无极【四阶】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A18</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A85" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A85</Esoterica>
+		<DisplayName>护体无极【四阶】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A18</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A86" Gong="Gong_WJ">
+		<DisplayName>魔·极限  【极】</DisplayName>
+		<Esoterica>WJ_Esoterica_A86</Esoterica>
+		<Level>God2</Level>
+		<Index>5</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<PreUnit>
+			<li>WJ_A77</li>
+			<li>WJ_A78</li>
+			<li>WJ_A79</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A87" Gong="Gong_WJ">
+		<DisplayName>无极炼魂【一阶】</DisplayName>
+		<Esoterica>WJ_Esoterica_A87</Esoterica>
+		<Level>Dan1</Level>
+		<Index>1</Index>
+		<Line>0,0,0,0,1,0,2,0</Line>
+		<Layers>
+			<li>WJ_A88</li>
+			<li>WJ_A89</li>
+			<li>WJ_A90</li>
+		</Layers>
+		<PreUnit>
+			<li>WJ_A2</li>
+			<li>WJ_A5</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A88" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A88</Esoterica>
+		<DisplayName>无极炼魂【二阶】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A3</li>
+			<li>WJ_A6</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A89" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A89</Esoterica>
+		<DisplayName>无极炼魂【三阶】</DisplayName>
+		<Level>None</Level>
+	</Node>
+
+	<Node Name="WJ_A90" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A90</Esoterica>
+		<DisplayName>   无极·魂   【极】</DisplayName>
+		<Level>None</Level>
+	</Node>
+
+	<Node Name="WJ_A50" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A50</Esoterica>
+		<DisplayName>五维无极【极】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A49</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A73" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A73</Esoterica>
+		<DisplayName>炉鼎无极【极】</DisplayName>
+		<Level>God2</Level>
+		<Index>8</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<Layers>
+			<li>WJ_A58</li>
+			<li>WJ_A50</li>
+			<li>WJ_A64</li>
+			<li>WJ_A70</li>
+		</Layers>
+		<PreUnit>
+			<li>WJ_A72</li>
+			<li>WJ_A18</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A58" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A58</Esoterica>
+		<DisplayName>修为无极【极】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A57</li>
+		</PreUnit>
+	</Node>
+	<Node Name="WJ_A64" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A64</Esoterica>
+		<DisplayName>金丹无极【极】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A63</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A70" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A70</Esoterica>
+		<DisplayName>寿命无极【极】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A69</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A92" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A92</Esoterica>
+		<DisplayName>不死不灭【极】</DisplayName>
+		<Level>None</Level>
+		<PreUnit>
+			<li>WJ_A70</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A93" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A93</Esoterica>
+		<DisplayName>无极魔傀【一阶】</DisplayName>
+		<Level>Dan2</Level>
+		<Index>1</Index>
+		<Line>0,0,0,0,1,1,2,1</Line>
+		<Layers>
+			<li>WJ_A94</li>
+			<li>WJ_A95</li>
+			<li>WJ_A96</li>
+			<li>WJ_A97</li>
+		</Layers>
+		<PreUnit>
+			<li>WJ_A87</li>
+			<li>WJ_A6</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A94" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A94</Esoterica>
+		<DisplayName>无极魔傀【二阶】</DisplayName>
+		<Level>None</Level>
+	</Node>
+
+	<Node Name="WJ_A95" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A95</Esoterica>
+		<DisplayName>无极魔傀【三阶】</DisplayName>
+		<Level>None</Level>
+	</Node>
+
+	<Node Name="WJ_A96" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A96</Esoterica>
+		<DisplayName>无极魔傀【四阶】</DisplayName>
+		<Level>None</Level>
+	</Node>
+
+	<Node Name="WJ_A97" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A97</Esoterica>
+		<DisplayName>无极魔傀【五阶】</DisplayName>
+		<Level>None</Level>
+	</Node>
+
+	<Node Name="WJ_A98" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A98</Esoterica>
+		<DisplayName>魔傀升阶【一阶】</DisplayName>
+		<Level>God</Level>
+		<Index>0</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<Layers>
+			<li>WJ_A101</li>
+			<li>WJ_A102</li>
+			<li>WJ_A103</li>
+		</Layers>
+		<PreUnit>
+			<li>WJ_A93</li>
+			<li>WJ_A7</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A101" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A101</Esoterica>
+		<DisplayName>魔傀升阶【二阶】</DisplayName>
+		<Level>None</Level>
+	</Node>
+
+	<Node Name="WJ_A102" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A102</Esoterica>
+		<DisplayName>魔傀升阶【三阶】</DisplayName>
+		<Level>None</Level>
+	</Node>
+
+	<Node Name="WJ_A103" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A103</Esoterica>
+		<DisplayName>魔傀升阶【四阶】</DisplayName>
+		<Level>None</Level>
+	</Node>
+
+	<Node Name="WJ_A99" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A99</Esoterica>
+		<DisplayName>魔傀升星【一阶】</DisplayName>
+		<Level>God</Level>
+		<Index>1</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<Layers>
+			<li>WJ_A104</li>
+			<li>WJ_A105</li>
+			<li>WJ_A106</li>
+			<li>WJ_A107</li>
+		</Layers>
+		<PreUnit>
+			<li>WJ_A93</li>
+			<li>WJ_A7</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A104" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A104</Esoterica>
+		<DisplayName>魔傀升星【二阶】</DisplayName>
+		<Level>None</Level>
+	</Node>
+
+	<Node Name="WJ_A105" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A105</Esoterica>
+		<DisplayName>魔傀升星【三阶】</DisplayName>
+		<Level>None</Level>
+	</Node>
+
+	<Node Name="WJ_A106" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A106</Esoterica>
+		<DisplayName>魔傀升星【四阶】</DisplayName>
+		<Level>None</Level>
+	</Node>
+
+	<Node Name="WJ_A107" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A107</Esoterica>
+		<DisplayName>魔傀升星【五阶】</DisplayName>
+		<Level>None</Level>
+	</Node>
+
+	<Node Name="WJ_A100" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A100</Esoterica>
+		<DisplayName>魔傀特技【一阶】</DisplayName>
+		<Level>God</Level>
+		<Index>2</Index>
+		<Line>0,0,0,0,0,0,0,0</Line>
+		<Layers>
+			<li>WJ_A108</li>
+			<li>WJ_A109</li>
+			<li>WJ_A110</li>
+		</Layers>
+		<PreUnit>
+			<li>WJ_A93</li>
+			<li>WJ_A7</li>
+		</PreUnit>
+	</Node>
+
+	<Node Name="WJ_A108" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A108</Esoterica>
+		<DisplayName>魔傀特技【二阶】</DisplayName>
+		<Level>None</Level>
+	</Node>
+
+	<Node Name="WJ_A109" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A109</Esoterica>
+		<DisplayName>魔傀特技【三阶】</DisplayName>
+		<Level>None</Level>
+	</Node>
+
+
+	<Node Name="WJ_A110" Gong="Gong_WJ">
+		<Esoterica>WJ_Esoterica_A110</Esoterica>
+		<DisplayName>魔傀特技【四阶】</DisplayName>
+		<Level>None</Level>
+	</Node>
+
+	<Node Name="WJ_Z10" Gong="Gong_WJ">
+		<Level>Dan2</Level>
+		<Index>0</Index>
+		<Line>0,0,0,0,0,1,2,0</Line>
+	</Node>
+
+	<Node Name="WJ_Z11" Gong="Gong_WJ">
+		<Level>Dan2</Level>
+		<Index>2</Index>
+		<Line>0,0,0,0,0,0,2,1</Line>
+	</Node>
+
+</List></SkillTree> 

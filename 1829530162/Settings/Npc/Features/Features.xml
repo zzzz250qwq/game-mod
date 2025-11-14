@@ -1,0 +1,23 @@
+﻿<FeatureDefs><List>
+
+
+		<Feature Name="MoShen" Type="Backstory">
+		<DisplayName>魔神传承</DisplayName>
+		<Desc>来自于魔界掌控者魔神的顶级传承，由于此传承需要炼化极其多的祭品才能真正成就，故修炼之路十分艰难。</Desc>
+		<ModifierDef>
+			<BaseFive>2,2,2,2,2</BaseFive>
+			<Skills>
+				<li Name="Fight" Level="5"/>
+				<li Name="Qi" Level="5"/>
+				<li Name="Fabao" Level="10"/>
+				<li Name="FightSkill" Level="10"/>
+				<li Name="Barrier" Level="10"/>
+			</Skills>
+			<Properties>
+				<li Name="SpeedOfMindStateCoefficient" AddP="1"/>
+				<li Name="GodPenaltyAddV" AddV="10"/>
+                                                </Properties>
+		</ModifierDef>
+	</Feature>
+
+</List></FeatureDefs>

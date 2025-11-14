@@ -1,0 +1,3 @@
+﻿ID	IsHide	LastName	FristName	Desc	Sex	Age	BodyType	Hair	Beard	ClothesStuff	BodyColor	BackStory1	BackStory2	BackStory3	Feature1	Feature2	Feature3	Experience1	Experience2	Experience3	Experience4	Relation1	Relation2	Relation3	Mod
+ID	 		姓	名	轮回者来源	性别(1男2女)	年龄	身体类型(1正常2壮3胖)	头发ID	胡须ID	衣服主材料	肤色(正常0白1黑2黄3)	背景故事1	背景故事2	背景故事3	附加特性1	附加特性2	附加腾特性3	经历1	经历2	经历3	经历4	关系1(ID|NAME)	关系2(ID|NAME)	关系3(ID|NAME)	Mod
+5292	1	帝	释天	帝释天出生时就拥有非比寻常的道根，潜心修道数年后修至元神期，却因一心寻求更加强大的力量而被欲望蒙蔽了内心，导致突破时走火入魔，道根因此出现问题，帝释天从此失去修为变成凡人，然而他的道根并没有损坏，反而向着另一个方向改变。	1	30	1				1	24	292												Mod/DISHITIAN/man_lunhui.FBX

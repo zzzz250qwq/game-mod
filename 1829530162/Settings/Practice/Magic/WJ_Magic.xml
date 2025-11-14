@@ -1,0 +1,344 @@
+﻿<Magics><List>
+
+
+	<Magic Name="WJ_Magic_1" Type="Class">
+		<DisplayName>修为无极</DisplayName>
+		<Desc>无极魔典中所记载的低级神通，通过吸收他人的修为来使自身修为壮大，提高自身修为。</Desc>
+		<Icon>Spr\Ui\WJ_A57.png</Icon>
+		<Kind>VeryBad</Kind>
+		<Ani>LJST2</Ani>
+		<Param1>100</Param1>
+		<Penalty>1</Penalty>
+		<CostLing>1000</CostLing>
+		<CostAge>0</CostAge>
+		<SelectMode>Single</SelectMode>
+		<SelectTarget>Npc</SelectTarget>
+		<ClassName>WJ_XW</ClassName>
+		<TargetDesc>请选择一名修行者。</TargetDesc>
+	</Magic>
+
+	<Magic Name="WJ_Magic_2" Type="Class">
+		<DisplayName>五维无极</DisplayName>
+		<Desc>无极魔典中所记载的中级神通，通过吸收他人的五维来使自身五维提升，提高自身的五维。【注意学习无极[神识，根骨，魅力，机缘，悟性]后，人物五维将达到负三十左右，需要吸收几十个人五维以上才会有出头之日，（并且五维转换率并不是100%转换）】</Desc>
+		<Icon>Spr\Ui\WJ_A50.png</Icon>
+		<Kind>VeryBad</Kind>
+		<Ani>LJST2</Ani>
+		<Param1>100</Param1>
+		<Penalty>1</Penalty>
+		<CostLing>1000</CostLing>
+		<CostAge>0</CostAge>
+		<SelectMode>Single</SelectMode>
+		<SelectTarget>Npc</SelectTarget>
+		<ClassName>WJ_WW</ClassName>
+		<TargetDesc>请选择一名同类NPC。</TargetDesc>
+	</Magic>
+
+	<Magic Name="WJ_Magic_3" Type="Class">
+		<DisplayName>金丹无极</DisplayName>
+		<Desc>无极魔典中所记载的高级神通，通过吸收他人的金丹灵气来使自身金丹品级提升，从此亿万金丹不是梦。</Desc>
+		<Icon>Spr\Ui\WJ_A64.png</Icon>
+		<Kind>VeryBad</Kind>
+		<Ani>LJST2</Ani>
+		<Param1>20</Param1>
+		<Penalty>1</Penalty>
+		<CostLing>1000</CostLing>
+		<CostAge>0</CostAge>
+		<SelectMode>Single</SelectMode>
+		<SelectTarget>Npc</SelectTarget>
+		<ClassName>WJ_JD</ClassName>
+		<TargetDesc>请选择一名修行者。</TargetDesc>
+	</Magic>
+
+	<Magic Name="WJ_Magic_4" Type="Class">
+		<DisplayName>寿命无极</DisplayName>
+		<Desc>无极魔典中所记载的高级神通，通过吸收他人的寿命来使自身寿命延长，寿命齐天。</Desc>
+		<Icon>Spr\Ui\WJ_A69.png</Icon>
+		<Kind>VeryBad</Kind>
+		<Ani>LJST2</Ani>
+		<Param1>100</Param1>
+		<Penalty>1</Penalty>
+		<CostLing>1000</CostLing>
+		<CostAge>0</CostAge>
+		<SelectMode>Single</SelectMode>
+		<SelectTarget>Npc</SelectTarget>
+		<ClassName>WJ_SM</ClassName>
+		<TargetDesc>请选择一名同类NPC。</TargetDesc>
+	</Magic>
+
+	<Magic Name="WJ_Magic_5" Type="Class">
+		<DisplayName>寿元鼎炉</DisplayName>
+		<Desc>无极魔典中所记载的初级神通，通过消耗自身寿命快速压榨自身潜力，实属传说中比较邪门的神通。</Desc>
+		<Icon>Spr\Ui\WJ_A51.png</Icon>
+		<Kind>None</Kind>
+		<Ani>shentong2</Ani>
+		<Param1>50</Param1>
+		<CostLing>0</CostLing>
+		<CostAge>0</CostAge>
+		<Penalty>0</Penalty>
+		<SelectMode>None</SelectMode>
+		<ClassName>WJ_SD</ClassName>
+	</Magic>
+
+	<Magic Name="WJ_Magic_6" Type="Class">
+		<DisplayName>魔染</DisplayName>
+		<Desc>以魔界的能量使自身变成魔道形态。【习得魔神降临后，使用魔染将化身[真·魔神]，召唤魔将，攻击时附带多种效果】</Desc>
+		<Icon>Spr\Ui\WJ_A8.png</Icon>
+		<Kind>None</Kind>
+		<Ani>shentong2</Ani>
+		<Param1>5</Param1>
+		<CostLing>0</CostLing>
+		<CostAge>0</CostAge>
+		<Penalty>0</Penalty>
+		<SelectMode>None</SelectMode>
+		<ClassName>WJ_MR</ClassName>
+	</Magic>
+
+	<Magic Name="WJ_Magic_7" Type="Class">
+		<DisplayName>命消魂</DisplayName>
+		<Desc>无极魔典中所记载的以生命代价换取灵力恢复的魔技。</Desc>
+		<Icon>Spr\Ui\WJ_A31.png</Icon>
+		<Kind>None</Kind>
+		<Ani>shentong2</Ani>
+		<Param1>20</Param1>
+		<CostLing>0</CostLing>
+		<CostAge>0</CostAge>
+		<Penalty>0</Penalty>
+		<SelectMode>None</SelectMode>
+		<ClassName>WJ_MXH</ClassName>
+	</Magic>
+
+
+	<Magic Name="WJ_Magic_8" Type="Class">
+		<DisplayName>鼎炉无极</DisplayName>
+		<Desc>无极魔典中所记载的超级神通，通过吸收他人的灵气最大值来使自身灵气最大值增加，实属传说中比较邪门的神通。</Desc>
+		<Icon>Spr\Ui\WJ_A73.png</Icon>
+		<Kind>VeryBad</Kind>
+		<Ani>LJST2</Ani>
+		<Param1>100</Param1>
+		<Penalty>1</Penalty>
+		<CostLing>1000</CostLing>
+		<CostAge>5</CostAge>
+		<SelectMode>Single</SelectMode>
+		<SelectTarget>Npc</SelectTarget>
+		<ClassName>WJ_DL</ClassName>
+		<TargetDesc>请选择一名修行者。</TargetDesc>
+	</Magic>
+
+	<Magic Name="WJ_Magic_9" Type="Class">
+		<DisplayName>魔·极限【极】</DisplayName>
+		<Desc>无极魔典中所记载的顶级魔技，通过吸收对象の御器,术法,护体的经验来提高自身极限，实属传说中比较邪门的神通。</Desc>
+		<Icon>Spr\Ui\WJ_A86.png</Icon>
+		<Kind>VeryBad</Kind>
+		<Ani>LJST2</Ani>
+		<Param1>20</Param1>
+		<Penalty>5</Penalty>
+		<CostLing>100000</CostLing>
+		<CostAge>0</CostAge>
+		<SelectMode>Single</SelectMode>
+		<SelectTarget>Npc</SelectTarget>
+		<ClassName>WJ_SJ</ClassName>
+		<TargetDesc>请选择一名修行者。</TargetDesc>
+	</Magic>
+
+	<Magic Name="WJ_Magic_10" Type="Class">
+		<DisplayName>无极炼魂【一阶】</DisplayName>
+		<Desc>无极魔典中所记载的收集魂魄魔技，通过吸收他人的魂魄来增幅自己，实属传说中比较邪门的神通。</Desc>
+		<Icon>Spr\Ui\WJ_A87.png</Icon>
+		<Kind>VeryBad</Kind>
+		<Ani>LJST2</Ani>
+		<Param1>3</Param1>
+		<Penalty>1</Penalty>
+		<CostLing>2500</CostLing>
+		<CostAge>0</CostAge>
+		<SelectMode>Single</SelectMode>
+		<SelectTarget>Npc</SelectTarget>
+		<ClassName>WJ_LH1</ClassName>
+		<TargetDesc>请选择一名修行者。</TargetDesc>
+	</Magic>
+
+	<Magic Name="WJ_Magic_11" Type="Class">
+		<DisplayName>无极炼魂【二阶】</DisplayName>
+		<Desc>无极魔典中所记载的收集魂魄魔技，通过吸收他人的魂魄来增幅自己，实属传说中比较邪门的神通。</Desc>
+		<Icon>Spr\Ui\WJ_A88.png</Icon>
+		<CMD>dasda</CMD>
+		<Kind>VeryBad</Kind>
+		<Ani>LJST2</Ani>
+		<Penalty>3</Penalty>
+		<CostLing>5000</CostLing>
+		<CostAge>0</CostAge>
+		<SelectTarget></SelectTarget>
+		<TargetDesc>请选择一块区域</TargetDesc>
+		<SelectMode>Ellipse</SelectMode>
+		<MaxArea>25</MaxArea>
+		<ClassName>Magic_LH23</ClassName>
+	</Magic>
+
+	<Magic Name="WJ_Magic_12" Type="Class">
+		<DisplayName>无极炼魂【三阶】</DisplayName>
+		<Desc>无极魔典中所记载的收集魂魄魔技，通过吸收他人的魂魄来增幅自己，实属传说中比较邪门的神通。</Desc>
+		<Icon>Spr\Ui\WJ_A89.png</Icon>
+		<CMD>dasda</CMD>
+		<Kind>VeryBad</Kind>
+		<Ani>LJST2</Ani>
+		<Penalty>5</Penalty>
+		<CostLing>10000</CostLing>
+		<SelectMode>Ellipse</SelectMode>
+		<SelectTarget></SelectTarget>
+		<TargetDesc>请选择一块区域</TargetDesc>
+		<MaxArea>100</MaxArea>
+		<ClassName>Magic_LH23</ClassName>
+	</Magic>
+
+	<Magic Name="WJ_Magic_13" Type="Class">
+		<DisplayName>无极·魂【极】</DisplayName>
+		<Desc>无极魔典中所记载的收集魂魄魔技，通过吸收他人的魂魄来增幅自己，实属传说中比较邪门的神通。</Desc>
+		<Icon>Spr\Ui\WJ_A90.png</Icon>
+		<Kind>None</Kind>
+		<Ani>shentong2</Ani>
+		<Param1>20</Param1>
+		<CostLing>30000</CostLing>
+		<CostAge>0</CostAge>
+		<Penalty>10</Penalty>
+		<SelectMode>None</SelectMode>
+		<ClassName>WJ_LH4</ClassName>
+	</Magic>
+
+	<Magic Name="WJ_Magic_14" Type="Class">
+		<DisplayName>无极魔功【极】</DisplayName>
+		<Desc>无极魔典中所记载的顶级魔技，将所有已学无极【极】秘技融入一体，可以瞬间吸干修行者所有的属性。</Desc>
+		<Icon>Spr\Ui\WJ_A91.png</Icon>
+		<Kind>VeryBad</Kind>
+		<Ani>LJST2</Ani>
+		<Param1>5</Param1>
+		<Penalty>20</Penalty>
+		<CostLing>1000000</CostLing>
+		<CostAge>500</CostAge>
+		<SelectMode>Single</SelectMode>
+		<SelectTarget>Npc</SelectTarget>
+		<ClassName>WJ_WDWW</ClassName>
+		<TargetDesc>请选择一名修行者。</TargetDesc>
+	</Magic>
+
+	<Magic Name="WJ_Magic_15" Type="Class">
+		<DisplayName>无极魔傀</DisplayName>
+		<Desc>无极魔典中所记载的高级魔技，其中傀儡分为工傀和魔傀，外门可以制作成工傀，修行者可以制作成魔傀。</Desc>
+		<Icon>Spr\Ui\WJ_A97.png</Icon>
+		<Kind>VeryBad</Kind>
+		<Ani>LJST2</Ani>
+		<Param1>20</Param1>
+		<Penalty>10</Penalty>
+		<CostLing>200000</CostLing>
+		<CostAge>0</CostAge>
+		<SelectMode>Single</SelectMode>
+		<SelectTarget>Npc</SelectTarget>
+		<ClassName>WJ_MK</ClassName>
+		<TargetDesc>请选择一名死亡的修行者或者外门弟子。</TargetDesc>
+	</Magic>
+
+	<Magic Name="WJ_Magic_16" Type="Class">
+		<DisplayName>魔傀升阶</DisplayName>
+		<Desc>消耗傀儡当前品阶乘于三个魂魄以及一个幽珀对傀儡进行升阶提高其属性。</Desc>
+		<Icon>Spr\Ui\WJ_A98.png</Icon>
+		<Kind>VeryBad</Kind>
+		<Ani>LJST2</Ani>
+		<Param1>15</Param1>
+		<Penalty>2</Penalty>
+		<CostLing>50000</CostLing>
+		<CostAge>0</CostAge>
+		<SelectMode>Single</SelectMode>
+		<SelectTarget>Npc</SelectTarget>
+		<ClassName>WJ_MKSJ</ClassName>
+		<TargetDesc>请选择一名魔傀。</TargetDesc>
+		<ItemCost>
+			<li name="Item_SoulCrystalYou" count="1"/>
+		</ItemCost>
+	</Magic>
+
+	<Magic Name="WJ_Magic_17" Type="Class">
+		<DisplayName>魔傀升星</DisplayName>
+		<Desc>消耗傀儡当前星级乘于五个魂魄以及五个幽珀对傀儡进行升星提高其属性。</Desc>
+		<Icon>Spr\Ui\WJ_A99.png</Icon>
+		<Kind>VeryBad</Kind>
+		<Ani>LJST2</Ani>
+		<Param1>15</Param1>
+		<Penalty>2</Penalty>
+		<CostLing>50000</CostLing>
+		<CostAge>0</CostAge>
+		<SelectMode>Single</SelectMode>
+		<SelectTarget>Npc</SelectTarget>
+		<ClassName>WJ_MKSX</ClassName>
+		<TargetDesc>请选择一名魔傀。</TargetDesc>
+		<ItemCost>
+			<li name="Item_SoulCrystalYou" count="5"/>
+		</ItemCost>
+	</Magic>
+
+	<Magic Name="WJ_Magic_18" Type="Class">
+		<DisplayName>魔傀特技</DisplayName>
+		<Desc>消耗15个魂魄以及20个幽珀对傀儡进行随机添加特技。</Desc>
+		<Icon>Spr\Ui\WJ_A100.png</Icon>
+		<Kind>VeryBad</Kind>
+		<Ani>LJST2</Ani>
+		<Param1>15</Param1>
+		<Penalty>2</Penalty>
+		<CostLing>500000</CostLing>
+		<CostAge>0</CostAge>
+		<SelectMode>Single</SelectMode>
+		<SelectTarget>Npc</SelectTarget>
+		<ClassName>WJ_MKTJ</ClassName>
+		<TargetDesc>请选择一名魔傀。</TargetDesc>
+		<ItemCost>
+			<li name="Item_SoulCrystalYou" count="20"/>
+		</ItemCost>
+	</Magic>
+
+	<Magic Name="WJ_Magic_19" Type="Class">
+		<DisplayName>魔傀武装</DisplayName>
+		<Desc>消耗10个幽珀以及大量灵力对傀儡进行武器法宝填充。</Desc>
+		<Icon>Spr\Ui\WJ_A111.png</Icon>
+		<Kind>VeryBad</Kind>
+		<Ani>LJST2</Ani>
+		<Param1>15</Param1>
+		<Penalty>2</Penalty>
+		<CostLing>200000</CostLing>
+		<CostAge>0</CostAge>
+		<SelectMode>Single</SelectMode>
+		<SelectTarget>Npc</SelectTarget>
+		<ClassName>WJ_MKWZ</ClassName>
+		<TargetDesc>请选择一名魔傀。</TargetDesc>
+		<ItemCost>
+			<li name="Item_SoulCrystalYou" count="10"/>
+		</ItemCost>
+	</Magic>
+
+	<Magic Name="WJ_Magic_20" Type="Class">
+		<DisplayName>元识出窍</DisplayName>
+		<Desc>魔典中离识期所悟魔技，可以运用血池消耗15个魂魄将元识脱离肉身前往魔界探索，但是会对神魂造成一定伤害。【魔界暂未开放，请勿使用】【需要在血池打坐才能使用】</Desc>
+		<Icon>Spr\Ui\WJ_A113.png</Icon>
+		<Kind>None</Kind>
+		<Ani>shentong2</Ani>
+		<Param1>200</Param1>
+		<CostLing>50000</CostLing>
+		<CostAge>50</CostAge>
+		<Penalty>0</Penalty>
+		<SelectMode>None</SelectMode>
+		<ClassName>WJ_YSCQ</ClassName>
+	</Magic>
+
+	<Magic Name="WJ_Magic_21" Type="Class">
+		<DisplayName>魔化灵石</DisplayName>
+		<Desc>用魔典入门秘技消耗100点灵气最大值将普通的灵石转化成魔化的灵石，当魔化灵石灵气超过一定时自身食用可以增加修为和参悟。</Desc>
+		<Icon>Spr\Ui\WJ_A114.png</Icon>
+		<Kind>None</Kind>
+		<Ani>LJST2</Ani>
+		<Param1>5</Param1>
+		<Penalty>0</Penalty>
+		<CostLing>500</CostLing>
+		<SelectMode>None</SelectMode>
+		<ClassName>WJ_MHLS</ClassName>
+		<ItemCost>
+			<li name="Item_LingStone" count="5"/>
+		</ItemCost>
+	</Magic>
+
+</List></Magics>

@@ -1,0 +1,574 @@
+﻿<ThingDefs><List>
+	
+	<ThingDef Type="Building" Name="BloodPool" Parent="WallBase">
+	<TexPath>Spr\Building\BloodPool_0.png</TexPath>
+	<MaxHitPoints>100000</MaxHitPoints>
+	<FrameStep>1</FrameStep>
+	<ElementKind>Shui</ElementKind>
+	<TileID>0</TileID>
+	<Rate>0</Rate>
+	<Beauty>0</Beauty>
+	<CastShadow>0</CastShadow>
+	<SelectAble>1</SelectAble>
+	<TexScale>0.92</TexScale>
+	<ThingName>血池</ThingName>
+	<Desc></Desc>
+	<ClassName>BloodPool</ClassName>
+	<Tags>
+		<Tag Name="Sitable" Level="1"/>
+		<Tag Name="Practice" Level="15"/>
+	</Tags>
+	<ColliderKind>ThrowOver</ColliderKind>
+	<Collider>
+		<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+		<Data>
+		[0,1,1,1,0],
+		[1,1,6,1,1],
+		[0,1,1,1,0],
+		</Data>
+		<Offset>
+			<y>-0.5</y>
+			<x>0.38</x>
+		</Offset>
+		<WorkOffset>
+			<li Index="0"  X="0" Y="0" Ang="181"/>
+		</WorkOffset>
+	</Collider>
+		<Light>
+			<Value>40000</Value><!--光环强度 -->
+			<Failing>0.95</Failing><!--衰减率 -->
+			<FailRadius>2</FailRadius><!--开始衰减半径-->
+			<Radius>5</Radius><!--最大半径 -->
+			<Color>DC143C80</Color><!--光源颜色 -->
+		</Light>
+		<Flammability>
+			<Flammability>-1</Flammability><!--可燃性 -->
+			<!--<FlameSpawnThingDef></FlameSpawnThingDef>燃烧产物 -->
+			<!--<FlameSpawnChance>0</FlameSpawnChance>燃烧产物概率 -->
+			<!--<BurningPoint>9999</BurningPoint>燃点 -->
+		</Flammability>
+		<Ling>
+			<AddionLing>0</AddionLing><!--聚灵 -->
+			<AddionRadius>0</AddionRadius><!--附加灵气场最大辐射半径 -->
+			<AddionFailing>0.8</AddionFailing><!--附加灵气场衰减率 -->
+			<AddionFailRadius>0</AddionFailRadius><!--附加灵气场开始衰减半径 -->
+			<LingNum>0</LingNum><!--初始灵气含量 -->
+			<LingSource>0</LingSource><!--灵脉值 -->
+			<Attenuation>1</Attenuation><!--附加灵气场数值 -->
+			<Absorption>1</Absorption><!--灵气吸取率 -->
+			<Accommodate>1</Accommodate><!--容纳率 -->
+		</Ling>
+		<Element>
+			<Kind>Shui</Kind><!--五行属性 -->
+			<Value>0</Value><!--数值 -->
+			<Radius>0</Radius><!--最大辐射半径 -->
+			<Failing>0.8</Failing><!--衰减率 -->
+			<FailRadius>0</FailRadius><!--开始衰减半径 -->
+		</Element>
+		<Building>
+			<OwnerCount>1</OwnerCount>
+			<NoFight>1</NoFight>
+			<NoFengshui>1</NoFengshui>
+			<BePackage>0</BePackage>
+			<MaxCount>1</MaxCount>
+			<BeMade>
+				<WorkToMake>0</WorkToMake>
+				<Quality>0</Quality>
+				<CostStuffCount>0</CostStuffCount>
+			</BeMade>	
+		</Building>
+		<StoryBnts>
+
+		<li Name="蕴养" Desc="将尸体送往血池进行蕴养。" Script='local id = bind.ID;CS.Wnd_Message.Show("是否要使用血池进行地图尸体清理？", 2, function(b) if (b ~= "1") then return end local pool = ThingMgr:FindThingByID(id); if (pool == nil) then return end GameMain:GetMod("BloodLUA"):GetBody(id); end)' Icon="res/Sprs/ui/icon_hand"/>
+	
+		</StoryBnts>
+	</ThingDef>
+
+	<ThingDef Type="Building" Name="BloodPool1" Parent="WallBase">
+	<TexPath>Spr\Building\BloodPool_1.png</TexPath>
+	<MaxHitPoints>100000</MaxHitPoints>
+	<FrameStep>1</FrameStep>
+	<ElementKind>Shui</ElementKind>
+	<TileID>0</TileID>
+	<Rate>1</Rate>
+	<Beauty>10</Beauty>
+	<CastShadow>0</CastShadow>
+	<SelectAble>1</SelectAble>
+	<TexScale>0.92</TexScale>
+	<ThingName>血池</ThingName>
+	<Desc></Desc>
+	<ClassName>BloodPool</ClassName>
+	<Tags>
+		<Tag Name="Sitable" Level="1"/>
+		<Tag Name="Practice" Level="15"/>
+	</Tags>
+	<ColliderKind>ThrowOver</ColliderKind>
+	<Collider>
+		<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+		<Data>
+		[0,1,1,1,0],
+		[1,1,6,1,1],
+		[0,1,1,1,0],
+		</Data>
+		<Offset>
+			<y>-0.5</y>
+			<x>0.38</x>
+		</Offset>
+		<WorkOffset>
+			<li Index="0"  X="0" Y="0" Ang="181"/>
+		</WorkOffset>
+	</Collider>
+		<Light>
+			<Value>40000</Value><!--光环强度 -->
+			<Failing>0.95</Failing><!--衰减率 -->
+			<FailRadius>2</FailRadius><!--开始衰减半径-->
+			<Radius>5</Radius><!--最大半径 -->
+			<Color>DC143C80</Color><!--光源颜色 -->
+		</Light>
+		<Flammability>
+			<Flammability>-1</Flammability><!--可燃性 -->
+		</Flammability>
+		<Ling>
+			<AddionLing>0</AddionLing><!--聚灵 -->
+			<AddionRadius>2</AddionRadius><!--附加灵气场最大辐射半径 -->
+			<AddionFailing>0.8</AddionFailing><!--附加灵气场衰减率 -->
+			<AddionFailRadius>1</AddionFailRadius><!--附加灵气场开始衰减半径 -->
+			<LingNum>0</LingNum><!--初始灵气含量 -->
+			<LingSource>0</LingSource><!--灵脉值 -->
+			<Attenuation>1</Attenuation><!--附加灵气场数值 -->
+			<Absorption>1</Absorption><!--灵气吸取率 -->
+			<Accommodate>1</Accommodate><!--容纳率 -->
+		</Ling>
+		<Element>
+			<Kind>Shui</Kind><!--五行属性 -->
+			<Value>0</Value><!--数值 -->
+			<Radius>2</Radius><!--最大辐射半径 -->
+			<Failing>0.8</Failing><!--衰减率 -->
+			<FailRadius>1</FailRadius><!--开始衰减半径 -->
+		</Element>
+		<Building>
+			<OwnerCount>1</OwnerCount>
+			<NoFight>1</NoFight>
+			<NoFengshui>1</NoFengshui>
+			<BePackage>0</BePackage>
+			<MaxCount>1</MaxCount>
+			<BeMade>
+				<WorkToMake>0</WorkToMake>
+				<Quality>0</Quality>
+				<CostStuffCount>0</CostStuffCount>
+			</BeMade>	
+		</Building>
+		<StoryBnts>
+
+		<li Name="蕴养" Desc="将尸体送往血池进行蕴养。" Script='local id = bind.ID;CS.Wnd_Message.Show("是否要使用血池进行地图尸体清理？", 2, function(b) if (b ~= "1") then return end local pool = ThingMgr:FindThingByID(id); if (pool == nil) then return end GameMain:GetMod("BloodLUA"):GetBody(id); end)' Icon="res/Sprs/ui/icon_hand"/>
+	
+		</StoryBnts>
+	</ThingDef>	
+
+	<ThingDef Type="Building" Name="BloodPool2" Parent="WallBase">
+	<TexPath>Spr\Building\BloodPool_2.png</TexPath>
+	<MaxHitPoints>100000</MaxHitPoints>
+	<FrameStep>1</FrameStep>
+	<ElementKind>Shui</ElementKind>
+	<TileID>0</TileID>
+	<Rate>3</Rate>
+	<Beauty>30</Beauty>
+	<CastShadow>0</CastShadow>
+	<SelectAble>1</SelectAble>
+	<TexScale>0.92</TexScale>
+	<ThingName>血池</ThingName>
+	<Desc></Desc>
+	<ClassName>BloodPool</ClassName>
+	<Tags>
+		<Tag Name="Sitable" Level="1"/>
+		<Tag Name="Practice" Level="15"/>
+	</Tags>
+	<ColliderKind>ThrowOver</ColliderKind>
+	<Collider>
+		<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+		<Data>
+		[0,1,1,1,0],
+		[1,1,6,1,1],
+		[0,1,1,1,0],
+		</Data>
+		<Offset>
+			<y>-0.5</y>
+			<x>0.38</x>
+		</Offset>
+		<WorkOffset>
+			<li Index="0"  X="0" Y="0" Ang="181"/>
+		</WorkOffset>
+	</Collider>
+		<Light>
+			<Value>40000</Value><!--光环强度 -->
+			<Failing>0.95</Failing><!--衰减率 -->
+			<FailRadius>2</FailRadius><!--开始衰减半径-->
+			<Radius>5</Radius><!--最大半径 -->
+			<Color>DC143C80</Color><!--光源颜色 -->
+		</Light>
+		<Flammability>
+			<Flammability>-1</Flammability><!--可燃性 -->
+		</Flammability>
+		<Ling>
+			<AddionLing>0</AddionLing><!--聚灵 -->
+			<AddionRadius>4</AddionRadius><!--附加灵气场最大辐射半径 -->
+			<AddionFailing>0.8</AddionFailing><!--附加灵气场衰减率 -->
+			<AddionFailRadius>2</AddionFailRadius><!--附加灵气场开始衰减半径 -->
+			<LingNum>0</LingNum><!--初始灵气含量 -->
+			<LingSource>0</LingSource><!--灵脉值 -->
+			<Attenuation>1</Attenuation><!--附加灵气场数值 -->
+			<Absorption>1</Absorption><!--灵气吸取率 -->
+			<Accommodate>1</Accommodate><!--容纳率 -->
+		</Ling>
+		<Element>
+			<Kind>Shui</Kind><!--五行属性 -->
+			<Value>0</Value><!--数值 -->
+			<Radius>4</Radius><!--最大辐射半径 -->
+			<Failing>0.8</Failing><!--衰减率 -->
+			<FailRadius>2</FailRadius><!--开始衰减半径 -->
+		</Element>
+		<Building>
+			<OwnerCount>1</OwnerCount>
+			<NoFight>1</NoFight>
+			<NoFengshui>1</NoFengshui>
+			<BePackage>0</BePackage>
+			<MaxCount>1</MaxCount>
+			<BeMade>
+				<WorkToMake>0</WorkToMake>
+				<Quality>0</Quality>
+				<CostStuffCount>0</CostStuffCount>
+			</BeMade>	
+		</Building>
+		<StoryBnts>
+
+		<li Name="蕴养" Desc="将尸体送往血池进行蕴养。" Script='local id = bind.ID;CS.Wnd_Message.Show("是否要使用血池进行地图尸体清理？", 2, function(b) if (b ~= "1") then return end local pool = ThingMgr:FindThingByID(id); if (pool == nil) then return end GameMain:GetMod("BloodLUA"):GetBody(id); end)' Icon="res/Sprs/ui/icon_hand"/>
+	
+		</StoryBnts>
+	</ThingDef>	
+
+
+	<ThingDef Type="Building" Name="BloodPool3" Parent="WallBase">
+	<TexPath>Spr\Building\BloodPool_3.png</TexPath>
+	<MaxHitPoints>100000</MaxHitPoints>
+	<FrameStep>1</FrameStep>
+	<ElementKind>Shui</ElementKind>
+	<TileID>0</TileID>
+	<Rate>6</Rate>
+	<Beauty>60</Beauty>
+	<CastShadow>0</CastShadow>
+	<SelectAble>1</SelectAble>
+	<TexScale>0.92</TexScale>
+	<ThingName>血池</ThingName>
+	<Desc></Desc>
+	<ClassName>BloodPool</ClassName>
+	<Tags>
+		<Tag Name="Sitable" Level="1"/>
+		<Tag Name="Practice" Level="15"/>
+	</Tags>
+	<ColliderKind>ThrowOver</ColliderKind>
+	<Collider>
+		<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+		<Data>
+		[0,1,1,1,0],
+		[1,1,6,1,1],
+		[0,1,1,1,0],
+		</Data>
+		<Offset>
+			<y>-0.5</y>
+			<x>0.38</x>
+		</Offset>
+		<WorkOffset>
+			<li Index="0"  X="0" Y="0" Ang="181"/>
+		</WorkOffset>
+	</Collider>
+		<Light>
+			<Value>40000</Value><!--光环强度 -->
+			<Failing>0.95</Failing><!--衰减率 -->
+			<FailRadius>2</FailRadius><!--开始衰减半径-->
+			<Radius>5</Radius><!--最大半径 -->
+			<Color>DC143C80</Color><!--光源颜色 -->
+		</Light>
+		<Flammability>
+			<Flammability>-1</Flammability><!--可燃性 -->
+		</Flammability>
+		<Ling>
+			<AddionLing>0</AddionLing><!--聚灵 -->
+			<AddionRadius>6</AddionRadius><!--附加灵气场最大辐射半径 -->
+			<AddionFailing>0.8</AddionFailing><!--附加灵气场衰减率 -->
+			<AddionFailRadius>4</AddionFailRadius><!--附加灵气场开始衰减半径 -->
+			<LingNum>0</LingNum><!--初始灵气含量 -->
+			<LingSource>0</LingSource><!--灵脉值 -->
+			<Attenuation>1</Attenuation><!--附加灵气场数值 -->
+			<Absorption>1</Absorption><!--灵气吸取率 -->
+			<Accommodate>1</Accommodate><!--容纳率 -->
+		</Ling>
+		<Element>
+			<Kind>Shui</Kind><!--五行属性 -->
+			<Value>0</Value><!--数值 -->
+			<Radius>6</Radius><!--最大辐射半径 -->
+			<Failing>0.8</Failing><!--衰减率 -->
+			<FailRadius>4</FailRadius><!--开始衰减半径 -->
+		</Element>
+		<Building>
+			<OwnerCount>1</OwnerCount>
+			<NoFight>1</NoFight>
+			<NoFengshui>1</NoFengshui>
+			<BePackage>0</BePackage>
+			<MaxCount>1</MaxCount>
+			<BeMade>
+				<WorkToMake>0</WorkToMake>
+				<Quality>0</Quality>
+				<CostStuffCount>0</CostStuffCount>
+			</BeMade>	
+		</Building>
+		<StoryBnts>
+
+		<li Name="蕴养" Desc="将尸体送往血池进行蕴养。" Script='local id = bind.ID;CS.Wnd_Message.Show("是否要使用血池进行地图尸体清理？", 2, function(b) if (b ~= "1") then return end local pool = ThingMgr:FindThingByID(id); if (pool == nil) then return end GameMain:GetMod("BloodLUA"):GetBody(id); end)' Icon="res/Sprs/ui/icon_hand"/>
+	
+		</StoryBnts>
+	</ThingDef>	
+
+	<ThingDef Type="Building" Name="BloodPool4" Parent="WallBase">
+	<TexPath>Spr\Building\BloodPool_4.png</TexPath>
+	<MaxHitPoints>100000</MaxHitPoints>
+	<FrameStep>1</FrameStep>
+	<ElementKind>Shui</ElementKind>
+	<TileID>0</TileID>
+	<Rate>9</Rate>
+	<Beauty>90</Beauty>
+	<CastShadow>0</CastShadow>
+	<SelectAble>1</SelectAble>
+	<TexScale>0.92</TexScale>
+	<ThingName>血池</ThingName>
+	<Desc></Desc>
+	<ClassName>BloodPool</ClassName>
+	<Tags>
+		<Tag Name="Sitable" Level="1"/>
+		<Tag Name="Practice" Level="15"/>
+	</Tags>
+	<ColliderKind>ThrowOver</ColliderKind>
+	<Collider>
+		<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+		<Data>
+		[0,1,1,1,0],
+		[1,1,6,1,1],
+		[0,1,1,1,0],
+		</Data>
+		<Offset>
+			<y>-0.5</y>
+			<x>0.38</x>
+		</Offset>
+		<WorkOffset>
+			<li Index="0"  X="0" Y="0" Ang="181"/>
+		</WorkOffset>
+	</Collider>
+		<Light>
+			<Value>40000</Value><!--光环强度 -->
+			<Failing>0.95</Failing><!--衰减率 -->
+			<FailRadius>2</FailRadius><!--开始衰减半径-->
+			<Radius>5</Radius><!--最大半径 -->
+			<Color>DC143C80</Color><!--光源颜色 -->
+		</Light>
+		<Flammability>
+			<Flammability>-1</Flammability><!--可燃性 -->
+		</Flammability>
+		<Ling>
+			<AddionLing>0</AddionLing><!--聚灵 -->
+			<AddionRadius>8</AddionRadius><!--附加灵气场最大辐射半径 -->
+			<AddionFailing>0.8</AddionFailing><!--附加灵气场衰减率 -->
+			<AddionFailRadius>6</AddionFailRadius><!--附加灵气场开始衰减半径 -->
+			<LingNum>0</LingNum><!--初始灵气含量 -->
+			<LingSource>0</LingSource><!--灵脉值 -->
+			<Attenuation>1</Attenuation><!--附加灵气场数值 -->
+			<Absorption>1</Absorption><!--灵气吸取率 -->
+			<Accommodate>1</Accommodate><!--容纳率 -->
+		</Ling>
+		<Element>
+			<Kind>Shui</Kind><!--五行属性 -->
+			<Value>0</Value><!--数值 -->
+			<Radius>6</Radius><!--最大辐射半径 -->
+			<Failing>0.8</Failing><!--衰减率 -->
+			<FailRadius>4</FailRadius><!--开始衰减半径 -->
+		</Element>
+		<Building>
+			<OwnerCount>1</OwnerCount>
+			<NoFight>1</NoFight>
+			<NoFengshui>1</NoFengshui>
+			<BePackage>0</BePackage>
+			<MaxCount>1</MaxCount>
+			<BeMade>
+				<WorkToMake>0</WorkToMake>
+				<Quality>0</Quality>
+				<CostStuffCount>0</CostStuffCount>
+			</BeMade>	
+		</Building>
+		<StoryBnts>
+
+		<li Name="蕴养" Desc="将尸体送往血池进行蕴养。" Script='local id = bind.ID;CS.Wnd_Message.Show("是否要使用血池进行地图尸体清理？", 2, function(b) if (b ~= "1") then return end local pool = ThingMgr:FindThingByID(id); if (pool == nil) then return end GameMain:GetMod("BloodLUA"):GetBody(id); end)' Icon="res/Sprs/ui/icon_hand"/>
+	
+		</StoryBnts>
+	</ThingDef>	
+
+	<ThingDef Type="Building" Name="BloodPool5" Parent="WallBase">
+	<TexPath>Spr\Building\BloodPool_5.png</TexPath>
+	<MaxHitPoints>100000</MaxHitPoints>
+	<FrameStep>1</FrameStep>
+	<ElementKind>Shui</ElementKind>
+	<TileID>0</TileID>
+	<Rate>12</Rate>
+	<Beauty>120</Beauty>
+	<CastShadow>0</CastShadow>
+	<SelectAble>1</SelectAble>
+	<TexScale>0.92</TexScale>
+	<ThingName>血池</ThingName>
+	<Desc></Desc>
+	<ClassName>BloodPool</ClassName>
+	<Tags>
+		<Tag Name="Sitable" Level="1"/>
+		<Tag Name="Practice" Level="15"/>
+	</Tags>
+	<ColliderKind>ThrowOver</ColliderKind>
+	<Collider>
+		<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+		<Data>
+		[0,1,1,1,0],
+		[1,1,6,1,1],
+		[0,1,1,1,0],
+		</Data>
+		<Offset>
+			<y>-0.5</y>
+			<x>0.38</x>
+		</Offset>
+		<WorkOffset>
+			<li Index="0"  X="0" Y="0" Ang="181"/>
+		</WorkOffset>
+	</Collider>
+		<Light>
+			<Value>40000</Value><!--光环强度 -->
+			<Failing>0.95</Failing><!--衰减率 -->
+			<FailRadius>2</FailRadius><!--开始衰减半径-->
+			<Radius>5</Radius><!--最大半径 -->
+			<Color>DC143C80</Color><!--光源颜色 -->
+		</Light>
+		<Flammability>
+			<Flammability>-1</Flammability><!--可燃性 -->
+		</Flammability>
+		<Ling>
+			<AddionLing>0</AddionLing><!--聚灵 -->
+			<AddionRadius>8</AddionRadius><!--附加灵气场最大辐射半径 -->
+			<AddionFailing>0.8</AddionFailing><!--附加灵气场衰减率 -->
+			<AddionFailRadius>6</AddionFailRadius><!--附加灵气场开始衰减半径 -->
+			<LingNum>0</LingNum><!--初始灵气含量 -->
+			<LingSource>0</LingSource><!--灵脉值 -->
+			<Attenuation>1</Attenuation><!--附加灵气场数值 -->
+			<Absorption>1</Absorption><!--灵气吸取率 -->
+			<Accommodate>1</Accommodate><!--容纳率 -->
+		</Ling>
+		<Element>
+			<Kind>Shui</Kind><!--五行属性 -->
+			<Value>0</Value><!--数值 -->
+			<Radius>8</Radius><!--最大辐射半径 -->
+			<Failing>0.8</Failing><!--衰减率 -->
+			<FailRadius>6</FailRadius><!--开始衰减半径 -->
+		</Element>
+		<Building>
+			<OwnerCount>1</OwnerCount>
+			<NoFight>1</NoFight>
+			<NoFengshui>1</NoFengshui>
+			<BePackage>0</BePackage>
+			<MaxCount>1</MaxCount>
+			<BeMade>
+				<WorkToMake>0</WorkToMake>
+				<Quality>0</Quality>
+				<CostStuffCount>0</CostStuffCount>
+			</BeMade>	
+		</Building>
+		<StoryBnts>
+
+		<li Name="蕴养" Desc="将尸体送往血池进行蕴养。" Script='local id = bind.ID;CS.Wnd_Message.Show("是否要使用血池进行地图尸体清理？", 2, function(b) if (b ~= "1") then return end local pool = ThingMgr:FindThingByID(id); if (pool == nil) then return end GameMain:GetMod("BloodLUA"):GetBody(id); end)' Icon="res/Sprs/ui/icon_hand"/>
+	
+		</StoryBnts>
+	</ThingDef>	
+
+	<ThingDef Type="Building" Name="BloodPool6" Parent="WallBase">
+	<TexPath>Spr\Building\BloodPool_6.png</TexPath>
+	<MaxHitPoints>100000</MaxHitPoints>
+	<FrameStep>1</FrameStep>
+	<ElementKind>Shui</ElementKind>
+	<TileID>0</TileID>
+	<Rate>0</Rate>
+	<Beauty>0</Beauty>
+	<CastShadow>0</CastShadow>
+	<SelectAble>1</SelectAble>
+	<TexScale>0.92</TexScale>
+	<ThingName>血池</ThingName>
+	<Desc></Desc>
+	<ClassName>BloodPool</ClassName>
+	<Tags>
+		<Tag Name="Sitable" Level="1"/>
+		<Tag Name="Practice" Level="15"/>
+	</Tags>
+	<ColliderKind>ThrowOver</ColliderKind>
+	<Collider>
+		<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+		<Data>
+		[0,1,1,1,0],
+		[1,1,6,1,1],
+		[0,1,1,1,0],
+		</Data>
+		<Offset>
+			<y>-0.5</y>
+			<x>0.38</x>
+		</Offset>
+		<WorkOffset>
+			<li Index="0"  X="0" Y="0" Ang="181"/>
+		</WorkOffset>
+	</Collider>
+		<Light>
+			<Value>40000</Value><!--光环强度 -->
+			<Failing>0.95</Failing><!--衰减率 -->
+			<FailRadius>2</FailRadius><!--开始衰减半径-->
+			<Radius>5</Radius><!--最大半径 -->
+			<Color>DC143C80</Color><!--光源颜色 -->
+		</Light>
+		<Flammability>
+			<Flammability>-1</Flammability><!--可燃性 -->
+		</Flammability>
+		<Ling>
+			<AddionLing>0</AddionLing><!--聚灵 -->
+			<AddionRadius>10</AddionRadius><!--附加灵气场最大辐射半径 -->
+			<AddionFailing>0.8</AddionFailing><!--附加灵气场衰减率 -->
+			<AddionFailRadius>8</AddionFailRadius><!--附加灵气场开始衰减半径 -->
+			<LingNum>0</LingNum><!--初始灵气含量 -->
+			<LingSource>0</LingSource><!--灵脉值 -->
+			<Attenuation>1</Attenuation><!--附加灵气场数值 -->
+			<Absorption>1</Absorption><!--灵气吸取率 -->
+			<Accommodate>1</Accommodate><!--容纳率 -->
+		</Ling>
+		<Element>
+			<Kind>Shui</Kind><!--五行属性 -->
+			<Value>0</Value><!--数值 -->
+			<Radius>10</Radius><!--最大辐射半径 -->
+			<Failing>0.8</Failing><!--衰减率 -->
+			<FailRadius>8</FailRadius><!--开始衰减半径 -->
+		</Element>
+		<Building>
+			<OwnerCount>1</OwnerCount>
+			<NoFight>1</NoFight>
+			<NoFengshui>1</NoFengshui>
+			<BePackage>0</BePackage>
+			<MaxCount>1</MaxCount>
+			<BeMade>
+				<WorkToMake>0</WorkToMake>
+				<Quality>0</Quality>
+				<CostStuffCount>0</CostStuffCount>
+			</BeMade>	
+		</Building>
+		<StoryBnts>
+
+		<li Name="蕴养" Desc="将尸体送往血池进行蕴养。" Script='local id = bind.ID;CS.Wnd_Message.Show("是否要使用血池进行地图尸体清理？", 2, function(b) if (b ~= "1") then return end local pool = ThingMgr:FindThingByID(id); if (pool == nil) then return end GameMain:GetMod("BloodLUA"):GetBody(id); end)' Icon="res/Sprs/ui/icon_hand"/>
+	
+		</StoryBnts>
+	</ThingDef>	
+	
+</List></ThingDefs>

@@ -1,0 +1,61 @@
+﻿<ThingDefs><List>
+
+	<ThingDef Type="Item" Name="Item_yifuCL" Parent="LeatherBase">
+	<ThingName>御天绫罗</ThingName>
+	<TexPath>Spr\\object\bupi.png</TexPath>
+	<Desc>御天绫罗以神石融入兽皮制作而成的皮革。</Desc>
+	<MaxStack>500000</MaxStack>
+	<Beauty>666</Beauty>
+	<Rate>20</Rate>
+	<ElementKind>None</ElementKind>
+	<Flammability>
+		<Flammability>0</Flammability>
+		<FlameSpawnThingDef></FlameSpawnThingDef>
+		<FlameSpawnChance>0</FlameSpawnChance>
+		<BurningPoint>500</BurningPoint>
+	</Flammability>
+	
+	<Item Lable="Leather">
+		 
+		<NotRandom>1</NotRandom>
+		<FuelMultiplier>1</FuelMultiplier>
+		<BeMaterial>
+			<RateWhenBeMain>12</RateWhenBeMain>
+			<ClothesColorID>7</ClothesColorID>
+			
+			<CostMultiplier>0.3</CostMultiplier>
+			<NamePrefix>★御天★</NamePrefix>
+			
+			<LingShieldWhenBeMain>8.88</LingShieldWhenBeMain>
+			<PracticeEffectivenessWhenBeMain>0.2</PracticeEffectivenessWhenBeMain>
+			
+			<TemperatureMaxAddWhenBeMain>888</TemperatureMaxAddWhenBeMain>
+			<TemperatureMinAddWhenBeMain>-888</TemperatureMinAddWhenBeMain>
+			
+                        <ColorWhenBeMain>CABD8FFF</ColorWhenBeMain>
+			
+			<MaxHitPointsPerNum>200</MaxHitPointsPerNum>
+			<LingNumberRate>0.7</LingNumberRate>
+			
+			<BurningPointWhenBeMain>9999</BurningPointWhenBeMain>
+			<FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>
+			<BeautyWhenBeMain>666</BeautyWhenBeMain>
+			
+			<WorktoMakeRate>1</WorktoMakeRate>
+			<WorktoBuildRate>1</WorktoBuildRate>
+		</BeMaterial>
+		<BeMade>
+			<CostItems>
+				<Item name="Item_LingCrystal" count="1" />
+                                <Item name="Item_Cotton" count="40" />
+			</CostItems>
+		</BeMade>
+		<Equip>
+			<Damage>1000</Damage>
+			<AttackSpeed>100</AttackSpeed>
+			<AttackRange>200</AttackRange>
+		</Equip>
+	</Item>
+	</ThingDef>
+
+</List></ThingDefs>

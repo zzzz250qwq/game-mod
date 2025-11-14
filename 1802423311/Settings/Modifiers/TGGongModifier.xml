@@ -1,0 +1,359 @@
+<ModifierDefs><List>
+
+
+	<Modifier Name="TG_Esoterica_a1" Type="Normal">
+		<DisplayName>TG_Esoterica_a1</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0.5,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcLingMaxValue" BAddP="0.2"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="TG_Esoterica_a2" Type="Normal">
+		<DisplayName>TG_Esoterica_a2</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0.5,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="LingAbsorbSpeed" AddV="15"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="TG_Esoterica_a3" Type="Normal">
+		<DisplayName>TG_Esoterica_a3</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Skills>
+			<li Name="Qi" Level="5"/>
+		</Skills>
+	</Modifier> 
+
+	<Modifier Name="TG_Esoterica_a4" Type="Normal">
+		<DisplayName>TG_Esoterica_a4</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0.5,0.5,0,0,0</BaseFive>
+		<Properties>
+			<li Name="LingAbsorbSpeed" AddV="15"/>
+			<li Name="MaxAge" AddV="60"/>
+		</Properties>
+	</Modifier> 
+                                                          
+	<Modifier Name="TG_Esoterica_a5" Type="Normal">
+		<DisplayName>TG_Esoterica_a5</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="MaxAge" AddV="-30"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="TG_Esoterica_a6" Type="Normal">
+		<DisplayName>TG_Esoterica_a6</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0.5,0,0,0.5,0.5</BaseFive>
+		<Properties>
+			<li Name="NpcLingMaxValue" BAddP="0.2"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="TG_Esoterica_b1" Type="Normal">
+		<DisplayName>TG_Esoterica_b1</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>1,0,0,0,1</BaseFive>
+		<Properties>
+			<li Name="NpcFight_SpellPowerAddP" AddP="16"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="32"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="TG_Esoterica_b2" Type="Normal">
+		<DisplayName>TG_Esoterica_b2</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<NoFog>1</NoFog>
+		<BaseFive>1,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_SpellPowerAddP" AddP="32"/>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="16"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="TG_Esoterica_b3" Type="Normal">
+		<DisplayName>TG_Esoterica_b3</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="16"/>
+			<li Name="NpcLingMaxValue" AddP="5"/>
+		</Properties>
+	</Modifier> 
+                                                          
+	<Modifier Name="TG_Esoterica_b4" Type="Normal">
+		<DisplayName>TG_Esoterica_b4</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="WorldMapFlySpeedAddP" AddV="1"/>
+			<li Name="MoveSpeed" AddP="5"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="TG_Esoterica_b5" Type="Normal">
+		<DisplayName>TG_Esoterica_b5</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="LingAbsorbSpeed" AddV="30"/>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="1.5"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="TG_Esoterica_b6" Type="Normal">
+		<DisplayName>TG_Esoterica_b6</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="MaxAge" AddV="-40"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="TG_Esoterica_b7" Type="Normal">
+		<DisplayName>TG_Esoterica_b7</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>2,1,0,1,1</BaseFive>
+	</Modifier> 
+
+	<Modifier Name="TG_Esoterica_c1" Type="Normal">
+		<DisplayName>TG_Esoterica_c1</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="72"/>
+			<li Name="NpcFight_SpellPowerAddP" AddP="72"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="TG_Esoterica_c2" Type="Normal">
+		<DisplayName>TG_Esoterica_c2</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="LingAbsorbSpeed" AddV="30"/>
+			<li Name="NpcLingMaxValue" AddP="5"/>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="2"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="TG_Esoterica_c3" Type="Normal">
+		<DisplayName>TG_Esoterica_c3</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="WorldMapFlySpeedAddP" AddV="12"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="TG_Esoterica_c4" Type="Normal">
+		<DisplayName>TG_Esoterica_c4</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="2"/>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="32"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="TG_Esoterica_c5" Type="Normal">
+		<DisplayName>TG_Esoterica_c5</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="32"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="32"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="TG_Esoterica_c6" Type="Normal">
+		<DisplayName>TG_Esoterica_c6</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,2,2</BaseFive>
+		<Properties>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="2"/>
+			<li Name="NpcLingMaxValue" AddP="5"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="TG_Esoterica_c7" Type="Normal">
+		<DisplayName>TG_Esoterica_c7</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="LingAbsorbSpeed" AddV="30"/>
+			<li Name="NpcFight_SpellPowerAddP" AddP="36"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="TG_Esoterica_c8" Type="Normal">
+		<DisplayName>TG_Esoterica_c8</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="LingAbsorbSpeed" AddV="45"/>
+			<li Name="MaxAge" AddV="240"/>
+			<li Name="NpcFight_SpellPowerAddP" AddP="72"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="TG_Esoterica_c9" Type="Normal">
+		<DisplayName>TG_Esoterica_c9</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>1,0,0,0,1</BaseFive>
+		<Properties>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="3"/>
+			<li Name="NpcLingMaxValue" AddP="15"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="TG_Esoterica_c10" Type="Normal">
+		<DisplayName>TG_Esoterica_c10</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcFight_SpellPowerAddP" AddP="36"/>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="18"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="TG_Esoterica_d1" Type="Normal">
+		<DisplayName>TG_Esoterica_d1</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcLingMaxValue" AddP="30"/>
+			<li Name="ToleranceTMax" AddV="500"/>
+			<li Name="ToleranceTMin" AddV="-100"/>
+			<li Name="PainTolerance" AddV="10"/>
+			<li Name="RecoveryPower" AddP="10"/>
+			<li Name="WaterConsumeConstant" AddV="-1"/>
+			<li Name="NutritionConsumeConstant" AddV="-1"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="TG_Esoterica_d2" Type="Normal">
+		<DisplayName>TG_Esoterica_d2</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,2,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.4"/>
+			<li Name="NpcFight_SpellPowerAddP" AddP="72"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="TG_Esoterica_d3" Type="Normal">
+		<DisplayName>TG_Esoterica_d3</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="MaxAge" AddV="-160"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="TG_Esoterica_d4" Type="Normal">
+		<DisplayName>TG_Esoterica_d4</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="LingAbsorbSpeed" AddV="1"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="TG_Esoterica_d5" Type="Normal">
+		<DisplayName>TG_Esoterica_d5</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="BaseEmotionAddV" AddV="250"/>
+   
+			<li Name="MindStateBaseValue" AddV="100"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="TG_Esoterica_d6" Type="Normal">
+		<DisplayName>TG_Esoterica_d6</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="10"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="TG_Esoterica_e1" Type="Normal">
+		<DisplayName>TG_Esoterica_e1</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="WorldMapFlySpeedAddP" AddV="500"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="TG_Esoterica_e2" Type="Normal">
+		<DisplayName>TG_Esoterica_e2</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcFight_SpellPowerAddP" AddP="200"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="TG_Esoterica_e3" Type="Normal">
+		<DisplayName>TG_Esoterica_e3</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcLingMaxValue" AddP="60"/>
+			<li Name="NpcLingMaxValue" BAddP="2"/>
+		</Properties>
+	</Modifier> 
+
+</List></ModifierDefs>

@@ -1,0 +1,18 @@
+﻿<Magics><List>
+
+
+	<Magic Name="TG_Magic_F1" Type="Class">
+		<DisplayName>五行变</DisplayName>
+		<Desc>突破五行变，成功掌握五行奥义，将五行元素化为实体，能以鸿蒙之力任意模仿该属性。</Desc>
+		<Icon>Spr\Ui\TG_10.png</Icon>
+		<Kind>None</Kind>
+		<Ani>shentong2</Ani>
+		<Param1>10</Param1>
+		<CostLing>0</CostLing>
+		<CostAge>0</CostAge>
+		<Penalty>0</Penalty>
+		<SelectMode>None</SelectMode>
+		<ClassName>TG_FX</ClassName>
+	</Magic>
+
+</List></Magics>

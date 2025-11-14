@@ -1,0 +1,18 @@
+﻿<Esotericas><List>
+	<Esoterica Name="TG_1">
+		<DisplayName>太古尊者的笔记</DisplayName>
+		<Desc>传说中的大能太古尊者飞升之后，留下的笔记，不知道记载了什么。</Desc>
+		<Hide>1</Hide>
+		<Element>None</Element>
+		<Type>None</Type>
+		<Difficulty>0</Difficulty>
+		<EffectDesc>获得地点信息：\n太古仙府\n太古鸿蒙石</EffectDesc>
+		<Places>
+			<li>Place_TG1</li>
+			<li>Place_TG2</li>
+		</Places>
+		<Secrets>
+			<li>2889</li>
+		</Secrets>
+	</Esoterica>
+</List></Esotericas>

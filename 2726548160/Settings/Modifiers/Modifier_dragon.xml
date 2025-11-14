@@ -1,0 +1,6 @@
+<ModifierDefs><List>	
+	<Modifier Name="modifier_yaoforcehuman" Type="Normal">
+		<MaxStack>1</MaxStack>
+		<LuaClassName>modifier_yaoforcehuman</LuaClassName>
+	</Modifier>
+</List></ModifierDefs>

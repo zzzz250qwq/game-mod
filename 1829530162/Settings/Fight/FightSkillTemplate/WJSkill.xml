@@ -1,0 +1,85 @@
+﻿<FightSkills><List>
+	
+
+	
+	<Skill Name="WJ_DamageSkill_1">
+		<DisplayName>天魔乱舞</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Damage</Kind>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>1</SingTime>
+		<CD>120</CD>
+		<LingCost>2400</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng4</CastAni>
+		<Value>800</Value>
+		<TargetCamp>Enemy</TargetCamp>
+		<Shape>Missile</Shape>
+		<SelectType>AllNpc</SelectType>
+		<MissileEffect>23</MissileEffect>
+		<HitEffect>86</HitEffect>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+			<p1>1</p1>
+			<p2>0</p2>
+			<p3>1</p3>
+			<p4>0</p4>
+		</Missile>
+	</Skill>
+
+	<Skill Name="WJ_SheildSkill_1">
+		<DisplayName>魔胎护盾</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Sheild</Kind>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>0.5</SingTime>
+		<CD>100</CD>
+		<LingCost>100</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng10</CastAni>
+		<Value>1.5</Value>
+		<Value2>60</Value2>
+		<TargetCamp>Friendly</TargetCamp>
+		<ClassName>MTHD</ClassName>
+		<Shape>Single</Shape>
+		<SelectType>Self</SelectType>
+		<HitEffect>59</HitEffect>
+	</Skill>
+
+	<Skill Name="WJ_Fabao_1">
+		<DisplayName>染魔锋芒</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Fabao</Kind>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>0.5</SingTime>
+		<CD>100</CD>
+		<LingCost>4000</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng8</CastAni>
+		<Value>5</Value>
+		<Value2>60</Value2>
+		<TargetCamp>Friendly</TargetCamp>
+		<ClassName>RMFM</ClassName>
+		<Shape>Single</Shape>
+		<SelectType>Self</SelectType>
+		<HitEffect>60</HitEffect>
+	</Skill>	
+
+	<Skill Name="WJ_Recovery_1">
+		<DisplayName>命消魂</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Health</Kind>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>0.5</SingTime>
+		<CD>20</CD>
+		<LingCost>0</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng7</CastAni>
+		<Value>25</Value>
+		<TargetCamp>Friendly</TargetCamp>
+		<Shape>Single</Shape>
+		<ClassName>MXHZJ</ClassName>
+		<SelectType>Self</SelectType>
+		<HitEffect>48</HitEffect>
+	</Skill>	
+
+</List></FightSkills>

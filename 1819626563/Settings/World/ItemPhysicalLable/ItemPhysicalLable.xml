@@ -1,0 +1,150 @@
+﻿<PhysicalLables><List>
+
+	<!--基础标签-->
+	<Lable Name="PhysicalLables_JinD"> <!--金-->
+		<Effects>
+			<li Kind="AttackPower" Addp="0.1"/>
+			<li Kind="MaxLing" Addp="0.1"/>
+			<li Kind="LingRecover" Addp="0.1"/>
+			<li Kind="FlySpeed" Addp="0.1"/>
+			<li Kind="RotSpeed" Addp="0.1"/>
+			<li Kind="KnockBackAddition" Addv="0.25"/>
+			<li Kind="KnockBackResistance" Addv="0.25"/>
+			<li Kind="TailLenght" Addp="0.5"/>
+		</Effects>
+	</Lable>
+	<Lable Name="PhysicalLables_Mu"> 
+		<Effects>
+			<li Kind="AttackPower" Addp="0.1"/>
+			<li Kind="MaxLing" Addp="0.1"/>
+			<li Kind="LingRecover" Addp="0.1"/>
+			<li Kind="FlySpeed" Addp="0.1"/>
+			<li Kind="RotSpeed" Addp="0.1"/>
+			<li Kind="KnockBackAddition" Addv="0.25"/>
+			<li Kind="KnockBackResistance" Addv="0.25"/>
+			<li Kind="TailLenght" Addp="0.5"/>
+		</Effects>
+	</Lable>
+	<Lable Name="PhysicalLables_Shui"> 
+		<Effects>
+			<li Kind="AttackPower" Addp="0.5"/>
+			<li Kind="MaxLing" Addp="0.5"/>
+			<li Kind="LingRecover" Addp="0.5"/>
+			<li Kind="FlySpeed" Addp="0.5"/>
+			<li Kind="RotSpeed" Addp="0.5"/>
+			<li Kind="KnockBackAddition" Addv="0.5"/>
+			<li Kind="KnockBackResistance" Addv="0.5"/>
+			<li Kind="TailLenght" Addp="0.5"/>
+		</Effects>
+	</Lable>
+	<Lable Name="PhysicalLables_Huo"> 
+		<Effects>
+			<li Kind="AttackPower" Addp="0.5"/>
+			<li Kind="MaxLing" Addp="0.5"/>
+			<li Kind="LingRecover" Addp="0.5"/>
+			<li Kind="FlySpeed" Addp="0.5"/>
+			<li Kind="RotSpeed" Addp="0.5"/>
+			<li Kind="KnockBackAddition" Addv="0.5"/>
+			<li Kind="KnockBackResistance" Addv="0.5"/>
+			<li Kind="TailLenght" Addp="0.5"/>
+		</Effects>
+	</Lable>
+	<Lable Name="PhysicalLables_Tu"> 
+		<Effects>
+			<li Kind="AttackPower" Addp="0.5"/>
+			<li Kind="MaxLing" Addp="0.5"/>
+			<li Kind="LingRecover" Addp="0.5"/>
+			<li Kind="FlySpeed" Addp="0.5"/>
+			<li Kind="RotSpeed" Addp="0.5"/>
+			<li Kind="KnockBackAddition" Addv="0.5"/>
+			<li Kind="KnockBackResistance" Addv="0.5"/>
+			<li Kind="TailLenght" Addp="0.5"/>
+		</Effects>
+	</Lable>
+	<Lable Name="wushuxing"> 
+		<Effects>
+			<li Kind="AttackPower" Addp="0.5"/>
+			<li Kind="MaxLing" Addp="0.5"/>
+			<li Kind="LingRecover" Addp="0.5"/>
+			<li Kind="FlySpeed" Addp="0.5"/>
+			<li Kind="RotSpeed" Addp="0.5"/>
+			<li Kind="KnockBackAddition" Addv="0.5"/>
+			<li Kind="KnockBackResistance" Addv="0.5"/>
+			<li Kind="TailLenght" Addp="0.5"/>
+			<li Kind="Scale" Addp="-0.1"/>
+		</Effects>
+	</Lable>
+	
+	<!--进阶标签-->
+	
+	<Lable Name="liqi"> <!--锐器-->
+		<Effects>
+			<li Kind="AttackPower" Addp="1.2"/>
+			<li Kind="FlySpeed" Addp="1.2"/>
+			<li Kind="RotSpeed" Addp="1.2"/>
+			<li Kind="Scale" Addp="-0.1"/>
+		</Effects>
+	</Lable>
+	<Lable Name="BluntD"> <!--钝器-->
+		<Effects>
+			<li Kind="FlySpeed" Addp="0.2"/>
+			<li Kind="RotSpeed" Addp="0.2"/>
+			<li Kind="KnockBackAddition" Addv="0.2"/>
+		</Effects>
+	</Lable>
+
+	<Lable Name="SmallThing"> <!--极小物件-->
+		<Effects>
+			<li Kind="MaxLing" Addp="-0.4"/>
+			<li Kind="FlySpeed" Addp="0.4"/>
+			<li Kind="RotSpeed" Addp="0.4"/>
+			<li Kind="KnockBackAddition" Addv="-0.6"/>
+			<li Kind="KnockBackResistance" Addv="-0.6"/>
+			<li Kind="Scale" Addp="-0.5"/>
+			<li Kind="TailLenght" Addp="-0.5"/>
+			<li Kind="AttackRate" Addv="-0.2"/>
+		</Effects>
+	</Lable>
+	
+	<Lable Name="GreatThing_AttackLowD"> <!--圣物-小攻-->
+		<Effects>
+			<li Kind="AttackPower" Addp="1.6"/>
+		</Effects>
+	</Lable>
+	<Lable Name="GreatThing_AttackD"> <!--圣物-攻-->
+		<Effects>
+			<li Kind="AttackPower" Addp="1.6"/>
+		</Effects>
+	</Lable>
+	<Lable Name="GreatThing_LingD"> <!--圣物-灵-->
+		<Effects>
+			<li Kind="LingRecover" Addp="1600"/>
+			<li Kind="MaxLing" Addp="0.0001"/>
+		</Effects>
+	</Lable>
+	<Lable Name="GreatThing_KnockD"> <!--圣物-冲击-->
+		<Effects>
+			<li Kind="KnockBackAddition" Addv="16"/>
+			<li Kind="KnockBackResistance" Addv="16"/>
+		</Effects>
+	</Lable>
+	<Lable Name="GreatThing_RotD"> <!--圣物-灵敏-->
+		<Effects>
+			<li Kind="RotSpeed" Addp="1.6"/>
+		</Effects>
+	</Lable>
+	
+	<Lable Name="GreatThing_FlyD"> <!--圣物-快-->
+		<Effects>
+			<li Kind="FlySpeed" Addp="16"/>
+		</Effects>
+	</Lable>
+	
+	<Lable Name="Shit"> <!--Shit-->
+		<Damages><!--法宝物理-->	
+			<li PartName="TheWholeBody" Name="Shit" Rate="1"/>
+		</Damages>
+	</Lable>
+	
+	
+</List></PhysicalLables> 

@@ -1,0 +1,873 @@
+﻿<ModifierDefs><List>
+
+
+<!--
+	<Modifier Name="FH_Esoterica_5" Type="Normal">
+		<DisplayName>FH_Esoterica_5</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,1,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_BaseHitChance" AddV="10"/>基础命中
+			<li Name="NpcFight_BaseDodgeChance" AddV="10"/>基础闪避
+			<li Name="NpcFight_FabaoPowerAddP" AddP="10"/>法宝威力加成
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="10"/>法宝灵气恢复速度加成
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="5"/>法宝灵气最大值加成
+			<li Name="NpcFight_FabaoRepelDistanceAddV" AddV="5"/>法宝击退距离加成
+			<li Name="NpcFight_FabaoFlySpeedAddP" AddV="5"/>法宝飞行速度加成
+			<li Name="NpcFight_FabaoTurnSpeedAddP" AddV="5"/>法宝转向速度加成
+			<li Name="NpcFight_FabaoRepelResistanceAddV" AddV="5"/>法宝击退距离抗性
+			<li Name="NpcFight_FabaoTrailingLengthAddP" AddP="5"/>法宝拖尾长度加成
+			<li Name="NpcFight_SpellPowerAddP" AddP="20"/>术法伤害加成
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="1"/>护盾强度加成
+			<li Name="NpcFight_ShieldResistanceToJin" AddV="1"/>护盾金属性伤害抗性
+			<li Name="NpcFight_ShieldResistanceToMu" AddV="1"/>护盾木属性伤害抗性
+			<li Name="NpcFight_ShieldResistanceToShui" AddV="1"/>护盾水属性伤害抗性
+			<li Name="NpcFight_ShieldResistanceToHuo" AddV="1"/>护盾火属性伤害抗性
+			<li Name="NpcFight_ShieldResistanceToTu" AddV="1"/>护盾土属性伤害抗性
+			<li Name="BaseEmotionAddV" AddV="200"/>心情基础值
+			<li Name="MaxAge" AddV="9999"/>寿元
+			<li Name="VisionRadius" AddP="0"/>感知范围
+			<li Name="MoveSpeed" AddP="10"/>移动速度
+			<li Name="ComfyTMin" AddV="-200"/>最低舒适温度
+			<li Name="ComfyTMax" AddV="900"/>最高舒适温度
+			<li Name="ToleranceTMin" AddV="-273"/>最低极限温度
+			<li Name="ToleranceTMax" AddV="999"/>最高极限温度
+			<li Name="RecoveryPower" AddP="100"/>自然恢复力
+			<li Name="PainTolerance" AddP="200"/>疼痛极限
+			<li Name="NightmareHappenPercent" AddP="-1"/>噩梦发生几率
+			<li Name="NiceDreamHappenPercent" AddP="1"/>美梦发生几率
+			<li Name="PracticeFoodConsumeConstant" AddP="-1"/>精元消耗速度加成
+			<li Name="PracticeFoodRecoveryConstant" AddP="1"/>精元补充加成
+			<li Name="MagicDamageRecoveryPowerAddV" AddV="100"/>内门伤自然恢复力
+			<li Name="PotentialOfBasepracticeAddValue" AddV="10"/>潜力加值
+			<li Name="GodPenaltyAddV" AddV="-100"/>天谴加值
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="10"/>修炼速度加成
+			<li Name="MindStateBaseValue" AddV="200"/>心境的基础值
+			<li Name="SpeedOfMindStateCoefficient" AddP="-1"/>心境改变速度 心境稳定程度
+			<li Name="InspirationCoefficient" AddP="1"/>领悟悟性倍率
+			<li Name="LingAbsorbSpeed" AddP="10"/>灵气吸收速度加成
+			<li Name="FabaoMake_SpeedAddV" AddV="100"/>法宝炼制速度加值
+			<li Name="FabaoMake_SuccessRateAddV" AddV="100"/>法宝炼制成功率加值
+			<li Name="FabaoMake_QualityAddV" AddV="100"/>法宝炼制品质加值
+			<li Name="FabaoMake_LingInheritRateAddV" AddP="100"/>法宝炼制品阶加成
+			<li Name="FabaoMake_TwelveRateChance" AddV="4000"/>神器炼成基础几率
+			<li Name="DanMake_SpeedAddV" AddP="100"/>丹药炼制速度加值
+			<li Name="DanMake_SuccessRateAddV" AddP="100"/>丹药炼制成功率加值
+			<li Name="DanMake_YieldAddP" AddP="1"/>丹药炼制产量加值
+			<li Name="PracticeRateAddPFromDan" AddP="10"/>瓶颈突破概率加成系数
+			<li Name="WorldMapFlySpeedAddP" AddV="100"/>历练飞行速度
+			<li Name="ExperienceNeckTimeCostCoefficient" AddP="-1"/>历练型瓶颈时间放大系数
+			<li Name="NeckCountdownAddV" AddV="0"/>瓶颈倒计时推迟时间
+			<li Name="AbilityLvAddV" AddV="-100"/>道行加值
+			<li Name="ExperienceFindSpeedAddV" AddV="100"/>历练探索速度
+			<li Name="DisasterFightingSuccessChance" AddP="100"/>救灾成功率
+			<li Name="CleanSpeed" AddP="20"/>清洁速度
+			<li Name="GlobalEfficiency" AddP="20"/>全局工作速度
+			<li Name="SocialContactLevelAddValue" AddV="1"/>社交档位加值
+			<li Name="SocialInclination" AddV="1"/>社交倾向
+			<li Name="FightingProbabilityAddValue" AddV="-1"/>打架概率调整值
+			<li Name="SocialContactBaseSuccess" AddP="100"/>访客劝说基础成功率
+			<li Name="EnvironmentDiseaseAddP" AddV="-10"/>	环境生病概率倍率
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="1"/>提高10%的灵气护盾效率
+		</Properties>
+	</Modifier> 
+-->
+
+	<Modifier Name="WJ_Esoterica_A1" Type="Normal">
+		<DisplayName>屠道魔启</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Desc>完全浸入魔道，从此与正道不相往来。</Desc>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="-99999"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="WJ_Esoterica_A2" Type="Normal">
+		<DisplayName>WJ_Esoterica_A2</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcLingMaxValue" BAddV="200"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="WJ_Esoterica_A3" Type="Normal">
+		<DisplayName>WJ_Esoterica_A3</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="MaxAccumulativeLingAddV" AddV="800"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="WJ_Esoterica_A4" Type="Normal">
+		<DisplayName>WJ_Esoterica_A4</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="ExperiencePrestigeAddP" AddP="-0.1"/>
+			<li Name="ComfyTMin" AddV="-5"/>
+			<li Name="ComfyTMax" AddV="10"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="WJ_Esoterica_A5" Type="Normal">
+		<DisplayName>WJ_Esoterica_A5</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="ExperiencePrestigeAddP" AddP="-0.15"/>
+			<li Name="ComfyTMin" AddV="-20"/>
+			<li Name="ComfyTMax" AddV="40"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="WJ_Esoterica_A6" Type="Normal">
+		<DisplayName>WJ_Esoterica_A6</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="ExperiencePrestigeAddP" AddP="-0.25"/>
+			<li Name="ToleranceTMin" AddV="-80"/>
+			<li Name="ToleranceTMax" AddV="200"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="WJ_Esoterica_A7" Type="Normal">
+		<DisplayName>WJ_Esoterica_A7</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="ExperiencePrestigeAddP" AddP="-0.45"/>
+			<li Name="ToleranceTMin" AddV="-150"/>
+			<li Name="ToleranceTMax" AddV="600"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="WJ_Esoterica_A8" Type="Normal">
+		<DisplayName>WJ_Esoterica_A8</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcLingMaxValue" BAddV="100"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="WJ_Esoterica_A9" Type="Normal">
+		<DisplayName>WJ_Esoterica_A9</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="0.5"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="WJ_Esoterica_A10" Type="Normal">
+		<DisplayName>WJ_Esoterica_A10</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="1.2"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="WJ_Esoterica_A11" Type="Normal">
+		<DisplayName>WJ_Esoterica_A11</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="2.1"/>
+			<li Name="NpcFight_FabaoNum" AddV="1"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="WJ_Esoterica_A12" Type="Normal">
+		<DisplayName>WJ_Esoterica_A12</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_SpellPowerAddP" AddP="1.8"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="WJ_Esoterica_A13" Type="Normal">
+		<DisplayName>WJ_Esoterica_A13</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_SpellPowerAddP" AddP="3.1"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="WJ_Esoterica_A14" Type="Normal">
+		<DisplayName>WJ_Esoterica_A14</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_SpellPowerAddP" AddP="5"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="WJ_Esoterica_A15" Type="Normal">
+		<DisplayName>WJ_Esoterica_A15</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.02"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="WJ_Esoterica_A16" Type="Normal">
+		<DisplayName>WJ_Esoterica_A16</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.05"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="WJ_Esoterica_A17" Type="Normal">
+		<DisplayName>WJ_Esoterica_A17</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.12"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="WJ_Esoterica_A18" Type="Normal">
+		<DisplayName>WJ_Esoterica_A18</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcLingMaxValue" BAddP="0.5"/>
+			<li Name="NpcFight_SpellPowerAddP" AddP="8"/>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="6"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.2"/>
+			<li Name="NpcFight_ShieldResistanceToJin" AddV="0.08"/>
+			<li Name="NpcFight_ShieldResistanceToMu" AddV="0.08"/>
+			<li Name="NpcFight_ShieldResistanceToShui" AddV="0.08"/>
+			<li Name="NpcFight_ShieldResistanceToHuo" AddV="0.08"/>
+			<li Name="NpcFight_ShieldResistanceToTu" AddV="0.08"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="WJ_Esoterica_A19" Type="Normal">
+		<DisplayName>WJ_Esoterica_A19</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>30</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+	</Modifier>
+	
+	<Modifier Name="WJ_Esoterica_A20" Type="Normal">
+		<DisplayName>染魔利刃</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+	</Modifier>
+
+	<Modifier Name="WJ_Esoterica_A21" Type="Normal">
+		<DisplayName>染魔夺命</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+	</Modifier>
+
+	<Modifier Name="WJ_Esoterica_A22" Type="Normal">
+		<DisplayName>WJ_Esoterica_A22</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>30</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+	</Modifier>
+
+	<Modifier Name="WJ_Esoterica_A23" Type="Normal">
+		<DisplayName>魔婴附体</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+	</Modifier>
+
+	<Modifier Name="WJ_Esoterica_A24" Type="Normal">
+		<DisplayName>魔神护体</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+	</Modifier>
+	
+	<Modifier Name="WJ_Esoterica_A35" Type="Normal">
+		<DisplayName>WJ_Esoterica_A35</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>-30,0,0,0,0</BaseFive>
+	</Modifier>
+	
+	<Modifier Name="WJ_Esoterica_A36" Type="Normal">
+		<DisplayName>WJ_Esoterica_A36</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,-30,0,0,0</BaseFive>
+	</Modifier>
+	
+	<Modifier Name="WJ_Esoterica_A37" Type="Normal">
+		<DisplayName>WJ_Esoterica_A37</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,-30,0,0</BaseFive>
+	</Modifier>
+	
+	<Modifier Name="WJ_Esoterica_A38" Type="Normal">
+		<DisplayName>WJ_Esoterica_A38</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,-30,0</BaseFive>
+	</Modifier>
+	
+	<Modifier Name="WJ_Esoterica_A39" Type="Normal">
+		<DisplayName>WJ_Esoterica_A39</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,-30</BaseFive>
+	</Modifier>
+	
+	<Modifier Name="WJ_Esoterica_A74" Type="Normal">
+		<DisplayName>WJ_Esoterica_A74</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+			<Skills>
+				<li Name="Fabao" Level="-10"/>
+			</Skills>
+	</Modifier>
+	
+	<Modifier Name="WJ_Esoterica_A75" Type="Normal">
+		<DisplayName>WJ_Esoterica_A75</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+			<Skills>
+				<li Name="FightSkill" Level="-10"/>
+			</Skills>
+	</Modifier>
+	
+	<Modifier Name="WJ_Esoterica_A76" Type="Normal">
+		<DisplayName>WJ_Esoterica_A76</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+			<Skills>
+				<li Name="Barrier" Level="-10"/>
+			</Skills>
+	</Modifier>
+	
+	<Modifier Name="WJ_Esoterica_A77" Type="Normal">
+		<DisplayName>WJ_Esoterica_A77</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+			<Skills>
+				<li Name="Fabao" LevelOver="-10"/>
+			</Skills>
+	</Modifier>
+	
+	<Modifier Name="WJ_Esoterica_A78" Type="Normal">
+		<DisplayName>WJ_Esoterica_A78</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+			<Skills>
+				<li Name="FightSkill" LevelOver="-10"/>
+			</Skills>
+	</Modifier>
+	
+	<Modifier Name="WJ_Esoterica_A79" Type="Normal">
+		<DisplayName>WJ_Esoterica_A79</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+			<Skills>
+				<li Name="Barrier" LevelOver="-10"/>
+			</Skills>
+	</Modifier>
+	
+	<Modifier Name="WJ_Esoterica_B1" Type="Normal">
+		<DisplayName>魔染状态</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Desc>以魔界特殊的能量激发自身强大效果。</Desc>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<LuaClassName>MRMR</LuaClassName>
+		<EffectBind>
+			<li Path="Effect/System/Shield/ChaosShield"/>
+		</EffectBind>
+	</Modifier> 
+	
+	<Modifier Name="WJ_Esoterica_B2" Type="Normal">
+		<DisplayName>战【魔染】</DisplayName>
+		<MaxStack>99999</MaxStack>
+		<Desc>以魔界特殊的能量激发自身强大效果。</Desc>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Scale>1</Scale>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="0.4"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="0.02"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="0.05"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="WJ_Esoterica_B3" Type="Normal">
+		<DisplayName>法【魔染】</DisplayName>
+		<MaxStack>99999</MaxStack>
+		<Desc>以魔界特殊的能量激发自身强大效果。</Desc>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Scale>1</Scale>
+		<Properties>
+			<li Name="NpcFight_SpellPowerAddP" AddP="0.055"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="0.1"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="WJ_Esoterica_B4" Type="Normal">
+		<DisplayName>护【魔染】</DisplayName>
+		<MaxStack>99999</MaxStack>
+		<Desc>以魔界特殊的能量激发自身强大效果。</Desc>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Scale>1</Scale>
+		<Properties>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.0006"/>
+			<li Name="NpcFight_ShieldConversionRate" AddV="0.0025"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="WJ_Esoterica_B5" Type="Normal">
+		<DisplayName>魔神状态</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Desc>以魔界特殊的能量激发自身强大效果。</Desc>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Scale>1</Scale>
+		<LuaClassName>MSBUFF</LuaClassName>
+		<Properties>
+			<li Name="NpcFight_SpellPowerAddP" AddP="2"/>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="4"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.01"/>
+			<li Name="NpcFight_ShieldResistanceToJin" AddV="0.02"/>
+			<li Name="NpcFight_ShieldResistanceToMu" AddV="0.02"/>
+			<li Name="NpcFight_ShieldResistanceToShui" AddV="0.02"/>
+			<li Name="NpcFight_ShieldResistanceToHuo" AddV="0.02"/>
+			<li Name="NpcFight_ShieldResistanceToTu" AddV="0.02"/>
+		</Properties>
+		<EffectBind>
+			<li Path="Effect/System/Shield/ChaosShield"/>
+			<li Path="Mod/WJMOSHEN/man_all1.fbx" Bip="Bip001"/>
+		</EffectBind>
+	</Modifier>
+
+	<Modifier Name="WJ_Esoterica_C1" Type="Normal">
+		<DisplayName>燃魔</DisplayName>
+		<MaxStack>20</MaxStack>
+		<Desc>每层降低五行属性护盾抗性2%</Desc>
+		<Duration>60</Duration>
+		<Display>1</Display>
+		<Properties>
+			<li Name="NpcFight_ShieldResistanceToJin" AddV="-0.02"/>
+			<li Name="NpcFight_ShieldResistanceToMu" AddV="-0.02"/>
+			<li Name="NpcFight_ShieldResistanceToShui" AddV="-0.02"/>
+			<li Name="NpcFight_ShieldResistanceToHuo" AddV="-0.02"/>
+			<li Name="NpcFight_ShieldResistanceToTu" AddV="-0.02"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="WJ_Esoterica_C2" Type="Normal">
+		<DisplayName>魄染</DisplayName>
+		<MaxStack>20</MaxStack>
+		<Desc>每层降低200%法宝威力</Desc>
+		<Duration>60</Duration>
+		<Display>1</Display>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="-2"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="WJ_Esoterica_C3" Type="Normal">
+		<DisplayName>魔神护体</DisplayName>
+		<MaxStack>20</MaxStack>
+		<Desc>每层增加15%五行护盾抗性。</Desc>
+		<Duration>60</Duration>
+		<Display>1</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_ShieldResistanceToJin" AddV="0.015"/>
+			<li Name="NpcFight_ShieldResistanceToMu" AddV="0.015"/>
+			<li Name="NpcFight_ShieldResistanceToShui" AddV="0.015"/>
+			<li Name="NpcFight_ShieldResistanceToHuo" AddV="0.015"/>
+			<li Name="NpcFight_ShieldResistanceToTu" AddV="0.015"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="WJ_Esoterica_MK" Type="Normal">
+		<DisplayName>魔傀关闭</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<NpcModPath>Mod/GONGKUI/mokui2.FBX</NpcModPath>
+		<LuaClassName>MKSTOP</LuaClassName>
+		<EffectBind>
+			<li Path="Effect/A/Prefabs/Projectiles/Legacy/LightningProjectileSmallOld"/>
+		</EffectBind>
+	</Modifier>
+
+	<Modifier Name="WJ_Esoterica_GK" Type="Normal">
+		<DisplayName>工傀特效</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<NpcModPath>Mod/MOKUI/mokui1.FBX</NpcModPath>
+		<EffectBind>
+			<li Path="Effect/A/Prefabs/Projectiles/Legacy/LightningProjectileSmallOld"/>
+		</EffectBind>
+	</Modifier>
+
+	<Modifier Name="WJ_Esoterica_MK_Core" Type="Normal">
+		<DisplayName>魔傀加成</DisplayName>
+		<MaxStack>99999</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>0.01,0.01,0.01,0.01,0.01</BaseFive>
+		<Scale>1</Scale>
+		<Properties>
+			<li Name="MoveSpeed" AddP="0.002"/>
+			<li Name="NpcLingMaxValue" AddV="300"/>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="0.3"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.005"/>
+			<li Name="NpcFight_ShieldResistanceToJin" AddV="0.0002"/>
+			<li Name="NpcFight_ShieldResistanceToMu" AddV="0.0002"/>
+			<li Name="NpcFight_ShieldResistanceToShui" AddV="0.0002"/>
+			<li Name="NpcFight_ShieldResistanceToHuo" AddV="0.0002"/>
+			<li Name="NpcFight_ShieldResistanceToTu" AddV="0.0002"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="WJ_Esoterica_MK_1" Type="Normal">
+		<DisplayName>嗜血</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+	</Modifier>
+
+	<Modifier Name="WJ_Esoterica_MK_2" Type="Normal">
+		<DisplayName>强击</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+	</Modifier>
+
+	<Modifier Name="WJ_Esoterica_MK_3" Type="Normal">
+		<DisplayName>击落</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+	</Modifier>
+
+	<Modifier Name="WJ_Esoterica_MK_4" Type="Normal">
+		<DisplayName>巨化</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<LuaClassName>MKJH</LuaClassName>
+	</Modifier>
+
+	<Modifier Name="WJ_Esoterica_MK_5" Type="Normal">
+		<DisplayName>坚硬</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+		<Properties>
+			<li Name="NpcFight_ShieldResistanceToJin" AddV="0.2"/>
+			<li Name="NpcFight_ShieldResistanceToMu" AddV="0.2"/>
+			<li Name="NpcFight_ShieldResistanceToShui" AddV="0.2"/>
+			<li Name="NpcFight_ShieldResistanceToHuo" AddV="0.2"/>
+			<li Name="NpcFight_ShieldResistanceToTu" AddV="0.2"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="WJ_Esoterica_MK_6" Type="Normal">
+		<DisplayName>反甲</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+	</Modifier>
+
+	<Modifier Name="WJ_Esoterica_MK_7" Type="Normal">
+		<DisplayName>雷电</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+	</Modifier>
+
+	<Modifier Name="WJ_Esoterica_MK_8" Type="Normal">
+		<DisplayName>火焰</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+	</Modifier>
+
+	<Modifier Name="WJ_Esoterica_MK_9" Type="Normal">
+		<DisplayName>冰爆</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+	</Modifier>
+
+	<Modifier Name="WJ_Esoterica_MK_10" Type="Normal">
+		<DisplayName>地炸</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<BaseFive>0,0,0,0,0</BaseFive>
+	</Modifier>
+
+	<Modifier Name="WJ_Esoterica_Core" Type="Normal">
+		<DisplayName>魂魄</DisplayName>
+		<MaxStack>99999</MaxStack>
+		<Desc>以特殊方法收集的人间魂魄供自己修炼使用。</Desc>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+	</Modifier>
+	
+	<Modifier Name="WJ_Gong_Gold" Type="Normal">
+		<DisplayName>金丹</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Desc>金丹初成，血池现世。</Desc>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="MaxAge" AddV="30"/>
+
+			<li Name="NpcLingMaxValue" AddP="6"/>
+
+			<li Name="NpcFight_FabaoPowerAddP" AddP="1"/>
+
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="1"/>
+	
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="1"/>
+
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.1"/>
+
+			<li Name="NpcFight_SpellPowerAddP" AddP="2"/>
+
+			<li Name="NpcFight_SpellLingCostAddP" AddP="2"/>
+
+			<li Name="ToleranceTMin" AddV="-20"/>
+
+			<li Name="ToleranceTMax" AddV="80"/>
+
+			<li Name="FabaoMake_SuccessRateAddV" AddV="0.15"/>
+
+			<li Name="DanMake_SuccessRateAddV" AddV="0.1"/>
+
+			<li Name="WorldMapFlySpeedAddP" AddV="2"/>
+
+			<li Name="NutritionConsumeConstant" AddP="3"/>
+
+			<li Name="NutritionWaterAutoRecover" AddV="0.4"/>
+
+			<li Name="FatigueConsumeConstant" AddV="-0.5"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="XC_Gong_QR" Type="Normal">
+		<DisplayName>神智侵染</DisplayName>
+		<MaxStack>1000</MaxStack>
+		<Desc>逐步被血池中的冤魂影响心境。</Desc>
+		<Duration>200</Duration>
+		<Display>1</Display>
+		<Properties>
+			<li Name="MindStateBaseValue" AddV="-0.01"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="XC_Gong_KZ" Type="Normal">
+		<DisplayName>神智迷失</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Desc>在一段时间内迷失自我，暂时成为敌人。</Desc>
+		<Duration>1200</Duration>
+		<Display>1</Display>
+		<LuaClassName>XCKZ</LuaClassName>
+	</Modifier>
+
+	<Modifier Name="WJMOSHEN_EFFECT" Type="Normal">
+		<DisplayName>无极魔将</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Desc>无极魔将的特效</Desc>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<SpecialFlags>
+			<li>FLAG_NOMAGIC</li>
+			<li>FLAG_NONEED</li>
+			<li>FLAG_CANTBEMAGIC</li>
+			<li>FLAG_NOCOMMUNICATE</li>
+			<li>FLAG_NOMOOD</li>
+			<li>FLAG_NOTRUNAWAY</li>
+			<li>FLAG_NOSLEEP</li>
+			<li>FLAG_GODMODE</li>
+			<li>FLAG_CANTSELECT</li>
+		</SpecialFlags>
+		<EffectBind>
+			<li Path="Effect/A/Prefabs/Projectiles/Legacy/LightningProjectileOld" Bip="Bip_stone1"/>
+			<li Path="Effect/A/Prefabs/Projectiles/Legacy/LightningProjectileOld" Bip="Bip_stone2"/>
+			<li Path="Effect/A/Prefabs/Projectiles/Legacy/LightningProjectileOld" Bip="Bip_head1"/>
+			<li Path="Effect/A/Prefabs/Projectiles/Legacy/LightningProjectileOld" Bip="Bip_head2"/>
+			<li Path="Effect/A/Prefabs/Projectiles/Legacy/LightningProjectileOld" Bip="Bip_body1"/>
+			<li Path="Effect/A/Prefabs/Projectiles/Legacy/LightningProjectileOld" Bip="Bip_body2"/>
+			<li Path="Effect/A/Prefabs/Projectiles/Legacy/LightningProjectileOld" Bip="Bip_body3"/>
+			<li Path="Effect/A/Prefabs/Projectiles/Legacy/LightningProjectileOld" Bip="Bip_Lhand1"/>
+			<li Path="Effect/A/Prefabs/Projectiles/Legacy/LightningProjectileOld" Bip="Bip_Lhand2"/>
+			<li Path="Effect/A/Prefabs/Projectiles/Legacy/LightningProjectileOld" Bip="Bip_Lhand3"/>
+			<li Path="Effect/A/Prefabs/Projectiles/Legacy/LightningProjectileOld" Bip="Bip_Lhand4"/>
+			<li Path="Effect/A/Prefabs/Projectiles/Legacy/LightningProjectileOld" Bip="Bip_Rhand1"/>
+			<li Path="Effect/A/Prefabs/Projectiles/Legacy/LightningProjectileOld" Bip="Bip_Rhand2"/>
+			<li Path="Effect/A/Prefabs/Projectiles/Legacy/LightningProjectileOld" Bip="Bip_Rhand3"/>
+			<li Path="Effect/A/Prefabs/Projectiles/Legacy/LightningProjectileOld" Bip="Bip_Rhand4"/>
+		</EffectBind>
+	</Modifier>
+
+	<Modifier Name="WJ_Gong_Thunder3" Type="Normal">
+		<DisplayName>Gong_Thunder3</DisplayName>
+		<NpcModPath>Mod/SHUAI/man_body.FBX</NpcModPath>
+		<ModScale>0.3</ModScale>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="180"/>
+			<li Name="NpcLingMaxValue" AddP="40"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="10"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="10"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="10"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.4"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="8"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="8"/>
+			
+			<li Name="ToleranceTMin" AddV="-45"/>
+			<li Name="ToleranceTMax" AddV="550"/>
+			
+			<li Name="WorldMapFlySpeedAddP" AddV="5"/>
+			
+			<li Name="MindStateBaseValue" AddV="100"/>
+			<li Name="BaseEmotionAddV" AddV="200"/>
+			<li Name="RecoveryPower" AddP="20"/>
+			<li Name="PainTolerance" AddP="20"/>
+			<li Name="MagicDamageRecoveryPowerAddV" AddV="1"/>
+
+			<li Name="NutritionConsumeConstant" AddP="10"/>
+			<li Name="NutritionWaterAutoRecover" AddV="10"/>
+			<li Name="WaterConsumeConstant" AddV="-10"/>
+			<li Name="HappyConsumeConstant" AddV="-10"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="WJ_Gong_God" Type="Normal">
+		<DisplayName>Gong_God</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcLingMaxValue" AddV="10000"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="WJ_MoHuaLingShi" Type="Normal">
+		<DisplayName>WJ_MoHuaLingShi</DisplayName>
+		<MaxStack>999</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcLingMaxValue" AddV="-100"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="WJ_LingStone_Wait" Type="Normal">
+		<DisplayName>魔化灵石</DisplayName>
+		<Desc>需要一段时间才能失去对魔化灵石效果的抗性。</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>600</Duration>
+		<Display>1</Display>
+	</Modifier>
+
+</List></ModifierDefs>

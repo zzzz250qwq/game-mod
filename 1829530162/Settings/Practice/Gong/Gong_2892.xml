@@ -1,0 +1,394 @@
+﻿<Gongs><List>
+	<Gong Name="Gong_WJ"> 
+		<DisplayName>无极魔典</DisplayName>
+		<Desc>传说中魔界的至尊法典，为了提升修为而不择手段，故如其名，被天道所唾弃，没有极限的魔族圣典。</Desc>
+		<FiveBaseNeed>10,10,10,10,10</FiveBaseNeed>
+		<ElementKind>None</ElementKind>
+		<Skill> <!--chumo jiangdao guanding ciqi kaiguang cuiti bihu-->
+			<li>chumo</li>
+			<li>guanding</li>
+			<li>jiangdao</li>
+			<li>cuiti</li>
+		</Skill>
+		<Hide>3</Hide>
+		
+		
+		<Stages>
+			<Stage Name="Stage1" Level="1">
+				<DisplayName>吞噬期</DisplayName>
+				<Desc>以入魔之体修炼无极魔典，魔界之气为玄极魔气，进入修仙界之后需要把灵气化为魔气，故无法使用通常手段修炼。</Desc>
+				<Value>200000</Value>
+				<Necks>
+					<Neck Location="0.2" Kind="Chance">
+						<DisplayName>屠入魔道</DisplayName>
+						<Desc>[color=#D06508]\n此瓶颈气感越高突破成功率越高，需反复尝试，方能逐步突破。[/color]</Desc>
+						<CostTime>20</CostTime>
+						<SuccessChange>Qi_1_5_25</SuccessChange>
+						<FailedChangeAdd>Qi_1_5_25</FailedChangeAdd>
+					</Neck>
+
+					<Neck Location="0.5" Kind="Chance">
+						<DisplayName>屠道魔启</DisplayName>
+						<Desc>[color=#D06508]\n此瓶颈气感越高突破成功率越高，需反复尝试，方能逐步突破。[/color]</Desc>
+						<CostTime>20</CostTime>
+						<SuccessChange>Qi_1_5_25</SuccessChange>
+						<FailedChangeAdd>Qi_1_5_25</FailedChangeAdd>
+					</Neck>
+
+					<Neck Location="1" Kind="Work">
+						<DisplayName>魔气噬体</DisplayName>
+						<Desc>[color=#D06508]\n身体完全浸入魔道，需要重新感悟天地散发的魔界气息。[/color]</Desc>
+						<AddModifier>Gong_Qi</AddModifier>
+						<Esoterocas>
+						<li>WJ_Esoterica_A114</li>
+						</Esoterocas>
+					</Neck>
+				</Necks>
+			</Stage>
+
+			<Stage Name="Stage2" Level="3">
+				<DisplayName>潜魔期</DisplayName>
+				<Desc>在适应修行界的灵气之后，身体开始逐步向着魔界之躯变化。</Desc>
+				<Value>500000</Value>
+				<Necks>
+					<Neck Location="0.4" Kind="Chance">
+						<DisplayName>入魔之躯</DisplayName>
+						<Desc>[color=#D06508]\n此瓶颈气感越高突破成功率越高，需反复尝试，方能逐步突破。[/color]</Desc>
+						<CostTime>40</CostTime>
+						<SuccessChange>Qi_1_5_25</SuccessChange>
+						<FailedChangeAdd>Qi_1_5_25</FailedChangeAdd>
+					</Neck>
+				
+					<Neck Location="0.8" Kind="Chance">
+						<DisplayName>潜魔化身</DisplayName>
+						<Desc>[color=#D06508]\n此瓶颈气感越高突破成功率越高，需反复尝试，方能逐步突破。[/color]</Desc>
+						<CostTime>40</CostTime>
+						<SuccessChange>Qi_1_5_25</SuccessChange>
+						<FailedChangeAdd>Qi_1_5_25</FailedChangeAdd>
+					</Neck>
+					<Neck Location="1" Kind="Explore">
+						<DisplayName>凡间历练</DisplayName>
+						<Desc>[color=#D06508]\n此瓶颈需要到凡间四处历练感悟魔界气息方可突破。[/color]</Desc>
+						<ExploreValue>2</ExploreValue>
+						<Story>WJ_StoryBroken_1</Story>
+						<AddModifier>Gong_Qi</AddModifier>
+					</Neck>
+					
+					
+				</Necks>
+			</Stage>
+
+			<Stage Name="Stage3" Level="4">
+				<DisplayName>灵魔期</DisplayName>
+				<Desc>从潜魔突破之后晋升为灵魔，需要开始经历五极磨炼方能成就五维无极。</Desc>
+				<Value>1000000</Value>
+				<Necks>
+
+					<Neck Location="0.2" Kind="Chance">
+						<DisplayName>神识五极</DisplayName>
+						<Desc>[color=#D06508]\n此瓶颈神识越低越容易突破，学习五极-神识后突破概率变大。[/color]</Desc>
+						<CostTime>50</CostTime>
+						<SuccessChange>Perception_2_25_5</SuccessChange>
+					</Neck>
+
+					<Neck Location="0.4" Kind="Chance">
+						<DisplayName>根骨五极</DisplayName>
+						<Desc>[color=#D06508]\n此瓶颈根骨越低越容易突破，学习五极-根骨后突破概率变大。[/color]</Desc>
+						<CostTime>50</CostTime>
+						<SuccessChange>Physique_2_25_5</SuccessChange>
+					</Neck>
+
+					<Neck Location="0.6" Kind="Chance">
+						<DisplayName>魅力五极</DisplayName>
+						<Desc>[color=#D06508]\n此瓶颈魅力越低越容易突破，学习五极-魅力后突破概率变大。[/color]</Desc>
+						<CostTime>50</CostTime>
+						<SuccessChange>Charisma_2_25_5</SuccessChange>
+					</Neck>
+
+					<Neck Location="0.8" Kind="Chance">
+						<DisplayName>悟性五极</DisplayName>
+						<Desc>[color=#D06508]\n此瓶颈悟性越低越容易突破，学习五极-悟性后突破概率变大。[/color]</Desc>
+						<CostTime>50</CostTime>
+						<SuccessChange>Intelligence_2_25_5</SuccessChange>
+					</Neck>
+
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>机缘五极</DisplayName>
+						<Desc>[color=#D06508]\n此瓶颈机缘越低越容易突破，学习五极-机缘后突破概率变大。[/color]</Desc>
+						<CostTime>50</CostTime>
+						<SuccessChange>Luck_2_25_5</SuccessChange>
+						<AddModifier>Gong_Gold</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+			<Stage Name="Stage4" Level="6">
+				<DisplayName>元丹期</DisplayName>
+				<Desc>即将结成金丹，却因入魔之躯侵染其金丹而魔化。</Desc>
+				<Value>2500000</Value>
+				<Necks>
+					<Neck Location="0.9" Kind="Gold">
+						<DisplayName>魔化金丹</DisplayName>
+						<Desc>[color=#D06508]\n以魔典中特殊的秘法来结成特殊的魔化金丹，以供下一步邪脉血池建造。[/color]</Desc>
+					</Neck>
+
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>丹化血池</DisplayName>
+						<Desc>[color=#D06508]\n结完金丹后以自身金丹为代价引动魔界之力在自身周围建立一座血池以供自身修炼使用。[/color]</Desc>
+						<CostTime>100</CostTime>
+						<AddModifier>WJ_Gong_Gold</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+			<Stage Name="Stage5" Level="7">
+				<DisplayName>离识期</DisplayName>
+				<Desc>血池可以利用其与魔界的联系打通魔界与修仙界的神识渠道，可以通过神通将神识前往魔界进行神游。</Desc>
+				<Value>5000000</Value>
+				<Necks>
+				
+				
+					<Neck Location="0.1" Kind="Chance">
+						<DisplayName>灵识出窍</DisplayName>
+						<Desc>[color=#D06508]\n此瓶颈毫无加成且神识越高突破成功率越高。突破后将习得以神识沟通魔界的方式。[/color]</Desc>
+						<CostTime>200</CostTime>
+						<SuccessChange>Perception_1_5_25</SuccessChange>
+						<Esoterocas>
+						<li>WJ_Esoterica_A112</li>
+						</Esoterocas>
+					</Neck>
+					
+					<Neck Location="0.8" Kind="Chance">
+						<DisplayName>神游魔界</DisplayName>
+						<Desc>[color=#D06508]\n此瓶颈毫无加成且神识越高突破成功率越高。突破后以神识沟通魔界不再损伤神智。[/color]</Desc>
+						<CostTime>200</CostTime>
+						<SuccessChange>Perception_1_5_25</SuccessChange>
+						<Esoterocas>
+						<li>WJ_Esoterica_A113</li>
+						</Esoterocas>
+					</Neck>
+					
+					
+					<Neck Location="1" Kind="Explore">
+						<DisplayName>魔界气息</DisplayName>
+						<Desc>[color=#D06508]\n此瓶颈需要出门历练来感悟异界裂缝与魔界之间的联系。[/color]</Desc>
+						<ExploreValue>2</ExploreValue>
+						<Story>WJ_StoryBroken_2</Story>
+					</Neck>
+				</Necks>
+			</Stage>
+
+			<Stage Name="Stage6" Level="9">
+				<DisplayName>魔婴期</DisplayName>
+				<Desc>魔染修炼至小圆满，使其开始逐步侵染正在孕育的元婴之境，当突破战法护三个境界后，孕育中的元婴将完全魔化。</Desc>
+				<Value>10000000</Value>
+				<Necks>
+				<Neck Location="0.3" Kind="Chance">
+						<DisplayName>魔染-战</DisplayName>
+						<Desc>[color=#D06508]\n此瓶颈需要反复突破且突破成功率极低，御器技能等级越高，成功率越高。[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>Fabao_1_5_25</SuccessChange>
+						<FailedChangeAdd>Fabao_1_5_25</FailedChangeAdd>
+					</Neck>
+				
+				<Neck Location="0.6" Kind="Chance">
+						<DisplayName>魔染-法</DisplayName>
+						<Desc>[color=#D06508]\n此瓶颈需要反复突破且突破成功率极低，术法技能等级越高，成功率越高。[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>FightSkill_1_5_25</SuccessChange>
+						<FailedChangeAdd>FightSkill_1_5_25</FailedChangeAdd>
+					</Neck>
+					
+					<Neck Location="0.9" Kind="Chance">
+						<DisplayName>魔染-护</DisplayName>
+						<Desc>[color=#D06508]\n此瓶颈需要反复突破且突破成功率极低，护体技能等级越高，成功率越高。[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>Barrier_1_5_25</SuccessChange>
+						<FailedChangeAdd>Barrier_1_5_25</FailedChangeAdd>
+					</Neck>
+					
+					<Neck Location="1" Kind="Work">
+						<DisplayName>真魔出世</DisplayName>
+						<Desc>[color=#D06508]\n元婴即将魔化，需要化身为凡人提供能量供元婴蜕变，使自身从内而外化为真魔之身。[/color]</Desc>
+					</Neck>
+				</Necks>
+			</Stage>
+
+			<Stage Name="Stage7" Level="10">
+				<DisplayName>真魔期</DisplayName>
+				<Desc>元婴魔化，魔婴出世，真正从内而外成为魔界之人，无论是魂魄还是躯干皆是魔界之物。</Desc>
+				<Value>20000000</Value>
+				<Necks>
+					<Neck Location="0.3" Kind="Chance">
+						<DisplayName>御器无极</DisplayName>
+						<Desc>[color=#D06508]\n此瓶颈需要反复突破且无经验加成，御器技能等级越低，成功率越高。[/color]</Desc>
+						<CostTime>300</CostTime>
+						<SuccessChange>Fabao_2_5_25</SuccessChange>
+					</Neck>
+				
+					<Neck Location="0.6" Kind="Chance">
+						<DisplayName>术法无极</DisplayName>
+						<Desc>[color=#D06508]\n此瓶颈需要反复突破且无经验加成，术法技能等级越低，成功率越高。[/color]</Desc>
+						<CostTime>300</CostTime>
+						<SuccessChange>FightSkill_2_5_25</SuccessChange>
+					</Neck>
+					
+					<Neck Location="0.9" Kind="Chance">
+						<DisplayName>护体无极</DisplayName>
+						<Desc>[color=#D06508]\n此瓶颈需要反复突破且无经验加成，护体技能等级越低，成功率越高。[/color]</Desc>
+						<CostTime>300</CostTime>
+						<SuccessChange>Barrier_2_5_25</SuccessChange>
+					</Neck>
+
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>魔之极限</DisplayName>
+						<Desc>[color=#DC143C]\n【此瓶颈突破之后将渡九重雷劫，倘若没有足够的实力，请不要随意突破，否则将灰飞烟灭(难度极大，一定要准备好)】[/color]</Desc>
+						<CostTime>300</CostTime>
+						<Esoterocas>
+						<li>WJ_Esoterica_A86</li>
+						</Esoterocas>
+					</Neck>
+				</Necks>
+			</Stage>
+
+			<Stage Name="Stage8" Level="11">
+				<DisplayName>魔劫期</DisplayName>
+				<Desc>魔典已经修炼将至大圆满，天道不甘苍生泯灭，因此降下九重极阳大劫来阻止其晋升魔神。</Desc>
+				<Value>9</Value>
+				<Necks>
+					<Neck Location="0.12" Kind="Thunder">
+						<DisplayName>一重雷劫</DisplayName>
+						<Desc>[color=#7FFF00]\n九重雷劫中的第一劫【伴生雷劫】，威力甚小，不足为惧。[/color]</Desc>
+						<ThunderValue>500000</ThunderValue>
+						<NeckCountdown>600</NeckCountdown>
+					</Neck>
+
+					<Neck Location="0.24" Kind="Thunder">
+						<DisplayName>二重雷劫</DisplayName>
+						<Desc>[color=#006400]\n九重雷劫中的第二劫【伴生雷劫】，威力较小，通常情况下安然无恙。[/color]</Desc>
+						<ThunderValue>1000000</ThunderValue>
+						<NeckCountdown>600</NeckCountdown>
+					</Neck>
+
+					<Neck Location="0.36" Kind="Thunder">
+						<DisplayName>三重雷劫</DisplayName>
+						<Desc>[color=#00FFFF]\n九重雷劫中的第三劫【伴生雷劫】，威力一般，以不变应万变。[/color]</Desc>
+						<ThunderValue>2500000</ThunderValue>
+						<NeckCountdown>600</NeckCountdown>
+						<AddModifier>Gong_Thunder1</AddModifier>
+					</Neck>
+
+					<Neck Location="0.48" Kind="Thunder">
+						<DisplayName>四重雷劫</DisplayName>
+						<Desc>[color=#00CED1]\n九重雷劫中的第四劫【伴生雷劫】，威力较大，请小心应对。[/color]</Desc>
+						<ThunderValue>5000000</ThunderValue>
+						<NeckCountdown>600</NeckCountdown>
+					</Neck>
+
+					<Neck Location="0.60" Kind="Thunder">
+						<DisplayName>五重雷劫</DisplayName>
+						<Desc>[color=#FFFF00]\n九重雷劫中的第五劫，前面的雷劫仅仅为其伴生雷劫，但是其威力不容小视。[/color]</Desc>
+						<ThunderValue>10000000</ThunderValue>
+						<NeckCountdown>600</NeckCountdown>
+					</Neck>
+
+					<Neck Location="0.72" Kind="Thunder">
+						<DisplayName>六重雷劫</DisplayName>
+						<Desc>[color=#FFA500]\n九重雷劫中的第六劫，从此劫开始，雷劫的威力开始质变，真正的大劫正在酝酿。[/color]</Desc>
+						<ThunderValue>20000000</ThunderValue>
+						<NeckCountdown>600</NeckCountdown>
+						<AddModifier>Gong_Thunder2</AddModifier>
+					</Neck>
+
+					<Neck Location="0.84" Kind="Thunder">
+						<DisplayName>七重雷劫</DisplayName>
+						<Desc>[color=#0000FF]\n九重雷劫中的第七劫，倒数第三劫，威力极其巨大，一不小心可能就会陷入万劫不复之地。[/color]</Desc>
+						<ThunderValue>40000000</ThunderValue>
+						<NeckCountdown>600</NeckCountdown>
+					</Neck>
+
+					<Neck Location="0.96" Kind="Thunder">
+						<DisplayName>八重雷劫</DisplayName>
+						<Desc>[color=#FF0000]\n九重雷劫中的第八劫，倒数第二劫，其威力比前面七重威力相加更甚猛烈，稍有不慎则灰飞烟灭。[/color]</Desc>
+						<ThunderValue>80000000</ThunderValue>
+						<NeckCountdown>600</NeckCountdown>
+					</Neck>
+
+					<Neck Location="1" Kind="Thunder">
+						<DisplayName>九重雷劫</DisplayName>
+						<Desc>[color=#8A2BE2]\n九重雷劫中的第九劫，又称重阳劫，万物惧灰，由天道所降下的最强的劫，传闻突破此劫之后将能无视天道所为。[/color]</Desc>
+						<ThunderValue>100000000</ThunderValue>
+						<NeckCountdown>600</NeckCountdown>
+						<AddModifier>WJ_Gong_Thunder3</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+			<Stage Name="Stage9" Level="12">
+				<DisplayName>魔神期</DisplayName>
+				<Desc>渡过九重极阳雷劫后，天道无法阻止其所为，天下苍生岌岌可危，魔界侵染修仙界，四处生灵涂炭，为魔神降临献祭大量的祭品。</Desc>
+				<Value>30000000</Value>
+				<Necks>
+
+					<Neck Location="0.125" Kind="Explore">
+						<DisplayName>魔乱天下</DisplayName>
+						<Desc>[color=#D06508]\n此瓶颈需要四处历练引起血腥之争以供满足魔神降临的祭品。[/color]</Desc>
+						<ExploreValue>4</ExploreValue>
+						<Story>WJ_StoryBroken_3</Story>
+					</Neck>
+
+					<Neck Location="0.25" Kind="Explore">
+						<DisplayName>魔乱天下</DisplayName>
+						<Desc>[color=#D06508]\n此瓶颈需要四处历练引起血腥之争以供满足魔神降临的祭品。[/color]</Desc>
+						<ExploreValue>4</ExploreValue>
+						<Story>WJ_StoryBroken_4</Story>
+					</Neck>
+
+					<Neck Location="0.375" Kind="Explore">
+						<DisplayName>魔乱天下</DisplayName>
+						<Desc>[color=#D06508]\n此瓶颈需要四处历练引起血腥之争以供满足魔神降临的祭品。[/color]</Desc>
+						<ExploreValue>4</ExploreValue>
+						<Story>WJ_StoryBroken_5</Story>
+					</Neck>
+
+					<Neck Location="0.5" Kind="Explore">
+						<DisplayName>魔乱天下</DisplayName>
+						<Desc>[color=#D06508]\n此瓶颈需要四处历练引起血腥之争以供满足魔神降临的祭品。[/color]</Desc>
+						<ExploreValue>4</ExploreValue>
+						<Story>WJ_StoryBroken_6</Story>
+					</Neck>
+
+					<Neck Location="0.625" Kind="Explore">
+						<DisplayName>魔乱天下</DisplayName>
+						<Desc>[color=#D06508]\n此瓶颈需要四处历练引起血腥之争以供满足魔神降临的祭品。[/color]</Desc>
+						<ExploreValue>4</ExploreValue>
+						<Story>WJ_StoryBroken_7</Story>
+					</Neck>
+
+					<Neck Location="0.75" Kind="Explore">
+						<DisplayName>魔乱天下</DisplayName>
+						<Desc>[color=#D06508]\n此瓶颈需要四处历练引起血腥之争以供满足魔神降临的祭品。[/color]</Desc>
+						<ExploreValue>4</ExploreValue>
+						<Story>WJ_StoryBroken_8</Story>
+					</Neck>
+
+					<Neck Location="0.875" Kind="Explore">
+						<DisplayName>魔乱天下</DisplayName>
+						<Desc>[color=#D06508]\n此瓶颈需要四处历练引起血腥之争以供满足魔神降临的祭品。[/color]</Desc>
+						<ExploreValue>4</ExploreValue>
+						<Story>WJ_StoryBroken_9</Story>
+					</Neck>
+
+					<Neck Location="1" Kind="God">
+						<DisplayName>魔神降临</DisplayName>
+						<Desc>[color=#D06508]\n魔乱天下后，祭品足够，真正的魔界之神降临于修仙界，世界的格局开始大乱。[/color]</Desc>
+						<AddModifier>WJ_Gong_God</AddModifier>
+						<Esoterocas>
+						<li>WJ_Esoterica_A91</li>
+						</Esoterocas>
+					</Neck>	
+				</Necks>
+			</Stage>
+		</Stages>
+	</Gong>
+</List></Gongs>

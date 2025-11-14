@@ -1,0 +1,1035 @@
+﻿<ThingDefs><List>
+	
+	<ThingDef Type="Item" Name="Item_XuanYuanSword" Parent="WeaponBase">
+	<ThingName>轩辕剑</ThingName>
+	<TexPath>Spr\object\object_XuanYuanSword.png</TexPath>
+	<TexScale>0.5</TexScale>
+	<MaxStack>1</MaxStack>
+	<ElementKind>Jin</ElementKind>	
+	<Desc>由众神采首山之铜为黄帝所铸，后传与夏禹。剑身一面刻日月星辰，一面刻山川草木。剑柄一面书农耕畜养之术，一面书四海一统之策。其内蕴藏无穷之力，为斩妖除魔的神剑。</Desc>
+	<Beauty>15</Beauty>
+	<MaxHitPoints>1000000</MaxHitPoints>
+	<Rate>24</Rate>
+	<Item Lable="Weapon">
+        <NotRandom>1</NotRandom>
+		<FabaoSuffix>★上古神剑★</FabaoSuffix>	
+		<PhysicalLables>
+			<li>liqi</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+			</PhysicalLables>
+		<BeMade>
+			<WorkToMake>200</WorkToMake>
+			<Quality>12</Quality>
+			<ArtDesc></ArtDesc>
+			<CostItems>
+					<Item name = "Item_StarEssenceBlock" count = "50"/>
+					<Item name = "Item_DarksteelBlock" count = "100"/>
+					<Item name = "Item_JinEssence" count = "1"/>
+			</CostItems>
+		</BeMade> 
+		<!--<Rot>
+			<RotSpeed>0.0005</RotSpeed>
+			<DaysToRotStart>0</DaysToRotStart>
+			<TempMin>10</TempMin>
+			<LingMax>0</LingMax>
+		</Rot>-->
+		<Equip>
+			<Damage>500</Damage>
+			<AttackSpeed>100</AttackSpeed>
+			<AttackRange>3</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Jin_XuanYuanSwordLight" Rate="1.5"/>
+				<li PartKind="Flesh" Name="Jin_XuanYuanSwordLight" Rate="1.5"/>
+				<li PartKind="Organ" Name="Jin_XuanYuanSwordLight" Rate="1.5"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+                        <SpecialAbility>
+			     <Ability Kind="HitCountCostSkill" nParam1="2"  sParam1="DamageSkill_4" Desc="每2次攻击会对目标敌人发动一次法术"/>
+			     <Ability Kind="Sync_AddFlag" sParam1="FLAG_ITEM_RESURRECTION" nParam1 = "1" Desc="以破碎为代价，抵挡一次死亡并恢复所有伤害。" />
+			     <Ability Kind="HitCountAddMirror" nParam1="3" fParam1="5" Desc="每攻击3次，产生1道剑光分化，持续5秒"/>
+			     <Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="1" nParam1="0" sParam1="Mu" Desc="对木属性目标伤害加深100%"/>
+			     <Ability Kind="HitCountAddSubColdDown" nParam1="2" fParam1="1000" Desc="每2次攻击会减少1000秒技能CD。"/>
+			     <Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="0.5" nParam1="2" Desc="与法宝拼斗时，造成1.5倍伤害。"/>
+			     <Ability Kind="AtkRateDamageAddp" fParam1="0.5" fParam2="4" nParam1="0" Desc="造成伤害时，有50%的几率造成5倍伤害。"/>
+			     <Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="0.5" nParam1="1" Desc="攻击敌方本体时，造成1.5倍伤害。"/>
+			     <Ability Kind="HitCountAddMirror" nParam1="3" nParam2="9" fParam1="5" Desc="每攻击3次，产生9道蚊须分形，持续5秒。"/>
+			</SpecialAbility>
+			<WeaponKind>Sword</WeaponKind>
+			<ModPath>Mod/Prop/Weapon/weapon_jian6</ModPath>	
+		</Equip>
+	</Item>
+	<Ling>
+		<AddionLing>500</AddionLing>
+		<AddionRadius>4</AddionRadius>
+		<AddionFailing>1</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0.1</Attenuation>
+		<Absorption>10</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>			
+	</ThingDef>	
+
+	<ThingDef Type="Item" Name="Item_PanGuAxe" Parent="WeaponBase">
+	<ThingName>盘古斧</ThingName>
+	<TexPath>Spr\object\object_PanGuAxe.png</TexPath>
+	<TexScale>0.2</TexScale>
+	<MaxStack>1</MaxStack>
+	<ElementKind>None</ElementKind>	
+	<Desc>传说天地混沌之初，盘古由睡梦醒来，见天地晦黯，遂拿一巨大之斧劈开天与地，自此才有我们之世界、宇宙。此斧拥有分天开地、穿梭太虚之力，威力不下轩辕剑。</Desc>
+	<Beauty>15</Beauty>
+	<Rate>24</Rate>
+	<Item Lable="Weapon">
+<NotRandom>1</NotRandom>	
+		<PhysicalLables>
+			<li>ruiqi</li>
+		</PhysicalLables>		
+		<BeMade>
+			<WorkToMake>2000</WorkToMake>
+			<Quality>12</Quality>
+			<ArtDesc></ArtDesc>
+			<CostItems>
+					<Item name = "Item_StarEssence" count = "50"/>
+					<Item name = "Item_SkyStone" count = "50"/>
+					<Item name = "Item_Water" count = "100"/>
+			</CostItems>
+		</BeMade> 
+		<Equip>
+			<Damage>9999999</Damage>
+			<AttackSpeed>1.5</AttackSpeed>
+			<AttackRange>1000</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="None_SpacePower" Rate="0.3"/>
+				<li PartKind="Flesh" Name="None_SpacePower" Rate="0.3"/>
+				<li PartKind="Organ" Name="None_SpacePower" Rate="0.4"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+                       <SpecialAbility>
+			     <Ability Kind="HitCountCostSkill" nParam1="2"  sParam1="DamageSkill_4" Desc="每2次攻击会对目标敌人发动一次法术"/>
+			     <Ability Kind="Sync_AddFlag" sParam1="FLAG_ITEM_RESURRECTION" nParam1 = "1" Desc="以破碎为代价，抵挡一次死亡并恢复所有伤害。" />
+			     <Ability Kind="HitCountAddMirror" nParam1="3" fParam1="5" Desc="每攻击3次，产生1道剑光分化，持续5秒"/>
+			     <Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="1" nParam1="0" sParam1="Mu" Desc="对木属性目标伤害加深100%"/>
+			     <Ability Kind="HitCountAddSubColdDown" nParam1="2" fParam1="1000" Desc="每2次攻击会减少1000秒技能CD。"/>
+			     <Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="0.5" nParam1="2" Desc="与法宝拼斗时，造成1.5倍伤害。"/>
+			     <Ability Kind="AtkRateDamageAddp" fParam1="0.5" fParam2="4" nParam1="0" Desc="造成伤害时，有50%的几率造成5倍伤害。"/>
+			     <Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="0.5" nParam1="1" Desc="攻击敌方本体时，造成1.5倍伤害。"/>
+			     <Ability Kind="HitCountAddMirror" nParam1="3" nParam2="9" fParam1="5" Desc="每攻击3次，产生9道蚊须分形，持续5秒。"/>
+			</SpecialAbility>
+			<WeaponKind>Sword</WeaponKind>	
+		</Equip>
+	</Item>
+	<Ling>
+		<AddionLing>1000</AddionLing>
+		<AddionRadius>100</AddionRadius>
+		<AddionFailing>0.1</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0.1</Attenuation>
+		<Absorption>100</Absorption>
+		<Accommodate>100000</Accommodate>
+	</Ling>			
+	</ThingDef>	
+	
+	<ThingDef Type="Item" Name="Item_BingYuanShenSword" Parent="WeaponBase">
+	<ThingName>玄冰神剑</ThingName>
+	<TexPath>Spr\object\object_BingYuanShenjian.png</TexPath>
+	<TexScale>0.5</TexScale>
+	<MaxStack>1</MaxStack>
+	<ElementKind>Shui</ElementKind>	
+	<Desc>由千年玄冰铸造而成，触及者浑身血脉停滞,连仙魔都无法破解。</Desc>
+	<Beauty>15</Beauty>
+	<MaxHitPoints>1000000</MaxHitPoints>
+	<Rate>24</Rate>
+	<Item Lable="Weapon">
+        <NotRandom>1</NotRandom>
+                <FabaoSuffix>剑</FabaoSuffix>
+		<FabaoSuffix>★上古神剑★</FabaoSuffix>	
+		<PhysicalLables>
+			<li>liqi</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+			</PhysicalLables>	
+		<BeMade>
+			<WorkToMake>600</WorkToMake>
+			<Quality>0</Quality>
+			<ArtDesc></ArtDesc>
+			<CostItems>
+					<Item name = "Item_SilverBlock1" count = "50"/>
+					<Item name = "Item_SilverBlock" count = "200"/>
+                                        <Item name = "Item_ShuiEssence" count = "1"/>
+			</CostItems>
+		</BeMade> 
+		<!--<Rot>
+			<RotSpeed>0.0005</RotSpeed>
+			<DaysToRotStart>0</DaysToRotStart>
+			<TempMin>10</TempMin>
+			<LingMax>0</LingMax>
+		</Rot>-->
+		<Equip>
+			<Damage>500</Damage>
+			<AttackSpeed>100</AttackSpeed>
+			<AttackRange>3</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Shui_XuanBingLight" Rate="1.5"/>
+				<li PartKind="Flesh" Name="Shui_XuanBingLight" Rate="1.5"/>
+				<li PartKind="Organ" Name="Shui_XuanBingLight" Rate="1.8"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+                        <SpecialAbility>
+			     <Ability Kind="HitCountCostSkill" nParam1="2"  sParam1="DamageSkill_4" Desc="每2次攻击会对目标敌人发动一次法术"/>
+			     <Ability Kind="Sync_AddFlag" sParam1="FLAG_ITEM_RESURRECTION" nParam1 = "1" Desc="以破碎为代价，抵挡一次死亡并恢复所有伤害。" />
+			     <Ability Kind="HitCountAddMirror" nParam1="3" fParam1="5" Desc="每攻击3次，产生1道剑光分化，持续5秒"/>
+			     <Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="1" nParam1="0" sParam1="Huo" Desc="对火属性目标伤害加深100%"/>
+			     <Ability Kind="HitCountAddSubColdDown" nParam1="2" fParam1="1000" Desc="每2次攻击会减少1000秒技能CD。"/>
+			     <Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="0.5" nParam1="2" Desc="与法宝拼斗时，造成1.5倍伤害。"/>
+			     <Ability Kind="AtkRateDamageAddp" fParam1="0.5" fParam2="4" nParam1="0" Desc="造成伤害时，有50%的几率造成5倍伤害。"/>
+			     <Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="0.5" nParam1="1" Desc="攻击敌方本体时，造成1.5倍伤害。"/>
+			     <Ability Kind="HitCountAddMirror" nParam1="3" nParam2="9" fParam1="5" Desc="每攻击3次，产生9道蚊须分形，持续5秒。"/>
+			</SpecialAbility>
+			<WeaponKind>Sword</WeaponKind>
+			<ModPath>Mod/Prop/Weapon/weapon_jian5</ModPath>	
+		</Equip>
+	</Item>
+	<Ling>
+		<AddionLing>200</AddionLing>
+		<AddionRadius>4</AddionRadius>
+		<AddionFailing>0.1</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0.1</Attenuation>
+		<Absorption>100</Absorption>
+		<Accommodate>100000</Accommodate>
+	</Ling>	
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="Item_XianMoSword" Parent="WeaponBase">
+	<ThingName>仙魔剑</ThingName>
+	<TexPath>Spr\object\object_xianmojian.png</TexPath>
+	<TexScale>0.5</TexScale>
+	<MaxStack>1</MaxStack>
+	<ElementKind>None</ElementKind>	
+	<Desc>由仙魔之血铸造而成，传闻拥有此剑者可灭仙魔。</Desc>
+	<Beauty>15</Beauty>
+	<MaxHitPoints>1000000</MaxHitPoints>
+	<Rate>24</Rate>
+	<Item Lable="Weapon">
+        <NotRandom>1</NotRandom>
+		<FabaoSuffix>★上古神剑★</FabaoSuffix>	
+		<PhysicalLables>
+			<li>liqi</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+			</PhysicalLables>
+		<BeMade>
+			<WorkToMake>200</WorkToMake>
+			<Quality>10</Quality>
+			<ArtDesc></ArtDesc>
+			<CostItems>
+					<Item name = "Item_LingCrystalBlock" count = "50"/>
+					<Item name = "Item_LingStone" count = "100"/>
+			</CostItems>
+		</BeMade> 
+		<!--<Rot>
+			<RotSpeed>0.0005</RotSpeed>
+			<DaysToRotStart>0</DaysToRotStart>
+			<TempMin>10</TempMin>
+			<LingMax>0</LingMax>
+		</Rot>-->
+		<Equip>
+			<Damage>500</Damage>
+			<AttackSpeed>100</AttackSpeed>
+			<AttackRange>3</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="None_XianShenSwordLight" Rate="1.5"/>
+				<li PartKind="Flesh" Name="None_XianShenSwordLight" Rate="1.5"/>
+				<li PartKind="Organ" Name="None_XianShenSwordLight" Rate="1.8"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+                        <SpecialAbility>
+			     <Ability Kind="HitCountCostSkill" nParam1="2"  sParam1="DamageSkill_4" Desc="每2次攻击会对目标敌人发动一次法术"/>
+			     <Ability Kind="Sync_AddFlag" sParam1="FLAG_ITEM_RESURRECTION" nParam1 = "1" Desc="以破碎为代价，抵挡一次死亡并恢复所有伤害。" />
+			     <Ability Kind="HitCountAddMirror" nParam1="3" fParam1="5" Desc="每攻击3次，产生1道剑光分化，持续5秒"/>
+			     <Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="1" nParam1="0" sParam1="Huo" Desc="对火属性目标伤害加深100%"/>
+			     <Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="1" nParam1="0" sParam1="Tu" Desc="对土属性目标伤害加深100%"/>
+			     <Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="1" nParam1="0" sParam1="Mu" Desc="对木属性目标伤害加深100%"/>
+			     <Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="1" nParam1="0" sParam1="Jin" Desc="对金属性目标伤害加深100%"/>
+			     <Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="1" nParam1="0" sParam1="Shui" Desc="对水属性目标伤害加深100%"/>
+			     <Ability Kind="HitCountAddSubColdDown" nParam1="2" fParam1="1000" Desc="每2次攻击会减少1000秒技能CD。"/>
+			     <Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="0.5" nParam1="2" Desc="与法宝拼斗时，造成1.5倍伤害。"/>
+			     <Ability Kind="AtkRateDamageAddp" fParam1="0.5" fParam2="4" nParam1="0" Desc="造成伤害时，有50%的几率造成5倍伤害。"/>
+			     <Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="0.5" nParam1="1" Desc="攻击敌方本体时，造成1.5倍伤害。"/>
+			     <Ability Kind="HitCountAddMirror" nParam1="3" nParam2="9" fParam1="5" Desc="每攻击3次，产生9道蚊须分形，持续5秒。"/>
+			</SpecialAbility>                        
+			<WeaponKind>Sword</WeaponKind>
+			<ModPath>Mod/Prop/Weapon/weapon_jian7</ModPath>	
+		</Equip>
+	</Item>
+	<Ling>
+		<AddionLing>500</AddionLing>
+		<AddionRadius>4</AddionRadius>
+		<AddionFailing>1</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0.1</Attenuation>
+		<Absorption>10</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>			
+	</ThingDef>
+		
+	<ThingDef Type="Item" Name="Item_FanMieSword" Parent="WeaponBase">
+	<ThingName>梵灭神剑</ThingName>
+	<TexPath>Spr\object\object_FanMieShenJian.png</TexPath>
+	<TexScale>0.5</TexScale>
+	<MaxStack>1</MaxStack>
+	<ElementKind>Huo</ElementKind>	
+	<Desc>由天外火陨铸造而成，剑体坚硬犀利,一剑落,湖水沸腾。</Desc>
+	<Beauty>15</Beauty>
+	<MaxHitPoints>1000000</MaxHitPoints>
+	<Rate>24</Rate>
+	<Item Lable="Weapon">
+        <NotRandom>1</NotRandom>
+                <FabaoSuffix>剑</FabaoSuffix>
+		<FabaoSuffix>★上古神剑★</FabaoSuffix>	
+		<PhysicalLables>
+			<li>liqi</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+			</PhysicalLables>	
+		<BeMade>
+			<WorkToMake>200</WorkToMake>
+			<Quality>10</Quality>
+			<ArtDesc></ArtDesc>
+			<CostItems>
+					<Item name = "Item_CopperBlock1" count = "50"/>
+					<Item name = "Item_CopperBlock" count = "100"/>
+                                        <Item name = "Item_HuoEssence" count = "1"/>
+			</CostItems>
+		</BeMade> 
+		<!--<Rot>
+			<RotSpeed>0.0005</RotSpeed>
+			<DaysToRotStart>0</DaysToRotStart>
+			<TempMin>10</TempMin>
+			<LingMax>0</LingMax>
+		</Rot>-->
+		<Equip>
+			<Damage>500</Damage>
+			<AttackSpeed>100</AttackSpeed>
+			<AttackRange>3</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Huo_VisceralBurnL" Rate="1.5"/>
+				<li PartKind="Flesh" Name="Huo_VisceralBurnL" Rate="1.5"/>
+				<li PartKind="Organ" Name="Huo_VisceralBurnL" Rate="1.8"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+                        <SpecialAbility>
+			     <Ability Kind="HitCountCostSkill" nParam1="2"  sParam1="DamageSkill_4" Desc="每2次攻击会对目标敌人发动一次法术"/>
+			     <Ability Kind="Sync_AddFlag" sParam1="FLAG_ITEM_RESURRECTION" nParam1 = "1" Desc="以破碎为代价，抵挡一次死亡并恢复所有伤害。" />
+			     <Ability Kind="HitCountAddMirror" nParam1="3" fParam1="5" Desc="每攻击3次，产生1道剑光分化，持续5秒"/>
+			     <Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="1" nParam1="0" sParam1="Jin" Desc="对金属性目标伤害加深100%"/>
+			     <Ability Kind="HitCountAddSubColdDown" nParam1="2" fParam1="1000" Desc="每2次攻击会减少1000秒技能CD。"/>
+			     <Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="0.5" nParam1="2" Desc="与法宝拼斗时，造成1.5倍伤害。"/>
+			     <Ability Kind="AtkRateDamageAddp" fParam1="0.5" fParam2="4" nParam1="0" Desc="造成伤害时，有50%的几率造成5倍伤害。"/>
+			     <Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="0.5" nParam1="1" Desc="攻击敌方本体时，造成1.5倍伤害。"/>
+			     <Ability Kind="HitCountAddMirror" nParam1="3" nParam2="9" fParam1="5" Desc="每攻击3次，产生9道蚊须分形，持续5秒。"/>
+			</SpecialAbility>
+			<WeaponKind>Sword</WeaponKind>
+			<ModPath>Mod/Prop/Weapon/weapon_jian10</ModPath>	
+		</Equip>
+	</Item>
+	<Ling>
+		<AddionLing>500</AddionLing>
+		<AddionRadius>4</AddionRadius>
+		<AddionFailing>1</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0.1</Attenuation>
+		<Absorption>10</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>	
+	</ThingDef>
+			
+	<ThingDef Type="Item" Name="Item_NingTuSword" Parent="WeaponBase">
+	<ThingName>凝土神剑</ThingName>
+	<TexPath>Spr\object\object_NingTuShenjian.png</TexPath>
+	<TexScale>0.5</TexScale>
+	<MaxStack>1</MaxStack>
+	<ElementKind>Tu</ElementKind>	
+	<Desc>由万年石髓铸造，万斤之重，非天生神力者不可用。</Desc>
+	<Beauty>15</Beauty>
+	<MaxHitPoints>1000000</MaxHitPoints>
+	<Rate>24</Rate>
+	<Item Lable="Weapon">
+        <NotRandom>1</NotRandom>
+		<FabaoSuffix>★上古神剑★</FabaoSuffix>	
+		<PhysicalLables>
+			<li>liqi</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+			</PhysicalLables>	
+		<BeMade>
+			<WorkToMake>200</WorkToMake>
+			<Quality>10</Quality>
+			<ArtDesc></ArtDesc>
+			<CostItems>
+					<Item name = "Item_SkyStoneBlock" count = "50"/>
+					<Item name = "Item_JadeBlock" count = "100"/>
+                                        <Item name = "Item_TuEssence" count = "1"/>
+			</CostItems>
+		</BeMade> 
+		<!--<Rot>
+			<RotSpeed>0.0005</RotSpeed>
+			<DaysToRotStart>0</DaysToRotStart>
+			<TempMin>10</TempMin>
+			<LingMax>0</LingMax>
+		</Rot>-->
+		<Equip>
+			<Damage>500</Damage>
+			<AttackSpeed>100</AttackSpeed>
+			<AttackRange>3</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Tu_Petrifaction3" Rate="1.5"/>
+				<li PartKind="Flesh" Name="Tu_Petrifaction3" Rate="1.5"/>
+				<li PartKind="Organ" Name="Tu_Petrifaction3" Rate="1.8"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+                        <SpecialAbility>
+			     <Ability Kind="HitCountCostSkill" nParam1="2"  sParam1="DamageSkill_4" Desc="每2次攻击会对目标敌人发动一次法术"/>
+			     <Ability Kind="Sync_AddFlag" sParam1="FLAG_ITEM_RESURRECTION" nParam1 = "1" Desc="以破碎为代价，抵挡一次死亡并恢复所有伤害。" />
+			     <Ability Kind="HitCountAddMirror" nParam1="3" fParam1="5" Desc="每攻击3次，产生1道剑光分化，持续5秒"/>
+			     <Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="1" nParam1="0" sParam1="Shui" Desc="对水属性目标伤害加深100%"/>
+			     <Ability Kind="HitCountAddSubColdDown" nParam1="2" fParam1="1000" Desc="每2次攻击会减少1000秒技能CD。"/>
+			     <Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="0.5" nParam1="2" Desc="与法宝拼斗时，造成1.5倍伤害。"/>
+			     <Ability Kind="AtkRateDamageAddp" fParam1="0.5" fParam2="4" nParam1="0" Desc="造成伤害时，有50%的几率造成5倍伤害。"/>
+			     <Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="0.5" nParam1="1" Desc="攻击敌方本体时，造成1.5倍伤害。"/>
+			     <Ability Kind="HitCountAddMirror" nParam1="3" nParam2="9" fParam1="5" Desc="每攻击3次，产生9道蚊须分形，持续5秒。"/>
+			</SpecialAbility>
+			<WeaponKind>Sword</WeaponKind>
+			<ModPath>Mod/Prop/Weapon/weapon_jian8</ModPath>	
+		</Equip>
+	</Item>
+	<Ling>
+		<AddionLing>500</AddionLing>
+		<AddionRadius>4</AddionRadius>
+		<AddionFailing>1</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0.1</Attenuation>
+		<Absorption>10</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>	
+	</ThingDef>
+				
+	<ThingDef Type="Item" Name="Item_QingMuSword" Parent="WeaponBase">
+	<ThingName>青木神剑</ThingName>
+	<TexPath>Spr\object\object_QingMuShenSword.png</TexPath>
+	<TexScale>0.5</TexScale>
+	<MaxStack>1</MaxStack>
+	<ElementKind>Mu</ElementKind>	
+	<Desc>用传说中的青龙木打造而成，使用者可用青龙之力灭敌。</Desc>
+	<Beauty>15</Beauty>
+	<MaxHitPoints>1000000</MaxHitPoints>
+	<Rate>24</Rate>
+	<Item Lable="Weapon">
+        <NotRandom>1</NotRandom>
+		<FabaoSuffix>★上古神剑★</FabaoSuffix>	
+		<PhysicalLables>
+			<li>liqi</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>wushuxing</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_LingD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>GreatThing_AttackD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+				<li>BluntD</li>
+			</PhysicalLables>	
+		<BeMade>
+			<WorkToMake>200</WorkToMake>
+			<Quality>10</Quality>
+			<ArtDesc></ArtDesc>
+			<CostItems>
+					<Item name = "Item_ParasolWoodBlock" count = "50"/>
+					<Item name = "Item_HardWoodBlock" count = "100"/>
+                                        <Item name = "Item_MuEssence" count = "1"/>
+                        </CostItems>
+		</BeMade> 
+		<!--<Rot>
+			<RotSpeed>0.0005</RotSpeed>
+			<DaysToRotStart>0</DaysToRotStart>
+			<TempMin>10</TempMin>
+			<LingMax>0</LingMax>
+		</Rot>-->
+		<Equip>
+			<Damage>500</Damage>
+			<AttackSpeed>100</AttackSpeed>
+			<AttackRange>3</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Mu_Corrosion1" Rate="1.5"/>
+				<li PartKind="Flesh" Name="Mu_Corrosion1" Rate="1.5"/>
+				<li PartKind="Organ" Name="Mu_Corrosion1" Rate="1.8"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+                        <SpecialAbility>
+			     <Ability Kind="HitCountCostSkill" nParam1="2"  sParam1="DamageSkill_4" Desc="每2次攻击会对目标敌人发动一次法术"/>
+			     <Ability Kind="Sync_AddFlag" sParam1="FLAG_ITEM_RESURRECTION" nParam1 = "1" Desc="以破碎为代价，抵挡一次死亡并恢复所有伤害。" />
+			     <Ability Kind="HitCountAddMirror" nParam1="3" fParam1="5" Desc="每攻击3次，产生1道剑光分化，持续5秒"/>
+			     <Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="1" nParam1="0" sParam1="Tu" Desc="对土属性目标伤害加深100%"/>
+			     <Ability Kind="HitCountAddSubColdDown" nParam1="2" fParam1="1000" Desc="每2次攻击会减少1000秒技能CD。"/>
+			     <Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="0.5" nParam1="2" Desc="与法宝拼斗时，造成1.5倍伤害。"/>
+			     <Ability Kind="AtkRateDamageAddp" fParam1="0.5" fParam2="4" nParam1="0" Desc="造成伤害时，有50%的几率造成5倍伤害。"/>
+			     <Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="0.5" nParam1="1" Desc="攻击敌方本体时，造成1.5倍伤害。"/>
+			     <Ability Kind="HitCountAddMirror" nParam1="3" nParam2="9" fParam1="5" Desc="每攻击3次，产生9道蚊须分形，持续5秒。"/>
+			</SpecialAbility>
+			<WeaponKind>Sword</WeaponKind>
+			<ModPath>Mod/Prop/Weapon/weapon_jian9</ModPath>	
+		</Equip>
+		<BeMaterial>   这一栏炼宝后属性加成
+			<NamePrefix>心剑,神剑,天剑,剑骨,剑心,仙剑,飞剑</NamePrefix>  炼宝后缀
+			<RateWhenBeMain>15</RateWhenBeMain>  
+			
+			<FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>  
+			<BeautyWhenBeMain>150</BeautyWhenBeMain>  
+			<ElementPowerWhenBeMain>50</ElementPowerWhenBeMain>
+		</BeMaterial>
+	</Item>
+		<Ling>
+		<AddionLing>500</AddionLing>    聚灵
+		<AddionRadius>4</AddionRadius>  聚灵范围
+		<AddionFailing>1</AddionFailing>   聚灵速度
+		<AddionFailRadius>2</AddionFailRadius>   
+		
+		<Attenuation>0.06</Attenuation>
+		<Absorption>0.8</Absorption>
+		<Accommodate>34</Accommodate>
+		</Ling>
+	</ThingDef>
+
+</List></ThingDefs>

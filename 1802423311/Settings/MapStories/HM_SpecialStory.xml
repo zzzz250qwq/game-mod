@@ -1,0 +1,440 @@
+﻿<Stories><List>	
+<Story Name="Secrets_TG"  Parent="BaseFillingStory">
+		<DisplayName>太古洞府</DisplayName>
+		<Desc>想不到太古尊者的洞府竟然隐藏的这么深，如果没有笔记，可能就会在此迷失甚至死去。</Desc>
+		<Selections>
+			<li>
+				<Display>打开禁制</Display> 
+				<DisplayCondition><![CDATA[
+				world:GetWorldFlag(288) == 0
+				]]>
+				</DisplayCondition>
+				<OKResult>me:TriggerStory("BaoZang_TG1");</OKResult>
+			</li>
+			<li>
+				<Display>道基重铸</Display> 
+				<DisplayCondition><![CDATA[	
+				me.npcObj:CheckSpecialFlag(CS.XiaWorld.g_emNpcSpecailFlag.FLAG_PRACTICEDIE) == 1
+				]]>
+				</DisplayCondition>
+				<OKResult>
+				me:AddMsg("[NAME]来到该洞府之内，仙人见是自己的徒弟之友，便随手用鸿蒙之力帮助[NAME]重铸道根，使其重返修仙之路。[NAME]连连感谢仙人，然而仙人却挥挥手让[NAME]离开后便化成烟雾离开。");
+				me.npcObj.PropertyMgr:RemoveModifier("SysPracticeDie");
+				</OKResult>
+			</li>
+			<li>
+				<Display>重得传承</Display> 
+				<Tip>传人死亡</Tip>
+				<DisplayCondition>
+				<![CDATA[
+				GameMain:GetMod("TGGONG"):AgainJust();
+				]]>
+				</DisplayCondition>
+				<Condition><![CDATA[	
+				me:CheckFeature("WuGen") == true
+				]]>
+				</Condition>
+				<OKResult>
+				me:AddMsg("[NAME]重新得到了该传承。");
+				GameMain:GetMod("TGGONG"):Hension();
+				</OKResult>
+				<NOResult>me:AddMsg("仙人传承并没有给予[NAME]");me:TriggerStory("Secrets_TG");</NOResult>
+			</li>
+			<li>
+				<Display>进入洞府</Display>
+				<DisplayCondition><![CDATA[
+				world:GetWorldFlag(288) >= 1 and world:GetWorldFlag(288) <= 6 
+				]]>
+				</DisplayCondition>
+				<OKResult>me:TriggerStory("BaoZang_TG2");</OKResult>
+			</li>
+			<li>
+				<Display>离开</Display>
+				<OKResult><![CDATA[	
+				me:AddMsg("[NAME]想了想，决定还是不冒险，转身离去。");
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+
+
+<Story Name="BaoZang_TG1"  Parent="BaseFillingStory">
+		<DisplayName>仙府传承</DisplayName>
+		<Desc>到了太古仙府的洞口，宏伟而又华丽的一门洞天，想必曾经太古仙人也是爱好奢华之人。</Desc>
+		<Selections>
+			<li>
+				<Display>进入其中</Display> 
+				<Condition><![CDATA[
+				me:CheckFeature("WuGen") == true
+				]]>
+				</Condition>
+				<DisplayCondition><![CDATA[	
+				world:GetWorldFlag(288) == 0
+				]]>
+				</DisplayCondition>
+				<OKResult>
+				GameMain:GetMod("TGGONG"):Hension();
+				world:SetWorldFlag(288,1)
+				</OKResult>
+				<NOResult>me:AddMsg("仙人传承并没有给予[NAME]");me:TriggerStory("Secrets_TG");</NOResult>
+			</li>
+			<li>
+				<Display>返回</Display>
+				<OKResult><![CDATA[	
+				me:TriggerStory("Secrets_TG");
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+
+
+
+<Story Name="BaoZang_TG2"  Parent="BaseFillingStory">
+		<DisplayName>太古宝藏</DisplayName>
+		<Desc>想不到太古尊者的洞府竟然隐藏的这么深，如果没有笔记，可能就会在此迷失甚至死去。</Desc>
+		<Selections>
+			<li>
+				<Display>第一层洞天</Display> 
+				<DisplayCondition><![CDATA[	
+				world:GetWorldFlag(288) == 1
+				]]>
+				</DisplayCondition>
+				<OKResult>me:TriggerStory("BaoZang_TG3");</OKResult>
+			</li>
+			<li>
+				<Display>第二层洞天</Display> 
+				<DisplayCondition><![CDATA[	
+				world:GetWorldFlag(288) == 2
+				]]>
+				</DisplayCondition>
+				<OKResult>me:TriggerStory("BaoZang_TG4");</OKResult>
+			</li>
+			<li>
+				<Display>第三层洞天</Display> 
+				<DisplayCondition><![CDATA[	
+				world:GetWorldFlag(288) == 3
+				]]>
+				</DisplayCondition>
+				<OKResult>me:TriggerStory("BaoZang_TG5");</OKResult>
+			</li>
+			<li>
+				<Display>第四层洞天</Display> 
+				<DisplayCondition><![CDATA[	
+				world:GetWorldFlag(288) == 4
+				]]>
+				</DisplayCondition>
+				<OKResult>me:TriggerStory("BaoZang_TG6");</OKResult>
+			</li>
+			<li>
+				<Display>第五层洞天</Display>
+				<DisplayCondition><![CDATA[	
+				world:GetWorldFlag(288) == 5
+				]]>
+				</DisplayCondition>
+				<OKResult>me:TriggerStory("BaoZang_TG7");</OKResult>
+			</li>
+			<li>
+				<Display>返回</Display>
+				<OKResult><![CDATA[	
+				me:TriggerStory("Secrets_TG");
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+
+<Story Name="BaoZang_TG3"  Parent="BaseFillingStory">
+		<DisplayName>宝藏传承一</DisplayName>
+		<Desc>太古尊者不知道留下了什么宝藏，赶紧去看看。</Desc>
+		<Selections>
+			<li>
+				<Display>进入其中</Display> 
+				<Tip>炼气期</Tip>
+				<Condition><![CDATA[	
+				me:GetGLevel() >= 0 and me:GetGongName() == "Gong_TG"
+				]]>
+				</Condition>
+				<DisplayCondition><![CDATA[	
+				world:GetWorldFlag(288) == 1
+				]]>
+				</DisplayCondition>
+				<OKResult>GameMain:GetMod("TGGONG"):BaoZang1();</OKResult>
+				<NOResult>me:AddMsg("[NAME]刚想进去，禁制就把[NAME]弹了出去，[NAME]只能叹气离开");me:TriggerStory("Secrets_TG");</NOResult>
+			</li>
+			<li>
+				<Display>离开</Display>
+				<OKResult><![CDATA[	
+				me:AddMsg("[NAME]想了想，决定还是不冒险，转身离去。");
+				me:TriggerStory("Secrets_TG");
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+
+<Story Name="BaoZang_TG4"  Parent="BaseFillingStory">
+		<DisplayName>宝藏传承二</DisplayName>
+		<Desc>太古尊者不知道留下了什么宝藏，赶紧去看看。</Desc>
+		<Selections>
+			<li>
+				<Display>进入其中</Display> 
+				<Tip>结丹期</Tip>
+				<Condition><![CDATA[	
+				me:GetGLevel() >= 4 and me:GetGongName() == "Gong_TG"
+				]]>
+				</Condition>
+				<DisplayCondition><![CDATA[	
+				world:GetWorldFlag(288) == 2
+				]]>
+				</DisplayCondition>
+				<OKResult>GameMain:GetMod("TGGONG"):BaoZang2();</OKResult>
+				<NOResult>me:AddMsg("[NAME]刚想进去，禁制就把[NAME]弹了出去，[NAME]只能叹气离开");me:TriggerStory("Secrets_TG");</NOResult>
+			</li>
+			<li>
+				<Display>离开</Display>
+				<OKResult><![CDATA[	
+				me:AddMsg("[NAME]想了想，决定还是不冒险，转身离去。");
+				me:TriggerStory("Secrets_TG");
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+
+<Story Name="BaoZang_TG5"  Parent="BaseFillingStory">
+		<DisplayName>宝藏传承三</DisplayName>
+		<Desc>太古尊者不知道留下了什么宝藏，赶紧去看看。</Desc>
+		<Selections>
+			<li>
+				<Display>进入其中</Display> 
+				<Tip>金丹期</Tip>
+				<Condition><![CDATA[	
+				me:GetGLevel() >= 7 and me:GetGongName() == "Gong_TG"
+				]]>
+				</Condition>
+				<DisplayCondition><![CDATA[	
+				world:GetWorldFlag(288) == 3
+				]]>
+				</DisplayCondition>
+				<OKResult>GameMain:GetMod("TGGONG"):BaoZang3();</OKResult>
+				<NOResult>me:AddMsg("[NAME]刚想进去，禁制就把[NAME]弹了出去，[NAME]只能叹气离开");me:TriggerStory("Secrets_TG");</NOResult>
+			</li>
+			<li>
+				<Display>离开</Display>
+				<OKResult><![CDATA[	
+				me:AddMsg("[NAME]想了想，决定还是不冒险，转身离去。");
+				me:TriggerStory("Secrets_TG");
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+
+<Story Name="BaoZang_TG6"  Parent="BaseFillingStory">
+		<DisplayName>宝藏传承四</DisplayName>
+		<Desc>太古尊者不知道留下了什么宝藏，赶紧去看看。</Desc>
+		<Selections>
+			<li>
+				<Display>进入其中</Display> 
+				<Tip>元神期</Tip>
+				<Condition><![CDATA[	
+				me:GetGLevel() >= 10 and me:GetGongName() == "Gong_TG"
+				]]>
+				</Condition>
+				<DisplayCondition><![CDATA[	
+				world:GetWorldFlag(288) == 4
+				]]>
+				</DisplayCondition>
+				<OKResult>GameMain:GetMod("TGGONG"):BaoZang4();</OKResult>
+				<NOResult>me:AddMsg("[NAME]刚想进去，禁制就把[NAME]弹了出去，[NAME]只能叹气离开");me:TriggerStory("Secrets_TG");</NOResult>
+			</li>
+			<li>
+				<Display>离开</Display>
+				<OKResult><![CDATA[	
+				me:AddMsg("[NAME]想了想，决定还是不冒险，转身离去。");
+				me:TriggerStory("Secrets_TG");
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+<Story Name="BaoZang_TG7"  Parent="BaseFillingStory">
+		<DisplayName>宝藏传承五</DisplayName>
+		<Desc>太古尊者不知道留下了什么宝藏，赶紧去看看。</Desc>
+		<Selections>
+			<li>
+				<Display>进入其中</Display> 
+				<Tip>在世仙人</Tip>
+				<Condition><![CDATA[	
+				me:GetGongName() == "Gong_TG" and me.npcObj.PropertyMgr.Practice.GodCount >= 1;
+				]]>
+				</Condition>
+				<DisplayCondition><![CDATA[	
+				world:GetWorldFlag(288) == 5
+				]]>
+				</DisplayCondition>
+				<OKResult>GameMain:GetMod("TGGONG"):BaoZang5();</OKResult>
+				<NOResult>me:AddMsg("[NAME]刚想进去，禁制就把[NAME]弹了出去，[NAME]只能叹气离开");me:TriggerStory("Secrets_TG");</NOResult>
+			</li>
+			<li>
+				<Display>离开</Display>
+				<OKResult><![CDATA[	
+				me:AddMsg("[NAME]想了想，决定还是不冒险，转身离去。");
+				me:TriggerStory("Secrets_TG");
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+
+<Story Name="Secrets_TG2"  Parent="BaseFillingStory">
+		<DisplayName>鸿蒙之运</DisplayName>
+		<Desc>照着《太古尊者的笔记》上，记载着天地之运化身的石头“太古鸿蒙石” 所在之处。</Desc>
+		<Selections>
+			<li>
+				<Display>搜索</Display> 
+				<Condition>
+				<![CDATA[	
+				me:GetGongName() == "Gong_TG"
+				]]>
+				</Condition>
+				<OKResult>me:AddMsg("[NAME]来到太古鸿蒙石面前，没想到这颗石头平平无奇，丝毫没有一点奇特之处。当[NAME]在琢磨这颗巨大石头的时候，只见金光一闪，魂海中浮现出了许多太古鸿蒙诀的关键修炼之处，身体所有潜能被鸿蒙之力激发出来了。");
+				me:AddModifier("Story_HongMeng");
+				story:FinishSecret();</OKResult>
+				<NOResult>me:AddMsg("[NAME]望着太古鸿蒙石，观望许久，却没有任何事情发生，只好离开。");</NOResult>
+			</li>
+			<li>
+				<Display>离开</Display>
+				<OKResult><![CDATA[	
+				me:AddMsg("[NAME]想了想，决定还是不冒险，转身离去。");
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+<Story Name="Secrets_TG3"  Parent="BaseFillingStory">
+		<DisplayName>仙界动荡</DisplayName>
+		<Desc>不知道昆仑山出现了什么，造成巨响。要不过去看看吧。</Desc>
+		<Selections>
+			<li>
+				<Display>搜索</Display> 
+				<Tip>金丹期</Tip>
+				<Condition><![CDATA[	
+				me:GetGLevel() >= 7
+				]]>
+				</Condition>
+				<OKResult>me:AddMsg("[NAME]搜索了许久，就在快要离开的时候，[NAME]竟然发现一本残破的笔记，[NAME]赶紧藏好笔记带走。");
+				me:DropEsoteric("TG_1");
+				story:FinishSecret();</OKResult>
+				<NOResult>me:AddMsg("应该是机缘未到，[NAME]并没有找到神物。");</NOResult>
+			</li>
+			<li>
+				<Display>离开</Display>
+				<OKResult><![CDATA[	
+				me:AddMsg("[NAME]想了想，决定还是不冒险，转身离去。");
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+	<Story Name="Story_TG_TGSJ" Parent="BaseFillingStory">
+		<DisplayName>滴血认主</DisplayName>
+		<Desc>[NAME]将自身的精血滴到太幽圣剑上，尝试认主......</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			
+			<li>
+				<Display>认主</Display>
+				<OKResult>
+				<![CDATA[	
+				if me:GetGongName() == "Gong_TG" then
+						me:AddMsg("[NAME]将自身的精血滴入太幽圣剑上，只见脑海中的太古鸿蒙诀散发出金色的光芒，沾染了整个太幽圣剑，[NAME]感觉到太幽圣剑对自己的亲和力越来越强，[NAME]成为了太幽圣剑的传人。");
+						me:DropFabao(0,"Item_TGSJ","Item_TGSJ","真血太幽圣剑","[size=11][color=#41F202]           【这个世界的希望】            [/size][/color][size=12][color=#FF9C0A]   太古鸿蒙，乾坤无极。    ——————————[/size][/color]   传说中的太古仙人所佩戴的神剑，他一生奇遇无数，为了探究异界裂缝的真相，被迫成为九劫真仙，独自飞升入上界调查原因，其飞升时所留下的，正是这把佩剑。",1,12,9);
+						me:AddTitle("鸿蒙天尊","以太古鸿蒙诀证道，获取曾经太古尊者的太幽圣剑传承，最终被修仙界道友们尊称鸿蒙天尊",4)
+						story:RemoveBindItem();
+				else
+						me:AddMsg("[NAME]滴入精血，却见太幽圣剑依旧暗淡无光。");
+				end
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+<Story Name="TG_FIVEXING"  Parent="BaseFillingStory">
+		<DisplayName>五行变</DisplayName>
+		<Desc>太古鸿蒙诀晋升五行变之时领悟五行之力，可以以鸿蒙之力模仿任意属性。</Desc>
+		<Selections>
+			<li>
+				<Display>转换属性</Display> 
+				<OKResult><![CDATA[
+				local npc = me.npcObj;
+				local name = me.npcObj.Name;
+				local W = "无属性"
+				local J = "金属性"
+				local M = "木属性"
+				local S = "水属性"
+				local H = "火属性"
+				local T = "土属性"
+				local Q = "取消选择"
+				world:ShowStoryBox("太古鸿蒙诀晋升五行变之时领悟五行之力，可以以鸿蒙之力模仿任意属性。", "五行转换", {W,J,M,S,H,T,Q},
+					function(KEY)
+						if KEY == 0 then
+					CS.XiaWorld.PracticeMgr.Instance:GetGongDef("Gong_TG").ElementKind = CS.XiaWorld.g_emElementKind.None
+					npc.Equip:UnEquipAll()
+							return ""..name.."使用了鸿蒙之力将自身的属性转换成了无属性。"
+						end
+						if KEY == 1 then
+					CS.XiaWorld.PracticeMgr.Instance:GetGongDef("Gong_TG").ElementKind = CS.XiaWorld.g_emElementKind.Jin
+					npc.Equip:UnEquipAll()
+							return ""..name.."使用了鸿蒙之力将自身的属性转换成了金属性。"
+						
+end
+						if KEY == 2 then
+					CS.XiaWorld.PracticeMgr.Instance:GetGongDef("Gong_TG").ElementKind = CS.XiaWorld.g_emElementKind.Mu
+					npc.Equip:UnEquipAll()
+							return ""..name.."使用了鸿蒙之力将自身的属性转换成了木属性。"
+						
+end
+						if KEY == 3 then
+					CS.XiaWorld.PracticeMgr.Instance:GetGongDef("Gong_TG").ElementKind = CS.XiaWorld.g_emElementKind.Shui
+					npc.Equip:UnEquipAll()
+							return ""..name.."使用了鸿蒙之力将自身的属性转换成了水属性。"
+						
+end
+						if KEY == 4 then
+					CS.XiaWorld.PracticeMgr.Instance:GetGongDef("Gong_TG").ElementKind = CS.XiaWorld.g_emElementKind.Huo
+					npc.Equip:UnEquipAll()
+							return ""..name.."使用了鸿蒙之力将自身的属性转换成了火属性。"
+						
+end
+						if KEY == 5 then
+					CS.XiaWorld.PracticeMgr.Instance:GetGongDef("Gong_TG").ElementKind = CS.XiaWorld.g_emElementKind.Tu
+					npc.Equip:UnEquipAll()
+							return ""..name.."使用了鸿蒙之力将自身的属性转换成了土属性。"
+						
+end
+						if KEY == 6 then
+							return ""..name.."取消使用五行变"
+						
+end
+					end
+ 					 );
+				]]></OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+</List></Stories>

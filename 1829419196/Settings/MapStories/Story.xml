@@ -1,0 +1,512 @@
+﻿<Stories><List>	
+	<Story Name="Story_wajuejianxianmu" Parent="BaseFillingStory">
+		<DisplayName>挖掘太古剑仙墓</DisplayName>
+		<Desc>剑仙墓中四处是各种珍奇矿石，你甚至怀疑这是剑仙墓还是矿仙墓了。</Desc>
+		<ItemCache>
+			<li>
+				<ThingDef>Item_BrownRock</ThingDef>
+				<Count>10</Count>
+				<Rate>0.15</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_Marble</ThingDef>
+				<Count>10</Count>
+				<Rate>0.15</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_GrayRock</ThingDef>
+				<Count>10</Count>
+				<Rate>0.15</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_IronRock</ThingDef>
+				<Count>10</Count>
+				<Rate>0.25</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_DarksteelRock</ThingDef>
+				<Count>10</Count>
+				<Rate>0.1</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_SilverRock</ThingDef>
+				<Count>10</Count>
+				<Rate>0.1</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_CopperRock</ThingDef>
+				<Count>10</Count>
+				<Rate>0.1</Rate>
+			</li>
+		</ItemCache>
+		<Selections>
+			<li>
+				<Display>不想那么多，开始挖掘</Display> 
+				<Tip>机缘极高的弟子，才会有所收获</Tip>
+				<OKResult>
+				<![CDATA[	
+				local nR = me:GetLuck();
+				local nY = me:RandomInt(9,19)
+				if nR >= nY then
+					me:AddMsg("[NAME]在挖掘中发现了一个通体岩石构成的剑，煞是称奇。");  
+					me:DropAwardItem("Item_StoneSword",1);
+				else
+					me:AddMsg("[NAME]挖掘了许多矿石，想必是许多仙剑的残骸所化吧"); 
+					me:DropAwardItemFromCache(story.ItemCache, 1, 1);
+					end
+				]]>
+				</OKResult>
+				<NOResult><![CDATA[
+					me:AddMsg("[NAME]挖掘了许多矿石，想必是许多仙剑的残骸所化吧"); 
+					me:DropAwardItemFromCache(story.ItemCache, 1, 1);
+					]]>
+				</NOResult>
+			</li>
+		</Selections> 
+	</Story>
+	
+	<Story Name="Story_Item_StoneSword" Parent="BaseFillingStory">
+		<DisplayName>唤醒</DisplayName>
+		<Desc>[NAME]割裂手掌，将自己的血浇在石剑上，竟完全被石剑所吸收。</Desc>
+		<Kind>None</Kind>
+		<Selections>
+		<li>
+			<Display>运起灵力，唤醒剑灵</Display>
+				<OKResult>
+		<![CDATA[
+				story:RemoveBindItem();	
+				local nR = me:RandomInt(1,200)
+				if nR == 1 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内原来是传说中的——赤血剑。");  
+					me:DropAwardItem("Item_guSword_0001",1);  
+				elseif nR == 2 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内原来是传说中的——蝉纹。");
+					me:DropAwardItem("Item_guSword_0002",1);
+				elseif nR == 3 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内原来是上古神剑——寒极冰魂。");
+					me:DropAwardItem("Item_guSword_0003",1);
+				elseif nR == 4 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内原来是具有剑魂的——鹤翼剑。");
+					me:DropAwardItem("Item_guSword_0004",1);
+				elseif nR == 5 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内原来是神匠墨鸩铸造的——百羽。");
+					me:DropAwardItem("Item_guSword_0005",1); 
+				elseif nR == 6 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内原来是神匠墨鸩铸造的——精钢菜刀。");
+					me:DropAwardItem("Item_guSword_0006",1);
+				elseif nR == 7 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内原来是神匠墨鸩铸造的——龙彩。");
+					me:DropAwardItem("Item_guSword_0007",1);
+				elseif nR == 8 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内原来是阴阳合欢宗遗失已久的—灭红尘。");
+					me:DropAwardItem("Item_guSword_0008",1);
+				elseif nR == 9 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内原来是阴阳合欢宗遗失已久的——红尘灭。");
+					me:DropAwardItem("Item_guSword_0009",1); 
+				elseif nR == 10 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内原来是传说中的—百炼。");
+					me:DropAwardItem("Item_guSword_0010",1);
+				elseif nR == 11 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内原来是百蛮山遗失已久的——千峰碎。");
+					me:DropAwardItem("Item_guSword_0011",1);
+				elseif nR == 12 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内原来是百蛮山遗失已久的——裂苍穹。");
+					me:DropAwardItem("Item_guSword_0012",1);
+				elseif nR == 13 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内原来是蜀山派遗失已久的——七星剑。");
+					me:DropAwardItem("Item_guSword_0013",1); 
+				elseif nR == 14 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，石剑内竟传来阵阵狼嚎，剥去石壳[NAME]发现这竟是——冷锋。");
+					me:DropAwardItem("Item_guSword_0014",1);
+				elseif nR == 15 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内原来是神匠墨鸩铸造的——雪铭。");
+					me:DropAwardItem("Item_guSword_0015",1);
+				elseif nR == 16 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内原来是上古大能丁坚的佩剑——一字电剑。");
+					me:DropAwardItem("Item_guSword_0016",1);
+				elseif nR == 17 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内原来是上古宗门阴阳无极宗的镇宗神剑——玄墨阴极剑。");
+					me:DropAwardItem("Item_guSword_0017",1); 
+				elseif nR == 18 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内原来是上古宗门阴阳无极宗的镇宗神剑——玄墨阳极剑。");
+					me:DropAwardItem("Item_guSword_0018",1);
+				elseif nR == 19 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内原来是号称锋锐无匹的——岩斩。");
+					me:DropAwardItem("Item_guSword_0019",1);
+				elseif nR == 20 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内原来是因戾气太重而被剑仙封印的——八煞。");
+					me:DropAwardItem("Item_guSword_0020",1);
+				elseif nR == 21 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内原来是号称具有帝皇之气的——栾玉。");
+					me:DropAwardItem("Item_guSword_0021",1); 
+				elseif nR == 22 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内原来是传说中的——青衣。");
+					me:DropAwardItem("Item_guSword_0022",1);
+				elseif nR == 23 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内原来是上古宗门乾坤一炁道的镇宗神剑的——太和耀天。");
+					me:DropAwardItem("Item_guSword_0023",1);
+				elseif nR == 24 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内原来是传说中的——穿云。");
+					me:DropAwardItem("Item_guSword_0024",1);
+				elseif nR == 25 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内原来是上古神剑——赤凰。");
+					me:DropAwardItem("Item_guSword_0025",1); 
+				elseif nR == 26 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内原来是上古神剑——幽凰。");
+					me:DropAwardItem("Item_guSword_0026",1);
+				elseif nR == 27 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内原来是传说中的——思君泪。");
+					me:DropAwardItem("Item_guSword_0027",1);
+				elseif nR == 28 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内原来是上古神器——项雷之刃。");
+					me:DropAwardItem("Item_guSword_0028",1);
+				elseif nR == 29 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内原来是号称手术刀的——青钢影。");
+					me:DropAwardItem("Item_guSword_0029",1); 
+				elseif nR == 30 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内原来是引起【天剑之变】的上古神剑——魔剑。");
+					me:DropAwardItem("Item_guSword_0030",1);
+				elseif nR == 31 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内原来是蜀山仙剑派遗失已久的神剑——镇妖剑。");
+					me:DropAwardItem("Item_guSword_0031",1);
+				elseif nR == 32 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_guSword_0000",1);
+				elseif nR == 33 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。突然此剑散发出一种无可匹敌的威势，[NAME]双目一黑，跪伏在地，清醒过来时发现此剑竟是神威无敌的——圣·石刻。");
+					me:DropAwardItem("Item_guSword_0033",1);
+				elseif nR == 34 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内闪耀着璀璨的光芒，竟是一把用钻石构成的宝剑。");
+					me:DropAwardItem("Item_guSword_0034",1);
+				elseif nR == 35 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。一股刺鼻的气味弥散开来，[NAME]运气一震，发现石剑内原是神剑——流火。");
+					me:DropAwardItem("Item_guSword_0035",1);
+				elseif nR == 36 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内原来是上古时期西方著名修士马奇顿的佩剑——从心。");
+					me:DropAwardItem("Item_guSword_0036",1);
+				elseif nR == 37 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内原来是号称克死了数任主人的——血蛟。");
+					me:DropAwardItem("Item_guSword_0037",1);
+				elseif nR == 38 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑中传来阵阵哀嚎，原来是传说中的——白骨剑");
+					me:DropAwardItem("Item_guSword_0038",1);
+				elseif nR == 39 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——打神");
+					me:DropAwardItem("Item_guSword_0039",1);
+				elseif nR == 40 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是曾击杀了无数妖邪的——真银");
+					me:DropAwardItem("Item_guSword_0040",1);
+				elseif nR == 41 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]忽然感觉心头一悸，运起清心决后发现这居然是散发着诅咒的——诅咒之刃");
+					me:DropAwardItem("Item_guSword_0041",1);
+				elseif nR == 42 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]心有所感，展开风王结界，居然是传说中的——前任咖喱棒");
+					me:DropAwardItem("Item_guSword_0042",1);
+				elseif nR == 43 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——青冥");
+					me:DropAwardItem("Item_guSword_0043",1);
+				elseif nR == 44 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——三尖两刃剑");
+					me:DropAwardItem("Item_guSword_0044",1);
+				elseif nR == 45 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——地火");
+					me:DropAwardItem("Item_guSword_0045",1);
+				elseif nR == 46 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——游龙斩月");
+					me:DropAwardItem("Item_guSword_0046",1);
+				elseif nR == 47 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——极光");
+					me:DropAwardItem("Item_guSword_0047",1);
+				elseif nR == 48 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——啄龙锥");
+					me:DropAwardItem("Item_guSword_0048",1);
+				elseif nR == 49 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——紫锛");
+					me:DropAwardItem("Item_guSword_0049",1);
+				elseif nR == 50 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——鬼祸");
+					me:DropAwardItem("Item_guSword_0050",1);
+				elseif nR == 51 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——镇恶");
+					me:DropAwardItem("Item_guSword_0051",1);
+				elseif nR == 52 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——恶殇");
+					me:DropAwardItem("Item_guSword_0052",1);
+				elseif nR == 53 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——青冥");
+					me:DropAwardItem("Item_guSword_0053",1);
+				elseif nR == 54 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——百转雷铭");
+					me:DropAwardItem("Item_guSword_0054",1);
+				elseif nR == 55 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——鬼妖槊");
+					me:DropAwardItem("Item_guSword_0055",1);
+				elseif nR == 56 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——面疙瘩");
+					me:DropAwardItem("Item_guSword_0056",1);
+				elseif nR == 57 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——千机");
+					me:DropAwardItem("Item_guSword_0057",1);
+				elseif nR == 58 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——玫瑰棘");
+					me:DropAwardItem("Item_guSword_0058",1);
+				elseif nR == 59 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——罡玉");
+					me:DropAwardItem("Item_guSword_0059",1);
+				elseif nR == 60 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——巨灵");
+					me:DropAwardItem("Item_guSword_0060",1);
+				elseif nR == 61 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——克里斯");
+					me:DropAwardItem("Item_guSword_0061",1);
+				elseif nR == 62 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——通冥");
+					me:DropAwardItem("Item_guSword_0062",1);
+				elseif nR == 63 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——赤鬼王剑");
+					me:DropAwardItem("Item_guSword_0063",1);
+				elseif nR == 64 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——执法者");
+					me:DropAwardItem("Item_guSword_0064",1);
+				elseif nR == 65 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——符文战刀");
+					me:DropAwardItem("Item_guSword_0065",1);
+				elseif nR == 66 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——龙敌");
+					me:DropAwardItem("Item_guSword_0066",1);
+				elseif nR == 67 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——剁骨者");
+					me:DropAwardItem("Item_guSword_0067",1);
+				elseif nR == 68 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——铮铮");
+					me:DropAwardItem("Item_guSword_0068",1);
+				elseif nR == 69 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——暴龙剑");
+					me:DropAwardItem("Item_guSword_0069",1);
+				elseif nR == 70 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——金蛇剑");
+					me:DropAwardItem("Item_guSword_0070",1);
+				elseif nR == 71 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——鬼蝠");
+					me:DropAwardItem("Item_guSword_0071",1);
+				elseif nR == 72 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——犬戎掌");
+					me:DropAwardItem("Item_guSword_0072",1);
+				elseif nR == 73 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——这是剑");
+					me:DropAwardItem("Item_guSword_0073",1);
+				elseif nR == 74 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——上清化极剑");
+					me:DropAwardItem("Item_guSword_0074",1);
+				elseif nR == 75 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——犬差");
+					me:DropAwardItem("Item_guSword_0075",1);
+				elseif nR == 76 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——鳄吻");
+					me:DropAwardItem("Item_guSword_0076",1);
+				elseif nR == 77 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——章鱿");
+					me:DropAwardItem("Item_guSword_0077",1);
+				elseif nR == 78 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——制衡审判");
+					me:DropAwardItem("Item_guSword_0078",1);
+				elseif nR == 79 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——巫妖之噩");
+					me:DropAwardItem("Item_guSword_0079",1);
+				elseif nR == 80 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——灾厄龙脊");
+					me:DropAwardItem("Item_guSword_0080",1);
+				elseif nR == 81 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——灾厄龙脊");
+					me:DropAwardItem("Item_guSword_0081",1);
+				elseif nR == 82 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——灾厄龙脊");
+					me:DropAwardItem("Item_guSword_0082",1);
+				elseif nR == 83 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——幽影妖月");
+					me:DropAwardItem("Item_guSword_0083",1);
+				elseif nR == 84 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——暗蚀烈日");
+					me:DropAwardItem("Item_guSword_0084",1);
+				elseif nR == 85 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——黯");
+					me:DropAwardItem("Item_guSword_0085",1);
+				elseif nR == 86 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——迅龙太刀");
+					me:DropAwardItem("Item_guSword_0086",1);
+				elseif nR == 87 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——晓梦");
+					me:DropAwardItem("Item_guSword_0087",1);
+				elseif nR == 88 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——荒神魔骷");
+					me:DropAwardItem("Item_guSword_0088",1);
+				elseif nR == 89 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——荒神魔骷");
+					me:DropAwardItem("Item_guSword_0089",1);
+				elseif nR == 90 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——荒神魔骷");
+					me:DropAwardItem("Item_guSword_0090",1);
+				elseif nR == 91 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——幻瞑");
+					me:DropAwardItem("Item_guSword_0091",1);
+				elseif nR == 92 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——非残剑");
+					me:DropAwardItem("Item_guSword_0092",1);
+				elseif nR == 93 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——青符神剑");
+					me:DropAwardItem("Item_guSword_0093",1);
+				elseif nR == 94 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——非玉");
+					me:DropAwardItem("Item_guSword_0094",1);
+				elseif nR == 95 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——斩赤霄");
+					me:DropAwardItem("Item_guSword_0095",1);
+				elseif nR == 96 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——烛阴");
+					me:DropAwardItem("Item_guSword_0096",1);
+				elseif nR == 97 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——宫宇");
+					me:DropAwardItem("Item_guSword_0097",1);
+				elseif nR == 98 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——钟馗破邪刃");
+					me:DropAwardItem("Item_guSword_0098",1);
+				elseif nR == 99 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——灼心");
+					me:DropAwardItem("Item_guSword_0099",1);
+				elseif nR == 100 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——青怜");
+					me:DropAwardItem("Item_guSword_0100",1);
+				elseif nR == 101 then
+					me:AddMsg("随着鲜血的浇灌，石剑逐渐褪去了岩石的外壳。[NAME]运气一震，发现石剑内竟是传说中——三宝");
+					me:DropAwardItem("Item_guSword_0101",1);
+				elseif nR ==102 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 103 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 104 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 105 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 106 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 107 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 108 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 109 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 110 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 111 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 112 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 113 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 114 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 115 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 116 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 117 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 118 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 119 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 120 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 121 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 122 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 123 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 124 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 125 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 126 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 127 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 128 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 129 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 130 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 131 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 132 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 133 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 134 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 135 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 136 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 137 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 138 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 139 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				elseif nR == 140 then
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可看上去石剑好像没有任何变化。");
+					me:DropAwardItem("Item_StoneSword",1);
+				else
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可是石剑也碎裂成了齑粉");
+				end
+		]]>
+	</OKResult>
+				<NOResult><![CDATA[
+					me:AddMsg("[NAME]将手中伤口附在剑上，石剑突然仿佛活物般的疯狂吸收[NAME]的血液，俶尔[IT]感到头昏目眩，在失血过多前[IT]及时抽回了手掌，可是石剑也碎裂成了齑粉");
+					]]>
+				</NOResult>
+			</li>
+		</Selections>
+	</Story>
+	
+</List></Stories>

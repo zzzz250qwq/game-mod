@@ -1,0 +1,725 @@
+﻿<Gongs><List>
+	<Gong Name="Gong_TG"> 
+		<DisplayName>太古鸿蒙诀</DisplayName>
+		<Desc>相传在天地开辟之初，一丝鸿蒙之力流入凡间，被一名无道根者获取，由此成就非凡，大能飞升之时将此功法传入下界。</Desc>
+		<SelectDesc>此功法毫无根基可言，只能不断凭借大量的资源进行突破，且修行难度异常巨大，但往往在同阶中为无敌之态，甚至越阶挑战。是否要选择修习此功法？</SelectDesc>
+		<FiveBaseNeed>8,5,5,7,7</FiveBaseNeed>
+		<SkillSetName></SkillSetName>
+		<ElementKind>None</ElementKind>
+		<Skill> <!--chumo jiangdao guanding ciqi kaiguang cuiti bihu-->
+			<li>chumo</li>
+			<li>guanding</li>
+			<li>jiangdao</li>
+			<li>bihu</li>
+			<li>cuiti</li>
+		</Skill>
+                                <Hide>3</Hide>
+		<Stages>
+			<Stage Name="Stage1" Level="1">
+				<DisplayName>阴虚境</DisplayName>
+				<Desc>对于无道根之人，首先要从零开始培养根骨和气感，方能开始仙途之路。</Desc>
+				<Value>50000</Value>
+				<Necks>
+					<Neck Location="0.125" Kind="Chance">
+						<DisplayName>炼皮</DisplayName>
+						<Desc>先将自身最外层器官以鸿蒙之力磨炼过硬。[color=#D06508]\n此瓶颈根骨越低，越难突破。\n此瓶颈需反复尝试，方能逐步突破。[/color]</Desc>
+						<CostTime>50</CostTime>
+						<SuccessChange>Physique_1_1_3</SuccessChange>
+						<FailedChangeAdd>0.4</FailedChangeAdd>
+					</Neck>
+
+					<Neck Location="0.25" Kind="Chance">
+						<DisplayName>造骨</DisplayName>
+						<Desc>鸿蒙之力使自身骨头再造，更加的结实，为以后打下良好基础。[color=#D06508]\n此瓶颈根骨越低，越难突破。\n此瓶颈需反复尝试，方能逐步突破。[/color]</Desc>
+						<CostTime>50</CostTime>
+						<SuccessChange>Physique_1_1_3</SuccessChange>
+						<FailedChangeAdd>0.4</FailedChangeAdd>
+					</Neck>
+
+					<Neck Location="0.375" Kind="Chance">
+						<DisplayName>凝血</DisplayName>
+						<Desc>再次凝结鸿蒙之气，混合自身之血。[color=#D06508]\n此瓶颈根骨越低，越难突破。\n此瓶颈需反复尝试，方能逐步突破。[/color]</Desc>
+						<CostTime>50</CostTime>
+						<SuccessChange>Physique_1_1_3</SuccessChange>
+						<FailedChangeAdd>0.4</FailedChangeAdd>
+					</Neck>
+
+					<Neck Location="0.5" Kind="Chance">
+						<DisplayName>练气</DisplayName>
+						<Desc>采天地之气，结合鸿蒙之气。供自身使用。[color=#D06508]\n此瓶颈气感越高，越好突破。\n此瓶颈需反复尝试，方能逐步突破。[/color]</Desc>
+						<CostTime>50</CostTime>
+						<SuccessChange>Qi_1_5_25</SuccessChange>
+						<FailedChangeAdd>0.4</FailedChangeAdd>
+						<AddModifier>TG_1_4</AddModifier>
+					</Neck>
+
+					<Neck Location="0.625" Kind="Chance">
+						<DisplayName>神勇</DisplayName>
+						<Desc>自身基础已经打好，开始修仙，精神饱满神勇。[color=#D06508]\n此瓶颈气感越高，越好突破。\n此瓶颈需反复尝试，方能逐步突破。[/color]</Desc>
+						<CostTime>50</CostTime>
+						<SuccessChange>Qi_1_5_25</SuccessChange>
+						<FailedChangeAdd>0.4</FailedChangeAdd>
+					</Neck>
+
+					<Neck Location="0.75" Kind="Chance">
+						<DisplayName>壮腑</DisplayName>
+						<Desc>鸿蒙之气使自身内脏变得更加结实。[color=#D06508]\n此瓶颈气感越高，越好突破。\n此瓶颈需反复尝试，方能逐步突破。[/color]</Desc>
+						<CostTime>50</CostTime>
+						<SuccessChange>Qi_1_5_25</SuccessChange>
+						<FailedChangeAdd>0.4</FailedChangeAdd>
+					</Neck>
+
+					<Neck Location="0.875" Kind="Chance">
+						<DisplayName>魂变</DisplayName>
+						<Desc>魂海中的神识开始凝聚。[color=#D06508]\n此瓶颈气感越高，越好突破。\n此瓶颈需反复尝试，方能逐步突破。[/color]</Desc>
+						<CostTime>50</CostTime>
+						<SuccessChange>Qi_1_5_25</SuccessChange>
+						<FailedChangeAdd>0.4</FailedChangeAdd>
+					</Neck>
+
+					<Neck Location="1" Kind="Work">
+						<DisplayName>涅槃</DisplayName>
+						<Desc>鸿蒙涅槃，从凡人中开始领悟。[color=#D06508]\n此瓶颈需要重新感悟天地。[/color]</Desc>
+						<AddModifier>TG_1_8</AddModifier>
+						<Esoterocas>
+						<li>TG_Esoterica_f5</li>
+						</Esoterocas>
+					</Neck>
+				</Necks>
+			</Stage>
+
+			<Stage Name="Stage2" Level="3">
+				<DisplayName>阳实境</DisplayName>
+				<Desc>此乃阴虚阳实第二重境界，一共三重天劫，小成为人王境，大成为地王境，圆满为天王境。</Desc>
+				<Value>100000</Value>
+				<Necks>
+					<Neck Location="0.1" Kind="Chance">
+						<DisplayName>阳实一重</DisplayName>
+						<Desc>阳实境第一重境界。[color=#D06508]\n此瓶颈神识越低，越难突破。[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>Perception_1_1_10</SuccessChange>
+						<FailedChangeAdd>Perception_1_1_10</FailedChangeAdd>
+					</Neck>
+
+					<Neck Location="0.2" Kind="Chance">
+						<DisplayName>阳实二重</DisplayName>
+						<Desc>阳实境第二重境界。[color=#D06508]\n此瓶颈神识越低，越难突破。一旦失败，则需要从上重境界再来。[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>Perception_1_1_10</SuccessChange>
+						<FailedChangeAdd>Perception_1_1_10</FailedChangeAdd>
+						<ResourceCost>
+							<Resource kind="Stage" value="10000"/>
+      						</ResourceCost>
+					</Neck>
+
+					<Neck Location="0.3" Kind="Thunder">
+						<DisplayName>人王境</DisplayName>
+						<Desc>突破第三重，面临第一重天劫，小成为人王境。[color=#D06508]\n此瓶颈将面临天劫。[/color]</Desc>
+						<ThunderValue>1000</ThunderValue>
+						<NeckCountdown>4900</NeckCountdown>
+						<AddModifier>TG_2_3</AddModifier>
+					</Neck>
+
+
+					<Neck Location="0.4" Kind="Chance">
+						<DisplayName>阳实四重</DisplayName>
+						<Desc>阳实境第四重境界。[color=#D06508]\n此瓶颈神识越低，越难突破。[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>Perception_1_1_10</SuccessChange>
+						<FailedChangeAdd>Perception_1_1_10</FailedChangeAdd>
+					</Neck>
+
+
+					<Neck Location="0.5" Kind="Chance">
+						<DisplayName>阳实五重</DisplayName>
+						<Desc>阳实境第五重境界。[color=#D06508]\n此瓶颈神识越低，越难突破。一旦失败，则需要从上重境界再来。[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>Perception_1_1_10</SuccessChange>
+						<FailedChangeAdd>Perception_1_1_10</FailedChangeAdd>
+						<ResourceCost>
+							<Resource kind="Stage" value="10000"/>
+      						</ResourceCost>
+					</Neck>
+
+
+					<Neck Location="0.6" Kind="Thunder">
+						<DisplayName>地王境</DisplayName>
+						<Desc>突破第六重，面临第二重天劫，大成为地王境。[color=#D06508]\n此瓶颈将面临天劫。[/color]</Desc>
+						<ThunderValue>2000</ThunderValue>
+						<NeckCountdown>4900</NeckCountdown>
+						<AddModifier>TG_2_6</AddModifier>
+					</Neck>
+
+					<Neck Location="0.7" Kind="Chance">
+						<DisplayName>阳实七重</DisplayName>
+						<Desc>阳实境第七重境界。[color=#D06508]\n此瓶颈神识越低，越难突破。一旦失败，则需要从上重境界再来。[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>Perception_1_1_3</SuccessChange>
+						<FailedChangeAdd>Perception_1_1_3</FailedChangeAdd>
+					</Neck>
+
+					<Neck Location="0.8" Kind="Chance">
+						<DisplayName>阳实八重</DisplayName>
+						<Desc>阳实境第八重境界。[color=#D06508]\n此瓶颈神识越低，越难突破。一旦失败，则需要从上重境界再来。[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>Perception_1_1_3</SuccessChange>
+						<FailedChangeAdd>Perception_1_1_3</FailedChangeAdd>
+						<ResourceCost>
+							<Resource kind="Stage" value="10000"/>
+      						</ResourceCost>
+					</Neck>
+
+					<Neck Location="1" Kind="Thunder">
+						<DisplayName>天王境</DisplayName>
+						<Desc>突破第九重，面临第三重天劫，圆满为天王境。[color=#D06508]\n此瓶颈将面临天劫。[/color]</Desc>
+						<ThunderValue>4000</ThunderValue>
+						<NeckCountdown>4900</NeckCountdown>
+						<AddModifier>TG_2_9</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+			<Stage Name="Stage3" Level="4">
+				<DisplayName>四尊境</DisplayName>
+				<Desc>此乃四尊境中，可以凝聚尊者之力，突破化身圣人。</Desc>
+				<Value>300000</Value>
+				<Necks>
+					<Neck Location="0.125" Kind="Chance">
+						<DisplayName>半玄尊</DisplayName>
+						<Desc>四尊境中的半玄尊境界，突破后成为玄尊。[color=#D06508]\n此瓶颈神识越低，越难突破。一旦失败，则需要从上重境界再来。[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>Perception_1_5_25</SuccessChange>
+						<FailedChangeAdd>Perception_1_5_25</FailedChangeAdd>
+						<ResourceCost>
+							<Resource kind="Stage" value="37500"/>
+      						</ResourceCost>
+					</Neck>
+
+					<Neck Location="0.25" Kind="Chance">
+						<DisplayName>玄尊</DisplayName>
+						<Desc>四尊境中的玄尊境界。[color=#D06508]\n此瓶颈需要天材地宝。[/color]</Desc>
+						<ItemCost>
+							<Item name="Item_ThunderAir"/>
+						</ItemCost>
+						<AddModifier>TG_3_2</AddModifier>
+					</Neck>
+
+					<Neck Location="0.375" Kind="Chance">
+						<DisplayName>半至尊</DisplayName>
+						<Desc>四尊境中的半至尊境界，突破后成为至尊。[color=#D06508]\n此瓶颈神识越低，越难突破。一旦失败，则需要从上重境界再来。[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>Perception_1_1_10</SuccessChange>
+						<FailedChangeAdd>Perception_1_1_10</FailedChangeAdd>
+						<ResourceCost>
+							<Resource kind="Stage" value="37500"/>
+      						</ResourceCost>
+					</Neck>
+
+					<Neck Location="0.5" Kind="Chance">
+						<DisplayName>至尊</DisplayName>
+						<Desc>四尊境中的至尊境界。[color=#D06508]\n此瓶颈需要天材地宝。[/color]</Desc>
+						<ItemCost>
+							<Item name="Item_ThunderAir"/>
+						</ItemCost>
+						<AddModifier>TG_3_4</AddModifier>
+					</Neck>
+
+					<Neck Location="0.625" Kind="Chance">
+						<DisplayName>半金尊</DisplayName>
+						<Desc>四尊境中的半金尊境界，突破后成为金尊。[color=#D06508]\n此瓶颈神识越低，越难突破。一旦失败，则需要从上重境界再来。[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>Perception_1_1_10</SuccessChange>
+						<FailedChangeAdd>Perception_1_1_10</FailedChangeAdd>
+						<ResourceCost>
+							<Resource kind="Stage" value="37500"/>
+      						</ResourceCost>
+					</Neck>
+
+					<Neck Location="0.75" Kind="Chance">
+						<DisplayName>金尊</DisplayName>
+						<Desc>四尊境中的金尊境界。[color=#D06508]\n此瓶颈需要天材地宝。[/color]</Desc>
+						<ItemCost>
+							<Item name="Item_ThunderAir"/>
+						</ItemCost>
+						<AddModifier>TG_3_6</AddModifier>
+					</Neck>
+
+					<Neck Location="0.875" Kind="Chance">
+						<DisplayName>半天尊</DisplayName>
+						<Desc>四尊境中的半天尊境界，突破后成为天尊。[color=#D06508]\n此瓶颈神识越低，越难突破。一旦失败，则需要从上重境界再来。[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>Perception_1_1_3</SuccessChange>
+						<FailedChangeAdd>Perception_1_1_3</FailedChangeAdd>
+						<ResourceCost>
+							<Resource kind="Stage" value="37500"/>
+      						</ResourceCost>
+					</Neck>
+
+					<Neck Location="1" Kind="Thunder">
+						<DisplayName>天尊</DisplayName>
+						<Desc>四尊境中的天尊境界，面临天劫洗髓，涅槃成圣。[color=#D06508]\n此瓶颈需要面临天劫。[/color]</Desc>
+						<ThunderValue>6000</ThunderValue>
+						<NeckCountdown>4900</NeckCountdown>
+						<AddModifier>TG_3_8</AddModifier>
+					</Neck>
+
+				</Necks>
+			</Stage>	
+
+			<Stage Name="Stage4" Level="6">
+				<DisplayName>朝圣境</DisplayName>
+				<Desc>此乃朝圣境，共分玄圣，天圣，仙圣。</Desc>
+				<Value>600000</Value>
+				<Necks>
+					<Neck Location="0.125" Kind="Chance">
+						<DisplayName>涅玄圣</DisplayName>
+						<Desc>玄圣第一境界，涅玄圣。[color=#D06508]\n此瓶颈神识越低，越难突破。[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>Perception_1_1_10</SuccessChange>
+						<FailedChangeAdd>0.1</FailedChangeAdd>
+						<Esoterocas>
+						<li>TG_Esoterica_f1</li>
+						</Esoterocas>
+					</Neck>
+
+					<Neck Location="0.25" Kind="Chance">
+						<DisplayName>窥玄圣</DisplayName>
+						<Desc>玄圣第二境界，窥玄圣。[color=#D06508]\n此瓶颈神识越低，越难突破。[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>Perception_1_1_10</SuccessChange>
+						<FailedChangeAdd>0.1</FailedChangeAdd>
+					</Neck>
+
+					<Neck Location="0.375" Kind="Chance">
+						<DisplayName>碎玄圣</DisplayName>
+						<Desc>玄圣第三境界，碎玄圣。突破后将成为天圣。[color=#D06508]\n此瓶颈神识越低，越难突破。[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>Perception_1_1_10</SuccessChange>
+						<FailedChangeAdd>0.1</FailedChangeAdd>
+						<AddModifier>TG_4_3</AddModifier>
+					</Neck>
+
+					<Neck Location="0.5" Kind="Chance">
+						<DisplayName>空天圣</DisplayName>
+						<Desc>天圣第一境界，空天圣。[color=#D06508]\n此瓶颈神识越低，越难突破。[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>Perception_1_1_10</SuccessChange>
+						<FailedChangeAdd>0.1</FailedChangeAdd>
+					</Neck>
+
+					<Neck Location="0.625" Kind="Chance">
+						<DisplayName>逆天圣</DisplayName>
+						<Desc>天圣第二境界，逆天圣。突破后将成为仙圣。寿与天齐。[color=#D06508]\n此瓶颈神识越低，越难突破。[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>Perception_1_1_10</SuccessChange>
+						<FailedChangeAdd>0.1</FailedChangeAdd>
+						<AddModifier>TG_4_5</AddModifier>
+					</Neck>
+
+					<Neck Location="0.75" Kind="Chance">
+						<DisplayName>地仙圣</DisplayName>
+						<Desc>仙圣第一境界，地仙圣。[color=#D06508]\n此瓶颈神识越低，越难突破。[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>Perception_1_1_10</SuccessChange>
+						<FailedChangeAdd>0.1</FailedChangeAdd>
+					</Neck>
+
+					<Neck Location="0.875" Kind="Chance">
+						<DisplayName>天仙圣</DisplayName>
+						<Desc>仙圣第二境界，天仙圣。[color=#D06508]\n此瓶颈神识越低，越难突破。[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>Perception_1_1_10</SuccessChange>
+						<FailedChangeAdd>0.1</FailedChangeAdd>
+						<AddModifier>TG_4_7</AddModifier>
+					</Neck>
+
+					<Neck Location="1" Kind="Gold">
+						<DisplayName>真仙圣</DisplayName>
+						<Desc>仙圣第三境界，真仙圣。突破后将结丹化神。[color=#D06508]\n此瓶颈神识越低，越难突破。[/color]</Desc>
+						<AddModifier>TG_Gold</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>	
+			<Stage Name="Stage5" Level="7">
+				<DisplayName>化神境</DisplayName>
+				<Desc>此乃化神境，一共八个境界。虽是化神，实为半神境。</Desc>
+				<Value>1000000</Value>
+				<Necks>
+					<Neck Location="0.125" Kind="Chance">
+						<DisplayName>大神</DisplayName>
+						<Desc>化神境中的第一境界。[color=#D06508]\n此瓶颈需要天材地宝。[/color]</Desc>
+						<ItemCost>
+							<Item name="Item_ThunderAir"/>
+						</ItemCost>
+						<AddModifier>TG_5_1</AddModifier>
+ 						<Esoterocas>
+							<li>Magic_PrayForWeather</li>
+ 						</Esoterocas>
+					</Neck>
+
+					<Neck Location="0.25" Kind="Chance">
+						<DisplayName>玄神</DisplayName>
+						<Desc>化神境中的第二境界。[color=#D06508]\n此瓶颈需要天材地宝。[/color]</Desc>
+						<ItemCost>
+							<Item name="Item_ThunderAir"/>
+						</ItemCost>
+						<AddModifier>TG_5_2</AddModifier>
+					</Neck>
+
+					<Neck Location="0.375" Kind="Chance">
+						<DisplayName>金神</DisplayName>
+						<Desc>化神境中的第三境界。[color=#D06508]\n此瓶颈需要天材地宝。[/color]</Desc>
+						<ItemCost>
+							<Item name="Item_ThunderAir"/>
+						</ItemCost>
+						<AddModifier>TG_5_3</AddModifier>
+					</Neck>
+
+					<Neck Location="0.5" Kind="Chance">
+						<DisplayName>天神</DisplayName>
+						<Desc>化神境中的第四境界。[color=#D06508]\n此瓶颈需要天材地宝。[/color]</Desc>
+						<ItemCost>
+							<Item name="Item_ThunderAir"/>
+						</ItemCost>
+						<AddModifier>TG_5_4</AddModifier>
+					</Neck>
+
+					<Neck Location="0.625" Kind="Chance">
+						<DisplayName>古神</DisplayName>
+						<Desc>化神境中的第五境界。[color=#D06508]\n此瓶颈需要天材地宝。[/color]</Desc>
+						<ItemCost>
+							<Item name="Item_ThunderAir"/>
+						</ItemCost>
+						<AddModifier>TG_5_5</AddModifier>
+					</Neck>
+
+					<Neck Location="0.75" Kind="Chance">
+						<DisplayName>神王</DisplayName>
+						<Desc>化神境中的第六境界。[color=#D06508]\n此瓶颈需要天材地宝。[/color]</Desc>
+						<ItemCost>
+							<Item name="Item_ThunderAir"/>
+						</ItemCost>
+						<AddModifier>TG_5_6</AddModifier>
+					</Neck>
+					<Neck Location="0.875" Kind="Chance">
+						<DisplayName>神君</DisplayName>
+						<Desc>化神境中的第七境界。[color=#D06508]\n此瓶颈需要天材地宝。[/color]</Desc>
+						<ItemCost>
+							<Item name="Item_ThunderAir"/>
+						</ItemCost>
+						<AddModifier>TG_5_7</AddModifier>
+					</Neck>
+
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>神尊</DisplayName>
+						<Desc>化神境中的第八境界，突破即可虚登上天。[color=#D06508]\n此瓶颈需要天材地宝。[/color]</Desc>
+						<ItemCost>
+							<Item name="Item_ThunderAir"/>
+						</ItemCost>
+						<AddModifier>TG_5_8</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>	
+
+			<Stage Name="Stage6" Level="9">
+				<DisplayName>虚天境</DisplayName>
+				<Desc>此乃虚天境，共分虚天九登，每一登都将直面天劫，尤其是最后三登。</Desc>
+				<Value>2500000</Value>
+				<Necks>
+					<Neck Location="0.1" Kind="Thunder">
+						<DisplayName>虚天一登</DisplayName>
+						<Desc>虚天第一道天劫。</Desc>
+						<ThunderValue>100000</ThunderValue>
+						<NeckCountdown>4900</NeckCountdown>
+					</Neck>
+
+					<Neck Location="0.2" Kind="Thunder">
+						<DisplayName>虚天二登</DisplayName>
+						<Desc>虚天第二道天劫。</Desc>
+						<ThunderValue>200000</ThunderValue>
+						<NeckCountdown>4900</NeckCountdown>
+					</Neck>
+
+					<Neck Location="0.3" Kind="Thunder">
+						<DisplayName>三登悟生</DisplayName>
+						<Desc>当突破虚天第三登天劫时，悟到了生之境界。</Desc>
+						<ThunderValue>400000</ThunderValue>
+						<NeckCountdown>4900</NeckCountdown>
+						<AddModifier>TG_6_3</AddModifier>
+						<Esoterocas>
+						<li>TG_Esoterica_f2</li>
+						</Esoterocas>
+					</Neck>
+
+					<Neck Location="0.4" Kind="Thunder">
+						<DisplayName>虚天四登</DisplayName>
+						<Desc>虚天第四道天劫。</Desc>
+						<ThunderValue>400000</ThunderValue>
+						<NeckCountdown>4900</NeckCountdown>
+					</Neck>
+
+					<Neck Location="0.5" Kind="Thunder">
+						<DisplayName>虚天五登</DisplayName>
+						<Desc>虚天第五道天劫。</Desc>
+						<ThunderValue>800000</ThunderValue>
+						<NeckCountdown>4900</NeckCountdown>
+					</Neck>
+
+					<Neck Location="0.6" Kind="Thunder">
+						<DisplayName>六登悟死</DisplayName>
+						<Desc>当突破虚天第六登天劫时，悟到了死之境界。</Desc>
+						<ThunderValue>1600000</ThunderValue>
+						<NeckCountdown>4900</NeckCountdown>
+						<AddModifier>TG_6_6</AddModifier>
+						<Esoterocas>
+						<li>TG_Esoterica_f3</li>
+						</Esoterocas>
+					</Neck>
+
+					<Neck Location="0.7" Kind="Thunder">
+						<DisplayName>虚天七登</DisplayName>
+						<Desc>虚天第七道天劫，突破后将面临最后一道天劫。</Desc>
+						<ThunderValue>1600000</ThunderValue>
+						<NeckCountdown>4900</NeckCountdown>
+					</Neck>
+
+					<Neck Location="0.8" Kind="Thunder">
+						<DisplayName>虚天八登</DisplayName>
+						<Desc>虚天第七道天劫，突破后将面临最后一道天劫。</Desc>
+						<ThunderValue>1600000</ThunderValue>
+						<NeckCountdown>4900</NeckCountdown>
+					</Neck>
+
+					<Neck Location="1" Kind="Thunder">
+						<DisplayName>生死两极</DisplayName>
+						<Desc>突破最后第八登天劫后，明悟生死两极。</Desc>
+						<ThunderValue>3200000</ThunderValue>
+						<NeckCountdown>4900</NeckCountdown>
+						<AddModifier>TG_6_9</AddModifier>
+						<Esoterocas>
+						<li>TG_Esoterica_f14</li>
+						</Esoterocas>
+					</Neck>
+				</Necks>
+			</Stage>	
+
+
+			<Stage Name="Stage7" Level="10">
+				<DisplayName>证道境</DisplayName>
+				<Desc>明悟生死之后，为证明自身所修之道必经之路，突破此道将破天。</Desc>
+				<Value>7000000</Value>
+				<Necks>
+					<Neck Location="0.125" Kind="Work">
+						<DisplayName>天道主</DisplayName>
+						<Desc>证道第一步的第一阶段。[color=#D06508]\n此瓶颈需要重新感悟天地。[/color]</Desc>
+
+					</Neck>
+
+					<Neck Location="0.25" Kind="Work">
+						<DisplayName>道元主</DisplayName>
+						<Desc>证道第一步的第二阶段。[color=#D06508]\n此瓶颈需要重新感悟天地。[/color]</Desc>
+						<AddModifier>TG_7_2</AddModifier>
+					</Neck>
+
+					<Neck Location="0.375" Kind="Work">
+						<DisplayName>混元主</DisplayName>
+						<Desc>证道第一步的第三阶段。[color=#D06508]\n此瓶颈需要重新感悟天地。[/color]</Desc>
+
+					</Neck>
+
+					<Neck Location="0.5" Kind="Work">
+						<DisplayName>天命主</DisplayName>
+						<Desc>证道第二步的第一阶段。[color=#D06508]\n此瓶颈需要重新感悟天地。[/color]</Desc>
+
+					</Neck>
+
+					<Neck Location="0.625" Kind="Work">
+						<DisplayName>玄机主</DisplayName>
+						<Desc>证道第二步的第二阶段。[color=#D06508]\n此瓶颈需要重新感悟天地。[/color]</Desc>
+						<AddModifier>TG_7_5</AddModifier>
+					</Neck>
+
+					<Neck Location="0.75" Kind="Work">
+						<DisplayName>永恒主</DisplayName>
+						<Desc>证道第二步的第三阶段。[color=#D06508]\n此瓶颈需要重新感悟天地。[/color]</Desc>
+
+					</Neck>
+
+					<Neck Location="0.875" Kind="Work">
+						<DisplayName>创世主</DisplayName>
+						<Desc>证道第三步的第一阶段。[color=#D06508]\n此瓶颈需要重新感悟天地。[/color]</Desc>
+
+					</Neck>
+
+					<Neck Location="1" Kind="Work">
+						<DisplayName>通天主</DisplayName>
+						<Desc>证道第三步的第二阶段，同时也是最后一步。突破将为破天者。[color=#D06508]\n此瓶颈需要重新感悟天地。[/color]</Desc>
+						<AddModifier>TG_7_8</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>	
+
+
+			<Stage Name="Stage8" Level="11">
+				<DisplayName>破天境</DisplayName>
+				<Desc>自身修为突破天际，虽强但却并不是无敌。破天一共九变。每变神通盖世。</Desc>
+				<Value>20000000</Value>
+				<Necks>
+					<Neck Location="0.1" Kind="Thunder">
+						<DisplayName>胎神变</DisplayName>
+						<Desc>破天一变，以肉身化胎神之躯。</Desc>
+						<ThunderValue>4000000</ThunderValue>
+						<NeckCountdown>4900</NeckCountdown>
+						<AddModifier>TG_8_1</AddModifier>
+						<Esoterocas>
+						<li>TG_Esoterica_f4</li>
+						</Esoterocas>
+					</Neck>
+
+					<Neck Location="0.2" Kind="Thunder">
+						<DisplayName>神魄变</DisplayName>
+						<Desc>破天二变，以神魂化为神魄。</Desc>
+						<ThunderValue>5000000</ThunderValue>
+						<NeckCountdown>4900</NeckCountdown>
+						<AddModifier>TG_8_2</AddModifier>
+						<Esoterocas>
+						<li>TG_Esoterica_f6</li>
+						</Esoterocas>
+					</Neck>
+
+					<Neck Location="0.3" Kind="Thunder">
+						<DisplayName>踏天变</DisplayName>
+						<Desc>破天三变，踏天而行。</Desc>
+						<ThunderValue>6000000</ThunderValue>
+						<NeckCountdown>4900</NeckCountdown>
+						<AddModifier>TG_8_3</AddModifier>
+						<Esoterocas>
+						<li>TG_Esoterica_f7</li>
+						</Esoterocas>
+					</Neck>
+
+					<Neck Location="0.4" Kind="Thunder">
+						<DisplayName>虚神变</DisplayName>
+						<Desc>破天四变，神身化为虚神。</Desc>
+						<ThunderValue>10000000</ThunderValue>
+						<NeckCountdown>4900</NeckCountdown>
+						<AddModifier>TG_8_4</AddModifier>
+						<Esoterocas>
+						<li>TG_Esoterica_f8</li>
+						</Esoterocas>
+					</Neck>
+
+					<Neck Location="0.5" Kind="Thunder">
+						<DisplayName>五行变</DisplayName>
+						<Desc>破天五变，五行相通，化为五行轮。</Desc>
+						<ThunderValue>12000000</ThunderValue>
+						<NeckCountdown>4900</NeckCountdown>
+						<AddModifier>TG_8_5</AddModifier>
+						<Esoterocas>
+						<li>TG_Esoterica_f9</li>
+						</Esoterocas>
+					</Neck>
+
+					<Neck Location="0.6" Kind="Thunder">
+						<DisplayName>阴阳变</DisplayName>
+						<Desc>破天六变，以生死化阴阳两极。</Desc>
+						<ThunderValue>14000000</ThunderValue>
+						<NeckCountdown>4900</NeckCountdown>
+						<AddModifier>TG_8_6</AddModifier>
+						<Esoterocas>
+						<li>TG_Esoterica_f10</li>
+						</Esoterocas>
+					</Neck>
+
+					<Neck Location="0.7" Kind="Thunder">
+						<DisplayName>神域变</DisplayName>
+						<Desc>破天七变，周身释放神域。</Desc>
+						<ThunderValue>16000000</ThunderValue>
+						<NeckCountdown>4900</NeckCountdown>
+						<AddModifier>TG_8_7</AddModifier>
+						<Esoterocas>
+						<li>TG_Esoterica_f11</li>
+						</Esoterocas>
+					</Neck>
+
+					<Neck Location="0.8" Kind="Thunder">
+						<DisplayName>神魔变</DisplayName>
+						<Desc>破天八变，可以释放强大的神魔身。</Desc>
+						<ThunderValue>20000000</ThunderValue>
+						<NeckCountdown>4900</NeckCountdown>
+						<AddModifier>TG_8_8</AddModifier>
+						<Esoterocas>
+						<li>TG_Esoterica_f12</li>
+						</Esoterocas>
+					</Neck>
+
+					<Neck Location="1" Kind="Thunder">
+						<DisplayName>古星变</DisplayName>
+						<Desc>破天九变，以陨石守护为星辰领域。</Desc>
+						<ThunderValue>24000000</ThunderValue>
+						<NeckCountdown>4900</NeckCountdown>
+						<AddModifier>TG_8_9</AddModifier>
+						<Esoterocas>
+						<li>TG_Esoterica_f13</li>
+						</Esoterocas>
+					</Neck>
+				</Necks>
+			</Stage>	
+
+			<Stage Name="Stage9" Level="12">
+				<DisplayName>大逍遥</DisplayName>
+				<Desc>最后的境界，突破将千载留名。</Desc>
+				<Value>50000000</Value>
+				<Necks>
+					<Neck Location="0.1" Kind="Thunder">
+						<DisplayName>乾坤大劫</DisplayName>
+						<Desc>大逍遥第一境界，内身生成小世界。</Desc>
+						<ThunderValue>12000000</ThunderValue>
+						<NeckCountdown>4900</NeckCountdown>
+						<AddModifier>TG_9_1</AddModifier>
+					</Neck>
+
+					<Neck Location="0.3" Kind="Thunder">
+						<DisplayName>宇宙法相</DisplayName>
+						<Desc>大逍遥第二境界，生成宇宙法相。</Desc>
+						<ThunderValue>25000000</ThunderValue>
+						<NeckCountdown>4900</NeckCountdown>
+						<AddModifier>TG_9_2</AddModifier>
+					</Neck>
+
+					<Neck Location="0.5" Kind="Thunder">
+						<DisplayName>逆古星光</DisplayName>
+						<Desc>大逍遥第三境界，可逆转时光。</Desc>
+						<ThunderValue>37000000</ThunderValue>
+						<NeckCountdown>4900</NeckCountdown>
+						<AddModifier>TG_9_3</AddModifier>
+					</Neck>
+
+					<Neck Location="0.7" Kind="Thunder">
+						<DisplayName>法天象地</DisplayName>
+						<Desc>大逍遥第四境界，法则之力通天遁地。</Desc>
+						<ThunderValue>49000000</ThunderValue>
+						<NeckCountdown>4900</NeckCountdown>
+						<AddModifier>TG_9_4</AddModifier>
+					</Neck>
+
+					<Neck Location="0.9" Kind="Thunder">
+						<DisplayName>万法归一</DisplayName>
+						<Desc>大逍遥第五境界，世间所有法则归为一体，从此天下无敌。</Desc>
+						<ThunderValue>100000000</ThunderValue>
+						<NeckCountdown>4900</NeckCountdown>
+						<AddModifier>TG_9_5</AddModifier>
+					</Neck>
+
+					<Neck Location="1" Kind="God">
+						<DisplayName>神魂至尊</DisplayName>
+						<Desc>仙中至尊，又称神魂至尊。</Desc>
+						<AddModifier>TG_9_6</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>	
+
+
+		</Stages>
+	</Gong>
+</List></Gongs>

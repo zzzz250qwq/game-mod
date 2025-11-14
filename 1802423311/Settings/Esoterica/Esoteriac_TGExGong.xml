@@ -1,0 +1,216 @@
+﻿<Esotericas><List>
+
+
+	<Esoterica Name="TG_Esoterica_f1">
+		<DisplayName>圣人齐天</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_2.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>500</Difficulty>
+		<Desc>当踏入圣人境界之时，寿命将与天同寿。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]巨幅提高寿命。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_f1</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="TG_Esoterica_f2">
+		<DisplayName>生玄之力</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_3.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>500</Difficulty>
+		<Desc>虚天三登，明悟生的力量。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]巨幅提高灵气恢复速度。\n巨幅提高恢复力。\n大幅减少道行。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_f2</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="TG_Esoterica_f3">
+		<DisplayName>死玄之力</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_4.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>500</Difficulty>
+		<Desc>虚天六登，明悟死的力量。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]巨幅提高术法威力。\n巨幅提高法宝威力。\n大幅减少道行。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_f3</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="TG_Esoterica_f4">
+		<DisplayName>盘古圣体</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_6.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>500</Difficulty>
+		<Desc>盘古虚影化为盘古圣体。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]巨幅提高五维。\n巨幅提高灵气最大值。\n巨幅提高灵气转换护盾效率。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_f4</Modifier>	
+	</Esoterica>
+
+
+	<Esoterica Name="TG_Esoterica_f5">
+		<DisplayName>凤凰精血</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_1.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>500</Difficulty>
+		<Desc>涅槃之时所诞生的一丝凤凰精血。可以提高身体灵气的防御力。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]提高灵气转换护盾的速率。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_f5</Modifier>	
+	</Esoterica>
+
+
+	<Esoterica Name="TG_Esoterica_f6">
+		<DisplayName>神魂蜕变</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_7.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>500</Difficulty>
+		<Desc>神魄变强者的神魂将受天道洗礼。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高术法威力。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_f6</Modifier>	
+	</Esoterica>
+
+
+	<Esoterica Name="TG_Esoterica_f7">
+		<DisplayName>踏天而行</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_8.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>500</Difficulty>
+		<Desc>破天三变，可以走入虚空而不受干扰。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]提高法宝转向速度。\n提高法宝速度。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_f7</Modifier>	
+	</Esoterica>
+
+
+	<Esoterica Name="TG_Esoterica_f8">
+		<DisplayName>虚神现世</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_9.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>500</Difficulty>
+		<Desc>神身化为虚神，提高魂魄的防御力。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]提高灵气转换护盾的速率。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_f8</Modifier>	
+	</Esoterica>
+
+
+
+	<Esoterica Name="TG_Esoterica_f9">
+		<DisplayName>五行造化轮</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_10.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>500</Difficulty>
+		<Desc>五行变可以使五行元素化为实体。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高法宝威力。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_f9</Modifier>	
+		<Magics>
+			<li>TG_Magic_F1</li>
+		</Magics>
+	</Esoterica>
+
+
+	<Esoterica Name="TG_Esoterica_f10">
+		<DisplayName>阴阳分化身</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_11.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>500</Difficulty>
+		<Desc>可以化生死为阴阳二身。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]提高灵气最大值。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_f10</Modifier>	
+	</Esoterica>
+
+
+	<Esoterica Name="TG_Esoterica_f11">
+		<DisplayName>神魂领域</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_12.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>500</Difficulty>
+		<Desc>化周围为自身领域。提高防御力。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]\n巨幅提高灵气转换护盾效率。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_f11</Modifier>	
+	</Esoterica>
+
+
+	<Esoterica Name="TG_Esoterica_f12">
+		<DisplayName>神魔现世</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_13.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>500</Difficulty>
+		<Desc>化盘古身为神魔变。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高法宝威力，大幅提高术法威力。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_f12</Modifier>	
+	</Esoterica>
+
+
+	<Esoterica Name="TG_Esoterica_f13">
+		<DisplayName>古星星辰</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_14.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>500</Difficulty>
+		<Desc>周围星辰化为自身守护领域，使自身无坚不摧。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高法宝威力。\n大幅提高术法威力。\n大幅提高护盾转化速率。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_f13</Modifier>	
+	</Esoterica>
+
+
+	<Esoterica Name="TG_Esoterica_f14">
+		<DisplayName>生死两极</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_5.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>500</Difficulty>
+		<Desc>明悟生之力与死之力，通天地之生死两极。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高法宝威力。\n大幅提高术法威力。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_f14</Modifier>	
+	</Esoterica>
+
+
+
+</List></Esotericas>

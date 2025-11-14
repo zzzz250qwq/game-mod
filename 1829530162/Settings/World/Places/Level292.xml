@@ -1,0 +1,11 @@
+﻿<Places><List>
+
+	<Place Name="Place_WJ1" Parent="Place_Level3Base">
+		<Location X="1400" Y="200"/>
+		<Icon>Spr\Object\WJXF.png</Icon>
+		<UnLocked>1</UnLocked>
+		<DisplayName>→异界深渊【无极魔典】</DisplayName>
+		<Desc>传说中第一次仙魔大战后所留下的空间深渊，里面深不可测。</Desc>
+	</Place>
+
+</List></Places>

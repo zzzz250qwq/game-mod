@@ -1,0 +1,4829 @@
+<ThingDefs><List>
+	
+	<ThingDef Type="Item" Name="Item_StoneSword" Parent="WeaponBase">
+	<ThingName>古旧石剑</ThingName>
+	<TexPath>object\StoneSword.png</TexPath>
+	<Desc>一把仿佛是用岩石打造的剑，其中隐隐流露出神器的气息。[color=#FF9C0A]可以使用鲜血唤醒隐藏在岩石下的剑灵，从而看到剑的本貌[/color]</Desc>
+	<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Chaos</ElementKind>
+	<Item Lable="Weapon">
+	<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+	<Equip>	
+		<Damage>72</Damage>
+		<AttackSpeed>1.8</AttackSpeed>
+		<AttackRange>3.5</AttackRange>
+		<AtkDamage>
+			<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+			<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+			<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+		</AtkDamage>
+		<AtkAnis>
+			<li Name="LJpugong1" HitPoint="11"/>
+			<li Name="LJpugong2" HitPoint="9"/>
+			<li Name="LJpugong3" HitPoint="15"/>
+			<li Name="LJpugong4" HitPoint="9"/>
+		</AtkAnis>
+		<WeaponKind>Sword</WeaponKind>		
+		<ModPath>Mod/Weapon/stonesword.FBX</ModPath>
+	</Equip>		
+	</Item>
+		<StoryBnts>
+			<li Name="唤醒" Desc="使用鲜血唤醒古剑" Story="Story_Item_StoneSword" Cost="5" Icon="res/sprs/ui/icon_hand"/>
+		</StoryBnts>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0000" Parent="WeaponBase">
+		<ThingName>太初剑</ThingName>
+		<TexPath>object\StoneSword.png</TexPath>
+		<Desc>上古时期，极北之地有一仙山，尽收天地灵气，常年生长奇花异果，林中尽是珍禽异兽。在此山间有一巨石，常年吸收天地灵气，便有了灵气。随雨露风霜雕蚀，这巨石竟成一剑形，为天道所认可的世间第一把剑。</Desc>
+	<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Chaos</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>120</Damage>
+			<AttackSpeed>4.2</AttackSpeed>
+			<AttackRange>2.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/stonesword.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0001" Parent="WeaponBase">
+	<ThingName>赤血剑</ThingName>
+	<TexPath>object\guSword_0001.png</TexPath>
+	<Desc>由妖族工匠以赤血矿锻造的宽刃剑，硬度颇高，锋利不足。</Desc>
+	<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Huo</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/chixuejian.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0002" Parent="WeaponBase">
+		<ThingName>蝉纹</ThingName>
+		<TexPath>object\guSword_0002.png</TexPath>
+		<Desc>剑身薄如蝉翼的长剑，与寻常兵器相比，少了一分刚猛，多了些许雅致。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Mu</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/chanwen.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0003" Parent="WeaponBase">
+		<ThingName>寒极冰魂</ThingName>
+		<TexPath>object\guSword_0003.png</TexPath>
+		<Desc>一由冰晶组成的绝美之剑，任何人得到此剑都会爱不释手，传说此剑会选择自己的主人。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Shui</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/hanjibingpo.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0004" Parent="WeaponBase">
+		<ThingName>鹤翼剑</ThingName>
+		<TexPath>object\guSword_0004.png</TexPath>
+		<Desc>寄宿着传说中的灵鸟——仙鹤灵魂的神剑，看似轻巧的剑身却异常坚韧，能够轻松切开矿石。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Mu</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>
+			<ModPath>Mod/Weapon/heyi.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0005" Parent="WeaponBase">
+		<ThingName>百羽</ThingName>
+		<TexPath>object\guSword_0005.png</TexPath>
+		<Desc>神匠墨鸩仿造鹤翼剑，熔炼百鸟骨骸为材，以百鸟精血淬火，剑成之日有凤来朝。其威力甚至超过了鹤翼剑。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Mu</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/bainiao.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0006" Parent="WeaponBase">
+		<ThingName>精钢菜刀</ThingName>
+		<TexPath>object\guSword_0006.png</TexPath>
+		<Desc>由神匠墨鸩熔铸数把凶刃锤炼而成，这把菜刀充满了凶煞之气</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Jin</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/jinggangcaidao.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0007" Parent="WeaponBase">
+		<ThingName>龙彩</ThingName>
+		<TexPath>object\guSword_0007.png</TexPath>
+		<Desc>以百年蛟龙的脊骨熔炼锻造而成的妖剑。将此剑置于水底，水清时可见水下有蛟龙时隐时现，正是这把妖剑中蛟龙的幻影。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Shui</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/longcai.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0008" Parent="WeaponBase">
+		<ThingName>灭红尘</ThingName>
+		<TexPath>object\guSword_0008.png</TexPath>
+		<Desc>古时断情仙人的佩剑之一，剑名有斩断红尘烦恼之意。剑刃盘绕交织而上，给人一种心念纠缠、情绪烦乱的感觉，普通持有者容易失控</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Huo</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/miehongchen.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0009" Parent="WeaponBase">
+		<ThingName>红尘灭</ThingName>
+		<TexPath>object\guSword_0009.png</TexPath>
+		<Desc>古时断情仙人的佩剑之一，剑名有斩断红尘烦恼之意。剑刃盘绕交织而上，给人一种心念纠缠、情绪烦乱的感觉，普通持有者容易失控</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Huo</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/hongchenmie.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0010" Parent="WeaponBase">
+		<ThingName>百炼</ThingName>
+		<TexPath>object\guSword_0010.png</TexPath>
+		<Desc>使用百炼钢锻造而成的直刀，剑刃锋利，曾经作为身份的象征为浪人所持有。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Jin</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/bailian.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0011" Parent="WeaponBase">
+		<ThingName>千峰碎</ThingName>
+		<TexPath>object\guSword_0011.png</TexPath>
+		<Desc>传说中斩断十万大山的神剑，剑刃上布有细密的牙刃，能够撕裂对手的肢体，并且伤口难以愈合。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Tu</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/qianfengsui.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0012" Parent="WeaponBase">
+		<ThingName>裂苍穹</ThingName>
+		<TexPath>object\guSword_0012.png</TexPath>
+		<Desc>传说中能撕裂天空的神剑，剑刃上布有细密的牙刃，能够撕裂对手的肢体，并且伤口难以愈合。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Jin</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/liecangqiong.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0013" Parent="WeaponBase">
+		<ThingName>七星剑</ThingName>
+		<TexPath>object\guSword_0013.png</TexPath>
+		<Desc>剑刃通体黄金打造，并嵌有象征七星的七种灵珠。传说曾是一名剑仙的佩剑，只有爱财心切的剑术高手才能发挥其威力。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Jin</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/qixingjian.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0014" Parent="WeaponBase">
+		<ThingName>冷锋</ThingName>
+		<TexPath>object\guSword_0014.png</TexPath>
+		<Desc>剑身经反复打造尔显得光泽无比，透出一股寒气。这把剑还有个外国名字“Winter Soldier”</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Jin</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/lengfeng.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0015" Parent="WeaponBase">
+		<ThingName>雪铭</ThingName>
+		<TexPath>object\guSword_0015.png</TexPath>
+		<Desc>神匠墨鸩在某个雪天，偶遇天降奇石，以之铸剑，锋锐无匹。为了纪念雪中的奇石，为这把剑命名为“雪铭”。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Shui</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/xueming.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0016" Parent="WeaponBase">
+		<ThingName>一字电剑</ThingName>
+		<TexPath>object\guSword_0016.png</TexPath>
+		<Desc>使用时迅猛无比，有如闪电横空般耀人眼目，可令敌人一眼望见便心生怯意，声势极为慑人。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Jin</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/yizidianjian.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0017" Parent="WeaponBase">
+		<ThingName>玄墨阴极剑</ThingName>
+		<TexPath>object\guSword_0017.png</TexPath>
+		<Desc>通体漆黑的妖剑，在杀敌时会吸收敌人的气血。由于吸收了大量魔族血液，刀刃上浮现出幽蓝色符文。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Shui</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/xuanmoyinjidao.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0018" Parent="WeaponBase">
+		<ThingName>玄墨阳极剑</ThingName>
+		<TexPath>object\guSword_0018.png</TexPath>
+		<Desc>通体漆黑的妖剑，在杀敌时会吸收敌人的气血。由于吸收了大量妖族血液，刀刃上浮现出赤红色符文。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Huo</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/xuanmoyangjidao.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0019" Parent="WeaponBase">
+		<ThingName>岩斩</ThingName>
+		<TexPath>object\guSword_0019.png</TexPath>
+		<Desc>重剑无锋，大巧不工。由岩石打造的重剑，剑刃厚重，挥砍时往往能给对手施予重创。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Tu</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/yanzhan.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0020" Parent="WeaponBase">
+		<ThingName>八煞</ThingName>
+		<TexPath>object\guSword_0020.png</TexPath>
+		<Desc>一斩之下，可伤敌八处，因此剑戾气太重，被剑仙所封印，传说使用此剑会带来厄运。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Jin</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+		<NotRandom>2</NotRandom>
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/basha.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0021" Parent="WeaponBase">
+		<ThingName>栾玉</ThingName>
+		<TexPath>object\guSword_0021.png</TexPath>
+		<Desc>古代一位帝王获得了一块充满灵气的通灵玉璧，这玉璧为帝国挡劫而裂，帝王不忍，将其雕琢成双剑锋。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Tu</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/luanyu.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0022" Parent="WeaponBase">
+		<ThingName>青衣</ThingName>
+		<TexPath>object\guSword_0022.png</TexPath>
+		<Desc>传说是一名少年与戏班少女相爱，但戏子身份卑微受到世俗阻挠，少女以此剑相赠，望心上人能够其睹物思人。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Mu</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/qingyi.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0023" Parent="WeaponBase">
+		<ThingName>太和耀天</ThingName>
+		<TexPath>object\guSword_0023.png</TexPath>
+		<Desc>相传为一上古道宗的镇宗神剑，集耀日之辉于其中，有辟邪镇恶的能力。后来随宗门覆灭而不知所踪。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Jin</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/taiheyaotian.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0024" Parent="WeaponBase">
+		<ThingName>穿云</ThingName>
+		<TexPath>object\guSword_0024.png</TexPath>
+		<Desc>剑身刻有流云的花纹，轻盈无比，置于掌中犹如空物。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Shui</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/chuanyun.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0025" Parent="WeaponBase">
+		<ThingName>赤凰</ThingName>
+		<TexPath>object\guSword_0025.png</TexPath>
+		<Desc>剑柄犹如一只涅盘重生的凤凰，一飞冲天，带出一股烈焰蔓延剑身。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Huo</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/chihuang.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0026" Parent="WeaponBase">
+		<ThingName>幽凰</ThingName>
+		<TexPath>object\guSword_0026.png</TexPath>
+		<Desc>剑柄犹如一缕陨落凤凰的冤魂，一飞冲天，带出一股怨灵之火蔓延剑身。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Huo</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/yaohuang.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0027" Parent="WeaponBase">
+		<ThingName>思君泪</ThingName>
+		<TexPath>object\guSword_0027.png</TexPath>
+		<Desc>思念夫君的女铁匠，终日流泪铸剑，丈夫凯旋归来时，屋里只留下了窗前的一把剑。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Shui</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/sijunlei.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0028" Parent="WeaponBase">
+		<ThingName>项雷之刃</ThingName>
+		<TexPath>object\guSword_0028.png</TexPath>
+		<Desc>上古一修仙大能，凭独门手段缚印天劫雷罚，锻造而成。挥舞时伴有雷霆之威。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Jin</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/dingleizhiren.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0029" Parent="WeaponBase">
+		<ThingName>青钢影</ThingName>
+		<TexPath>object\guSword_0029.png</TexPath>
+		<Desc>精准与否，就是屠宰和手术的区别。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Jin</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/qinggangjian.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0030" Parent="WeaponBase">
+		<ThingName>魔剑</ThingName>
+		<TexPath>object\guSword_0030.png</TexPath>
+		<Desc>姜国太子龙阳所铸，因姜国公主龙葵的室女之血而成。是一柄有生命的剑，可将仇恨、怨气、战意等转化成自己的灵力，六界罕有匹敌。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Mu</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/mojian.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0031" Parent="WeaponBase">
+		<ThingName>镇妖剑</ThingName>
+		<TexPath>object\guSword_0031.png</TexPath>
+		<Desc>由天帝伏羲取照胆神泉泉魂，融合陨星神铁铸造而成，后赐予飞蓬。因飞蓬在新仙界败于重楼，而流落人间。镇妖剑具有震慑妖魔的神力，被蜀山仙剑派奉为镇派之宝。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Shui</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/zhenyaojian.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0033" Parent="WeaponBase">
+		<ThingName>石刻</ThingName>
+		<TexPath>object\guSword_0033.png</TexPath>
+		<Desc>远古时期一些西方修士所信奉的称之为“神”的存在撰写教义的石碑。在这些西方修士被某大能覆灭后，发现这石碑坚不可摧，自带神威，于是将其炼化成宝剑。</Desc>
+		<Beauty>100</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Tu</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/shike.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0034" Parent="WeaponBase">
+		<ThingName>钻石剑</ThingName>
+		<TexPath>object\guSword_0034.png</TexPath>
+		<Desc>这似乎是上一个进入剑仙墓挖矿的人所遗留下来的佩剑。</Desc>
+		<Beauty>90</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Tu</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/zuanshijian.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+<ThingDef Type="Item" Name="Item_guSword_0035" Parent="WeaponBase">
+		<ThingName>流火</ThingName>
+		<TexPath>object\guSword_0035.png</TexPath>
+		<Desc>此剑由先天火精合硫磺打造，通体散发着硫磺的气味，仿佛随时会燃烧起来。</Desc>
+		<Beauty>90</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Huo</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/liuhuangjian.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0036" Parent="WeaponBase">
+		<ThingName>从心重剑</ThingName>
+		<TexPath>object\guSword_0036.png</TexPath>
+		<Desc>上古时期一位名叫马奇顿的西方修士的佩剑，他以铜墙铁壁般的防守著称。因其只擅防守，从不主动出击，被戏称为铁皮王八。</Desc>
+		<Beauty>90</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Tu</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/congxin.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0037" Parent="WeaponBase">
+		<ThingName>血蛟</ThingName>
+		<TexPath>object\guSword_0037.png</TexPath>
+		<Desc>上古时期一名西方修士斩杀一条血色应龙，以其神魂铸剑，剑刃自带剧毒。 \n \n \n “我这把可是涂满了毒药的毒刃。”呲溜</Desc>
+		<Beauty>90</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Shui</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/xuejiao.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0038" Parent="WeaponBase">
+		<ThingName>白骨</ThingName>
+		<TexPath>object\guSword_0038.png</TexPath>
+		<Desc>此剑本为白虎岭上一具枯骨，偶遇高僧度化，削去了其戾气，保留了其灵性。高僧将其炼为伏魔杖，带在身边温养数百载，此白骨竟生了佛性。可惜一朝西方修士入侵，寺庙被毁，高僧被杀。此通灵骨玉也被锻造成剑。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Mu</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/baigu.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0039" Parent="WeaponBase">
+		<ThingName>打神</ThingName>
+		<TexPath>object\guSword_0039.png</TexPath>
+		<Desc>据传是一位历经过封神之战的大能，仿制姜子牙的打神鞭锻造的武器，然而其威力与真正的打神鞭相比不遑多让。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>None</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/dashen.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0040" Parent="WeaponBase">
+		<ThingName>真银</ThingName>
+		<TexPath>object\guSword_0040.png</TexPath>
+		<Desc>此剑为某一西方修士将灌注着无数信仰之力的“教皇的银冠”熔铸而成，拥有着祛邪镇恶的威能。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Jin</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/zhenyin.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0041" Parent="WeaponBase">
+		<ThingName>诅咒之刃</ThingName>
+		<TexPath>object\guSword_0041.png</TexPath>
+		<Desc>一西方修士将毕生信念灌注于剑中，在其死后剑刃吸收的信念逐步转化为怨念，对任何与这把剑接触的人施以诅咒。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Shui</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/zuzhou.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_guSword_0042" Parent="WeaponBase">
+		<ThingName>前任咖喱棒</ThingName>
+		<TexPath>object\guSword_0042.png</TexPath>
+		<Desc>传说中的前任咖喱棒，据说是由西方骑士们的信念凝结而成，只要对其立下誓言就会获胜的神奇武器。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Jin</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/galibang.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+<ThingDef Type="Item" Name="Item_guSword_0043" Parent="WeaponBase">
+		<ThingName>青冥</ThingName>
+		<TexPath>object\guSword_0043.png</TexPath>
+		<Desc>此剑来源于鬼界，持有者会获得勘破虚妄的能力。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Shui</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/1.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0044" Parent="WeaponBase">
+		<ThingName>三尖两刃剑</ThingName>
+		<TexPath>object\guSword_0044.png</TexPath>
+		<Desc>上古时期，古修大战。一个名为杨戬的真仙被敌人击杀后，其爱刀也被敌人熔铸成了一柄剑。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Jin</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/2.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0045" Parent="WeaponBase">
+		<ThingName>地火</ThingName>
+		<TexPath>object\guSword_0045.png</TexPath>
+		<Desc>西方一个修士，以秘法将地心之火炼化成剑。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Huo</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/3.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0046" Parent="WeaponBase">
+		<ThingName>游龙斩月</ThingName>
+		<TexPath>object\guSword_0046.png</TexPath>
+		<Desc>一名崇拜传说中武圣 云长 的修士，仿制青龙偃月刀制作的佩剑，挥舞时有三分龙威。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Mu</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/4.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0047" Parent="WeaponBase">
+		<ThingName>极光</ThingName>
+		<TexPath>object\guSword_0047.png</TexPath>
+		<Desc>名匠墨鸩，于极北之地偶遇极光，采之炼化为剑，剑身如极光般绚烂。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Shui</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/5.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0048" Parent="WeaponBase">
+		<ThingName>啄龙锥</ThingName>
+		<TexPath>object\guSword_0048.png</TexPath>
+		<Desc>上古时期西方一修士的爱剑。这修士凭借号称可以贯通一切防御的“龙锥”剑法，纵横一时。后人分析，这剑招三分靠剑势，七分靠宝剑。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Jin</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/6.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0049" Parent="WeaponBase">
+		<ThingName>紫锛</ThingName>
+		<TexPath>object\guSword_0049.png</TexPath>
+		<Desc>一把由稀有的紫色矿石打造的宝剑。如此稀世的珍贵材料，铸成平平无奇的宝剑，这本身就是一桩奇事。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Jin</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/7.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0050" Parent="WeaponBase">
+		<ThingName>鬼祸</ThingName>
+		<TexPath>object\guSword_0050.png</TexPath>
+		<Desc>上古一力士，好食恶鬼之肉。他的佩剑长期浸淫鬼血，便通了灵性。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Tu</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/8.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0051" Parent="WeaponBase">
+		<ThingName>镇恶</ThingName>
+		<TexPath>object\guSword_0051.png</TexPath>
+		<Desc>龙生九子，第七子狴犴，形似虎而好讼，通常用以刻于监牢镇压囚犯。有大能取得神兽狴犴之血，锻成此剑，以之惩恶锄奸。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Tu</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/9.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0052" Parent="WeaponBase">
+		<ThingName>恶殇</ThingName>
+		<TexPath>object\guSword_0052.png</TexPath>
+		<Desc>此剑历任主人均为大奸大恶之人，获得此剑的人第一件事便是自灭九族。没人知道为什么他们会这样做。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Mu</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/10.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0053" Parent="WeaponBase">
+		<ThingName>百转雷铭</ThingName>
+		<TexPath>object\guSword_0053.png</TexPath>
+		<Desc>某位历劫百次的大能，通过解析天劫雷霆的原理，构建出的一柄神兵。可以将使用者的灵气转化成天劫雷霆般的剑刃。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Jin</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/11.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0054" Parent="WeaponBase">
+		<ThingName>鬼妖槊</ThingName>
+		<TexPath>object\guSword_0054.png</TexPath>
+		<Desc>极东某村覆灭于鬼妖夜行，后人在村中只看到了这柄剑。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Tu</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/12.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0055" Parent="WeaponBase">
+		<ThingName>面疙瘩</ThingName>
+		<TexPath>object\guSword_0055.png</TexPath>
+		<Desc>上古一铸剑师在吃面疙瘩时，被掉落在其中的木刺扎伤，以此为灵感，铸成了这柄剑。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Mu</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/13.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0056" Parent="WeaponBase">
+		<ThingName>千机</ThingName>
+		<TexPath>object\guSword_0056.png</TexPath>
+		<Desc>名匠鲁班构建的机巧装置，据说有1024种变化，但操纵其变化之法已经失传。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Mu</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/14.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0057" Parent="WeaponBase">
+		<ThingName>玫瑰棘</ThingName>
+		<TexPath>object\guSword_0057.png</TexPath>
+		<Desc>亲爱的~你慢慢飞~小心前面带刺的玫瑰。这是一柄玫瑰炼化而成的刺剑，虽然威力不强，但胜在好看。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Mu</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/15.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0058" Parent="WeaponBase">
+		<ThingName>罡玉</ThingName>
+		<TexPath>object\guSword_0058.png</TexPath>
+		<Desc>此剑熔铸数个已覆灭的小国的传国玉玺而成，虽有帝王之气，却又充斥着亡国之殇的怨气。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Tu</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/16.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0059" Parent="WeaponBase">
+		<ThingName>巨灵</ThingName>
+		<TexPath>object\guSword_0059.png</TexPath>
+		<Desc>以巨灵牦牛之骨为材炼化而成，使用者须有千斤巨力才可挥舞。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Mu</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/17.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0060" Parent="WeaponBase">
+		<ThingName>克里斯</ThingName>
+		<TexPath>object\guSword_0060.png</TexPath>
+		<Desc>一柄有生命的魔剑，持有者的意识会被其不断吞噬，最终成为他的傀儡。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Shui</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/18.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0061" Parent="WeaponBase">
+		<ThingName>通冥</ThingName>
+		<TexPath>object\guSword_0061.png</TexPath>
+		<Desc>以鬼界独有的翳影矿锻造，具有破界的能力，据说持有者可凭借此剑遮蔽自身气息，进而自由往返人类与鬼界。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Tu</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/19.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0062" Parent="WeaponBase">
+		<ThingName>赤鬼王剑</ThingName>
+		<TexPath>object\guSword_0062.png</TexPath>
+		<Desc>一方霸主“赤鬼王”的佩剑，剑势刚猛，威猛无匹。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Huo</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/20.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0063" Parent="WeaponBase">
+		<ThingName>执法者</ThingName>
+		<TexPath>object\guSword_0063.png</TexPath>
+		<Desc>上古宗门大光明教的执法者佩剑，制式制造，五金一件。据说可以将持有同样武器的人的灵气更好的融合，所以适用于军团战争。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Jin</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/21.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0064" Parent="WeaponBase">
+		<ThingName>符文战刀</ThingName>
+		<TexPath>object\guSword_0064.png</TexPath>
+		<Desc>西方某修士将从太古秘境中寻到的太古符文嵌于剑刃之上。据学者分析，这五个符文代表着，锋利、切割、重击、坚固、再生。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Mu</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/22.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0065" Parent="WeaponBase">
+		<ThingName>龙敌</ThingName>
+		<TexPath>object\guSword_0065.png</TexPath>
+		<Desc>西方一修士将蛟龙的卵炼制为宝珠，嵌在剑上。通过不断抽取蛟龙幼体的生命力来提升武器的威力。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Shui</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/23.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0066" Parent="WeaponBase">
+		<ThingName>剁骨者</ThingName>
+		<TexPath>object\guSword_0066.png</TexPath>
+		<Desc>一把巨型砍刀，凭借其锋利的刃口和自身重量，不需要什么剑术就能造成大量伤害。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Jin</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/24.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0067" Parent="WeaponBase">
+		<ThingName>铮铮</ThingName>
+		<TexPath>object\guSword_0067.png</TexPath>
+		<Desc>古时一小国，国民均好音律。外国来犯，国家覆灭前，帝王将国殇作曲，弹剑奏乐，剑鸣铮铮，引起天地灵气共振，产生暴雨与地震，敌国军队与小国一同毁灭。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Jin</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/25.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0068" Parent="WeaponBase">
+		<ThingName>暴龙剑</ThingName>
+		<TexPath>object\guSword_0068.png</TexPath>
+		<Desc>西方一苦修，徒手击杀一只恐暴龙。为了彰显自己的功勋，他将此恐暴龙炼化成剑。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Tu</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/26.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0069" Parent="WeaponBase">
+		<ThingName>金蛇剑</ThingName>
+		<TexPath>object\guSword_0069.png</TexPath>
+		<Desc>整柄剑就如是一条蛇盘曲而成，妖魅而有灵性，挥动时有如金蛇出洞，让人难以预测其轨迹。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Jin</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/27.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0070" Parent="WeaponBase">
+		<ThingName>鬼蝠</ThingName>
+		<TexPath>object\guSword_0070.png</TexPath>
+		<Desc>幽绿色的剑身是由某种秘制酱料构成，被其伤到，伤口会溃烂。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Mu</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/28.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0071" Parent="WeaponBase">
+		<ThingName>霜破剑</ThingName>
+		<TexPath>object\guSword_0071.png</TexPath>
+		<Desc>剑刃由万载玄冰雕琢，通体散发着寒气。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Shui</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/29.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0072" Parent="WeaponBase">
+		<ThingName>犬戎掌</ThingName>
+		<TexPath>object\guSword_0072.png</TexPath>
+		<Desc>西方某修士将犬戎巨人的手骨炼化成剑，持有时能获得匹敌犬戎巨人的强大力量。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Jin</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/30.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0073" Parent="WeaponBase">
+		<ThingName>这是剑</ThingName>
+		<TexPath>object\guSword_0073.png</TexPath>
+		<Desc>具体由来不详，只知道这是一柄剑。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Jin</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/31.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0074" Parent="WeaponBase">
+		<ThingName>上清化极剑</ThingName>
+		<TexPath>object\guSword_0074.png</TexPath>
+		<Desc>传说中的上清之剑，持之，使人灵台清明。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Jin</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/32.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0075" Parent="WeaponBase">
+		<ThingName>犬差剑</ThingName>
+		<TexPath>object\guSword_0075.png</TexPath>
+		<Desc>远古修士大战时，某修士击杀西方的三头犬，并以其獠牙炼化为剑。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Mu</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/33.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0076" Parent="WeaponBase">
+		<ThingName>鳄吻</ThingName>
+		<TexPath>object\guSword_0076.png</TexPath>
+		<Desc>一把由史前巨鳄的骨皮锻成的巨剑。如果被其击中，会像被鳄鱼撕咬的猎物般难以挣脱。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Shui</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/34.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0077" Parent="WeaponBase">
+		<ThingName>章鱿</ThingName>
+		<TexPath>object\guSword_0077.png</TexPath>
+		<Desc>据说是以通天巨鱿的精魄炼制而成的宝剑，在剑身上隐隐能够闻到海的味道。斩切敌人的伤口就像是被满是吸盘的触手鞭笞过一样。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Shui</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/35.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0078" Parent="WeaponBase">
+		<ThingName>制衡审判</ThingName>
+		<TexPath>object\guSword_0078.png</TexPath>
+		<Desc>西方光明教仲裁所的主教佩剑。灌输着绝对平等的法制观念，据说在主教手中可以张开审判结界，使其中的所有人的能力平等。但由于光明教的覆灭，再也无缘见到这审判结界了。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Jin</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/36.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0079" Parent="WeaponBase">
+		<ThingName>巫妖之噩</ThingName>
+		<TexPath>object\guSword_0079.png</TexPath>
+		<Desc>西方某修士以巫妖的脊椎锻造的利剑，拥有着极强的“破法”效果。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Tu</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/37.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0080" Parent="WeaponBase">
+		<ThingName>灾厄龙脊I</ThingName>
+		<TexPath>object\guSword_0080.png</TexPath>
+		<Desc>西方某修士使用灭国恶龙的脊椎锻造成的魔剑。被铸成剑后，这恶龙似乎仍然活着。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Mu</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/38.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0081" Parent="WeaponBase">
+		<ThingName>灾厄龙脊II</ThingName>
+		<TexPath>object\guSword_0081.png</TexPath>
+		<Desc>灾厄龙脊在吸收了无数冤魂后，寄居其中的恶龙灵魂逐渐觉醒。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Mu</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>84</Damage>
+			<AttackSpeed>2.4</AttackSpeed>
+			<AttackRange>2.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/39.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0082" Parent="WeaponBase">
+		<ThingName>灾厄龙脊III</ThingName>
+		<TexPath>object\guSword_0082.png</TexPath>
+		<Desc>灾厄龙脊在吸收了无数血肉之后，灭国恶龙得以复生，不过是以另一种形式……</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Huo</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>96</Damage>
+			<AttackSpeed>3.6</AttackSpeed>
+			<AttackRange>2.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/40.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0083" Parent="WeaponBase">
+		<ThingName>幽影妖月</ThingName>
+		<TexPath>object\guSword_0083.png</TexPath>
+		<Desc>以魔界特有的幽影矿石打造的利刃，因吸收了月之光华而具有了灵性。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Shui</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/41.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0084" Parent="WeaponBase">
+		<ThingName>暗蚀烈日</ThingName>
+		<TexPath>object\guSword_0084.png</TexPath>
+		<Desc>以魔界特有的幽影矿石打造的利刃，因吸收了日之光华而具有了灵性。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Huo</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/42.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0085" Parent="WeaponBase">
+		<ThingName>黯</ThingName>
+		<TexPath>object\guSword_0085.png</TexPath>
+		<Desc>你凝视深渊时，深渊也在凝视着你。似乎可以吸收一切的魔剑。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>None</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>112</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="19"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="19"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/43.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0086" Parent="WeaponBase">
+		<ThingName>迅龙太刀</ThingName>
+		<TexPath>object\guSword_0086.png</TexPath>
+		<Desc>使用迅龙身上素材打造的太刀，拿上他你就是猛汉王！</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Mu</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/44.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0087" Parent="WeaponBase">
+		<ThingName>晓梦</ThingName>
+		<TexPath>object\guSword_0087.png</TexPath>
+		<Desc>庄生晓梦迷蝴蝶，望帝春心托杜鹃。道家大能庄子梦中化蝶，醒而锻剑，取名“晓梦”。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Mu</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/45.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0088" Parent="WeaponBase">
+		<ThingName>荒神魔骷I</ThingName>
+		<TexPath>object\guSword_0088.png</TexPath>
+		<Desc>使用大荒神的骸骨锻造而成，仿佛具有生命力。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Jin</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.2</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/46.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0089" Parent="WeaponBase">
+		<ThingName>荒神魔骷II</ThingName>
+		<TexPath>object\guSword_0089.png</TexPath>
+		<Desc>荒神魔骷吸收了无数冤魂滋养寄宿其中的荒神剑灵，从而激发了剑的威力。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Jin</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>82</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/47.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0010" Parent="WeaponBase">
+		<ThingName>荒神魔骷III</ThingName>
+		<TexPath>object\guSword_0010.png</TexPath>
+		<Desc>荒神魔骷吸收了无数血肉，剑中传来了战歌般的心跳声。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Jin</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>92</Damage>
+			<AttackSpeed>2.2</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/48.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0091" Parent="WeaponBase">
+		<ThingName>幻瞑</ThingName>
+		<TexPath>object\guSword_0091.png</TexPath>
+		<Desc>使用里幻瞑界的紫晶矿石锻造而成，据说能让持有者拥有穿越他人梦境的能力。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Shui</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/49.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0092" Parent="WeaponBase">
+		<ThingName>非残剑</ThingName>
+		<TexPath>object\guSword_0092.png</TexPath>
+		<Desc>看上去是柄残剑，实际上就是一柄残剑，虽然是残剑，但因残而生怨，因怨而生剑灵。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Jin</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/50.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0093" Parent="WeaponBase">
+		<ThingName>青符神剑</ThingName>
+		<TexPath>object\guSword_0093.png</TexPath>
+		<Desc>上古道门青符宗的镇宗神剑，剑身篆有两千七百四十四枚符文。是符道发展里程碑级的标志。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Tu</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/51.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0094" Parent="WeaponBase">
+		<ThingName>非玉</ThingName>
+		<TexPath>object\guSword_0094.png</TexPath>
+		<Desc>剑身通体由万载玄冰而制，触手生寒。因剑刃通彻明亮，后有诗云：“霜凝青汗简，冰透碧游鳞。”</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Shui</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/52.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0095" Parent="WeaponBase">
+		<ThingName>斩赤霄</ThingName>
+		<TexPath>object\guSword_0095.png</TexPath>
+		<Desc>昔日汉高祖持赤霄剑斩白蛇而起义，奠定大汉基业。此刃乃赤霄剑的仿品，但其所用之材为十二炼庚金丁火精华，因此具有更强大的灵力。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Huo</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/53.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0096" Parent="WeaponBase">
+		<ThingName>烛阴</ThingName>
+		<TexPath>object\guSword_0096.png</TexPath>
+		<Desc>剑刃如刺蒺，剑格有冥烛。整把剑散发着一丝幽冥的气息。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Huo</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/54.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0097" Parent="WeaponBase">
+		<ThingName>宫宇剑</ThingName>
+		<TexPath>object\guSword_0097.png</TexPath>
+		<Desc>据传是以天上白玉京的边角料铸造，虽听起来很一般，但毕竟是神物所制，因此仍有很强的威力。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Tu</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/55.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0098" Parent="WeaponBase">
+		<ThingName>钟馗破邪刃</ThingName>
+		<TexPath>object\guSword_0098.png</TexPath>
+		<Desc>据传是鬼神钟馗捉鬼时使用过的重刀，对鬼物有非一般的效果。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Huo</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/56.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0099" Parent="WeaponBase">
+		<ThingName>灼心</ThingName>
+		<TexPath>object\guSword_0099.png</TexPath>
+		<Desc>据传是以地火之精与恶龙灵魂炼化而成的魔剑，沾染鲜血后会变得异常灼热。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Huo</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/57.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0100" Parent="WeaponBase">
+		<ThingName>青怜</ThingName>
+		<TexPath>object\guSword_0100.png</TexPath>
+		<Desc>一名医生，因不忍伤员在救治过程中承受痛苦，就算活过来也往往会有残疾。因此锻成了这柄巨剑，能够有效且高效的额击杀敌人。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Shui</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/58.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+<ThingDef Type="Item" Name="Item_guSword_0101" Parent="WeaponBase">
+		<ThingName>三宝</ThingName>
+		<TexPath>object\guSword_0101.png</TexPath>
+		<Desc>使用神鸟“紫霄嗜魔雕”身上最珍贵的三种宝材锻造而成，以刚猛无匹的正羽为剑脊，以坚韧冠百兽的绒羽做剑格，以神魂合精血炼化为剑刃。</Desc>
+		<Beauty>95</Beauty>
+	<MaxStack>1</MaxStack>	
+	<Rate>12</Rate>
+	<NotRandom>2</NotRandom>
+	<ElementKind>Jin</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>剑</FabaoSuffix>
+	<NotRandom>2</NotRandom>		
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+		</PhysicalLables>	
+		<Equip>	
+			<Damage>72</Damage>
+			<AttackSpeed>1.8</AttackSpeed>
+			<AttackRange>3.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.4"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>		
+			<ModPath>Mod/Weapon/59.FBX</ModPath>
+		</Equip>		
+	</Item>
+	<Ling>
+		<AddionLing>35</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		<Attenuation>0.1</Attenuation>
+		<Absorption>1</Absorption>
+		<Accommodate>100</Accommodate>
+	</Ling>
+	</ThingDef>
+
+</List></ThingDefs>

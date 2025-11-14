@@ -1,0 +1,18 @@
+﻿<Places><List>
+
+	<Place Name="Place_TG1" Parent="Place_Level3Base">
+		<Location X="1550" Y="750"/>
+		<Icon>Spr\Object\TGXF.png</Icon>
+		<DisplayName>→太古洞府\n【无道根者小人晋升内门来这里获得太古鸿蒙诀】</DisplayName>
+		<Desc>传说以无道根结出千万金丹顶级的太古尊者，最终飞升前所留下的洞府。</Desc>
+	</Place>
+
+	<Place Name="Place_TG2" Parent="Place_Level3Base">
+		<Location X="550" Y="950"/>
+		<Icon>Spr\Object\TGHMS.png</Icon>
+		<DisplayName>→太古鸿蒙石【获得太古鸿蒙诀后来这里】</DisplayName>
+		<Desc>传说藏有天地之气运所凝结成的石头。</Desc>
+	</Place>
+
+
+</List></Places>

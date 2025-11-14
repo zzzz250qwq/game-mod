@@ -1,0 +1,888 @@
+<ModifierDefs><List>
+	<Modifier Name="TG_1_4" Type="Normal">
+		<DisplayName>TG_1_4</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+
+			<li Name="NpcLingMaxValue" AddP="0.8"/>
+			<li Name="ToleranceTMin" AddV="-20"/>
+			<li Name="ToleranceTMax" AddV="20"/>
+			<li Name="ComfyTMin" AddV="-5"/>
+			<li Name="ComfyTMax" AddV="10"/>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="0.1"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="TG_1_8" Type="Normal">
+		<DisplayName>TG_1_8</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+
+			<li Name="NpcLingMaxValue" AddP="1.2"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="1.5"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="1.5"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="1.5"/>
+
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.03"/>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="0.1"/>
+		
+			<li Name="NpcFight_SpellPowerAddP" AddP="3.6"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="3.6"/>
+			
+			<li Name="ToleranceTMin" AddV="-20"/>
+			<li Name="ToleranceTMax" AddV="20"/>
+			
+			<li Name="ComfyTMin" AddV="-10"/>
+			<li Name="ComfyTMax" AddV="30"/>
+			<li Name="GodPenaltyAddV" AddV="-10"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="0.6"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="TG_2_3" Type="Normal">
+		<DisplayName>TG_2_3</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="10"/>
+			<li Name="NpcLingMaxValue" AddP="0.8"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="1.8"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="1.8"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="1.8"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.015"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="4"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="4"/>
+			
+			<li Name="ToleranceTMin" AddV="-20"/>
+			<li Name="ToleranceTMax" AddV="20"/>
+			
+			<li Name="ComfyTMin" AddV="-5"/>
+			<li Name="ComfyTMax" AddV="10"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="0.3"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="TG_2_6" Type="Normal">
+		<DisplayName>TG_2_6</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="15"/>
+			<li Name="NpcLingMaxValue" AddP="1.4"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="2.1"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="2.1"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="2.1"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.03"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="4.4"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="4.4"/>
+			
+			<li Name="ComfyTMin" AddV="-5"/>
+			<li Name="ComfyTMax" AddV="10"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="0.5"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="TG_2_9" Type="Normal">
+		<DisplayName>TG_2_9</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="30"/>
+			<li Name="NpcLingMaxValue" AddP="2.5"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="2.4"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="2.4"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="2.4"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.045"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="4.8"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="4.8"/>
+			
+			<li Name="ToleranceTMin" AddV="-20"/>
+			<li Name="ToleranceTMax" AddV="20"/>
+			<li Name="ComfyTMin" AddV="-10"/>
+			<li Name="ComfyTMax" AddV="20"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="0.7"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="TG_3_2" Type="Normal">
+		<DisplayName>TG_3_2</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="20"/>
+			<li Name="NpcLingMaxValue" AddP="1.7"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="2.4"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="2.4"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="2.4"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.045"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="5"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="5"/>
+			
+			<li Name="ComfyTMin" AddV="-5"/>
+			<li Name="ComfyTMax" AddV="10"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="0.3"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="TG_3_4" Type="Normal">
+		<DisplayName>TG_3_4</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="20"/>
+			<li Name="NpcLingMaxValue" AddP="2.1"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="2.4"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="2.4"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="2.4"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.045"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="5"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="5"/>
+			
+			<li Name="ComfyTMin" AddV="-5"/>
+			<li Name="ComfyTMax" AddV="10"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="0.4"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="TG_3_6" Type="Normal">
+		<DisplayName>TG_3_6</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="40"/>
+			<li Name="NpcLingMaxValue" AddP="2.4"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="2.4"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="2.4"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="2.4"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.045"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="5"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="5"/>
+			<li Name="ToleranceTMax" AddV="50"/>
+			<li Name="ComfyTMin" AddV="-5"/>
+			<li Name="ComfyTMax" AddV="10"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="0.5"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="TG_3_8" Type="Normal">
+		<DisplayName>TG_3_8</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="40"/>
+			<li Name="NpcLingMaxValue" AddP="2.5"/>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="3"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="3"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="3"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.045"/>
+			<li Name="ToleranceTMax" AddV="100"/>
+			<li Name="NpcFight_SpellPowerAddP" AddP="5"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="5"/>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="0.5"/>
+			<li Name="ComfyTMin" AddV="-10"/>
+			<li Name="ComfyTMax" AddV="30"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="1"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="TG_4_3" Type="Normal">
+		<DisplayName>TG_4_3</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="100"/>
+			<li Name="NpcLingMaxValue" AddP="2.4"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="3.6"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="3.6"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="3.6"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.045"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="6"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="6"/>
+			
+			<li Name="ToleranceTMin" AddV="-10"/>
+			<li Name="ToleranceTMax" AddV="20"/>
+			<li Name="NutritionConsumeConstant" AddV="-1"/>
+			<li Name="WaterConsumeConstant" AddV="-1"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="0.3"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="TG_4_5" Type="Normal">
+		<DisplayName>TG_4_5</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="200"/>
+			<li Name="NpcLingMaxValue" AddP="2.8"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="3.6"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="3.6"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="3.6"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.045"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="6"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="6"/>
+			
+			<li Name="ToleranceTMin" AddV="-20"/>
+			<li Name="ToleranceTMax" AddV="40"/>
+			<li Name="NutritionConsumeConstant" AddV="-2"/>
+			<li Name="WaterConsumeConstant" AddV="-2"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="0.3"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="TG_4_7" Type="Normal">
+		<DisplayName>TG_4_7</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="400"/>
+			<li Name="NpcLingMaxValue" AddP="3.4"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="3.6"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="3.6"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="3.6"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.045"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="6"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="6"/>
+			<li Name="GodPenaltyAddV" AddV="-10"/>
+			<li Name="ToleranceTMin" AddV="-20"/>
+			<li Name="ToleranceTMax" AddV="40"/>
+			<li Name="NutritionConsumeConstant" AddV="-3"/>
+			<li Name="WaterConsumeConstant" AddV="-3"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="0.6"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="TG_5_1" Type="Normal">
+		<DisplayName>TG_5_1</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="100"/>
+			<li Name="NpcLingMaxValue" AddP="8"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="1"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="1"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="1"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.015"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="2"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="2"/>
+			<li Name="ToleranceTMin" AddV="-20"/>
+			<li Name="ToleranceTMax" AddV="40"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="0.2"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="TG_5_2" Type="Normal">
+		<DisplayName>TG_5_2</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="100"/>
+			<li Name="NpcLingMaxValue" AddP="8.4"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="1.4"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="1.4"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="1.4"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.015"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="2"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="2"/>
+			<li Name="ToleranceTMin" AddV="-20"/>
+			<li Name="ToleranceTMax" AddV="40"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="0.2"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="TG_5_3" Type="Normal">
+		<DisplayName>TG_5_3</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="100"/>
+			<li Name="NpcLingMaxValue" AddP="8.8"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="1.8"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="1.8"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="1.8"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.015"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="2.4"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="2.4"/>
+			<li Name="ToleranceTMin" AddV="-20"/>
+			<li Name="ToleranceTMax" AddV="40"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="0.2"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="TG_5_4" Type="Normal">
+		<DisplayName>TG_5_4</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="100"/>
+			<li Name="NpcLingMaxValue" AddP="9.2"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="2.2"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="2.2"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="2.2"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.015"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="3"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="3"/>
+			<li Name="ToleranceTMin" AddV="-20"/>
+			<li Name="ToleranceTMax" AddV="40"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="0.2"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="TG_5_5" Type="Normal">
+		<DisplayName>TG_5_5</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="100"/>
+			<li Name="NpcLingMaxValue" AddP="9.6"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="2.6"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="2.6"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="2.6"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.015"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="3.6"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="3.6"/>
+			<li Name="ToleranceTMin" AddV="-20"/>
+			<li Name="ToleranceTMax" AddV="40"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="0.2"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="TG_5_6" Type="Normal">
+		<DisplayName>TG_5_6</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="100"/>
+			<li Name="NpcLingMaxValue" AddP="10"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="3"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="3"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="3"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.015"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="4.2"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="4.2"/>
+			<li Name="ToleranceTMin" AddV="-20"/>
+			<li Name="ToleranceTMax" AddV="40"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="0.2"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="TG_5_7" Type="Normal">
+		<DisplayName>TG_5_7</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="100"/>
+			<li Name="NpcLingMaxValue" AddP="10.4"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="3.4"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="3.4"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="3.4"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.015"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="4.8"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="4.8"/>
+			<li Name="ToleranceTMin" AddV="-20"/>
+			<li Name="ToleranceTMax" AddV="40"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="0.2"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="TG_5_8" Type="Normal">
+		<DisplayName>TG_5_8</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="100"/>
+			<li Name="NpcLingMaxValue" AddP="10.8"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="3.8"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="3.8"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="3.8"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.015"/>
+			<li Name="GodPenaltyAddV" AddV="-10"/>
+			<li Name="NpcFight_SpellPowerAddP" AddP="5.4"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="5.4"/>
+			<li Name="ToleranceTMin" AddV="-20"/>
+			<li Name="ToleranceTMax" AddV="40"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="0.2"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="TG_6_3" Type="Normal">
+		<DisplayName>TG_6_3</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="NpcLingMaxValue" AddP="12"/>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="1"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="1"/>
+			<li Name="ComfyTMin" AddV="-10"/>
+			<li Name="ComfyTMax" AddV="30"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="TG_6_6" Type="Normal">
+		<DisplayName>TG_6_6</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="NpcLingMaxValue" AddP="15"/>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="1"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="2"/>
+			<li Name="ComfyTMin" AddV="-10"/>
+			<li Name="ComfyTMax" AddV="30"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="TG_6_9" Type="Normal">
+		<DisplayName>TG_6_9</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="NpcLingMaxValue" AddP="18"/>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="1"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="4"/>
+			<li Name="ComfyTMin" AddV="-10"/>
+			<li Name="ComfyTMax" AddV="30"/>
+			<li Name="GodPenaltyAddV" AddV="-10"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="TG_7_2" Type="Normal">
+		<DisplayName>TG_7_2</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="NpcFight_FabaoPowerAddP" AddP="36"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="3.6"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="3.6"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.045"/>	
+			<li Name="NpcFight_SpellPowerAddP" AddP="7.2"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="7.2"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="1.2"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="TG_7_5" Type="Normal">
+		<DisplayName>TG_7_5</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="NpcFight_FabaoPowerAddP" AddP="36"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="3.6"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="3.6"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.045"/>	
+			<li Name="NpcFight_SpellPowerAddP" AddP="7.2"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="7.2"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="1.2"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="TG_7_8" Type="Normal">
+		<DisplayName>TG_7_8</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="NpcFight_FabaoPowerAddP" AddP="36"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="3.6"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="3.6"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.045"/>	
+			<li Name="NpcFight_SpellPowerAddP" AddP="7.2"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="7.2"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="1.2"/>
+			<li Name="GodPenaltyAddV" AddV="-10"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="TG_8_1" Type="Normal">
+		<DisplayName>TG_8_1</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="NpcLingMaxValue" AddP="12"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="1.2"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="1.2"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="1.2"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.045"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="3"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="3"/>
+			
+			<li Name="ToleranceTMin" AddV="-10"/>
+			<li Name="ToleranceTMax" AddV="10"/>
+			
+			<li Name="WorldMapFlySpeedAddP" AddV="0.6"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="TG_8_2" Type="Normal">
+		<DisplayName>TG_8_2</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="NpcLingMaxValue" AddP="12"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="1.2"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="1.2"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="1.2"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.045"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="3"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="3"/>
+			
+			
+			<li Name="WorldMapFlySpeedAddP" AddV="0.6"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="TG_8_3" Type="Normal">
+		<DisplayName>TG_8_3</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="NpcLingMaxValue" AddP="12"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="1.2"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="1.2"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="1.2"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.045"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="3"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="3"/>
+			
+			
+			<li Name="WorldMapFlySpeedAddP" AddV="0.6"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="TG_8_4" Type="Normal">
+		<DisplayName>TG_8_4</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="NpcLingMaxValue" AddP="12"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="1.2"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="1.2"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="1.2"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.045"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="3"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="3"/>
+			
+			
+			<li Name="WorldMapFlySpeedAddP" AddV="0.6"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="TG_8_5" Type="Normal">
+		<DisplayName>TG_8_5</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="NpcLingMaxValue" AddP="12"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="1.2"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="1.2"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="1.2"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.045"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="3"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="3"/>
+			
+			
+			<li Name="WorldMapFlySpeedAddP" AddV="0.6"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="TG_8_6" Type="Normal">
+		<DisplayName>TG_8_6</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="NpcLingMaxValue" AddP="12"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="1.2"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="1.2"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="1.2"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.045"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="3"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="3"/>
+			
+			
+			<li Name="WorldMapFlySpeedAddP" AddV="0.6"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="TG_8_7" Type="Normal">
+		<DisplayName>TG_8_7</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="NpcLingMaxValue" AddP="12"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="1.2"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="1.2"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="1.2"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.045"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="3"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="3"/>
+			
+			
+			<li Name="WorldMapFlySpeedAddP" AddV="0.6"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="TG_8_8" Type="Normal">
+		<DisplayName>TG_8_8</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="NpcLingMaxValue" AddP="12"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="1.2"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="1.2"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="1.2"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.045"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="3"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="3"/>
+			
+			<li Name="WorldMapFlySpeedAddP" AddV="0.6"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="TG_8_9" Type="Normal">
+		<DisplayName>TG_8_9</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="NpcLingMaxValue" AddP="12"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="1.2"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="1.2"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="1.2"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.045"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="3"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="3"/>
+			
+			<li Name="GodPenaltyAddV" AddV="-10"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="0.6"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="TG_9_1" Type="Normal">
+		<DisplayName>TG_9_1</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="180"/>
+			<li Name="NpcLingMaxValue" AddP="50"/>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="10"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="10"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="10"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.4"/>
+			<li Name="NpcFight_SpellPowerAddP" AddP="8"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="8"/>
+			<li Name="ToleranceTMax" AddV="100"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="5"/>
+			<li Name="MindStateBaseValue" AddV="100"/>
+			<li Name="BaseEmotionAddV" AddV="200"/>
+			<li Name="RecoveryPower" AddP="20"/>
+			<li Name="PainTolerance" AddP="20"/>
+			<li Name="MagicDamageRecoveryPowerAddV" AddV="1"/>
+			<li Name="FatigueConsumeConstant" AddV="-3"/>
+			<li Name="NutritionConsumeConstant" AddV="-3"/>
+			<li Name="WaterConsumeConstant" AddV="-3"/>
+			<li Name="HappyConsumeConstant" AddV="-3"/>
+			<li Name="GodPenaltyAddV" AddV="-4"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="TG_9_2" Type="Normal">
+		<DisplayName>TG_9_2</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="NpcLingMaxValue" AddP="150"/>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="10"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="10"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="10"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.4"/>
+			<li Name="NpcFight_SpellPowerAddP" AddP="8"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="8"/>
+			<li Name="ToleranceTMax" AddV="100"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="5"/>
+			<li Name="FatigueConsumeConstant" AddV="-3"/>
+			<li Name="NutritionConsumeConstant" AddV="-3"/>
+			<li Name="WaterConsumeConstant" AddV="-3"/>
+			<li Name="HappyConsumeConstant" AddV="-3"/>
+			<li Name="GodPenaltyAddV" AddV="-4"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="TG_9_3" Type="Normal">
+		<DisplayName>TG_9_3</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="NpcLingMaxValue" AddP="200"/>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="10"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="10"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="10"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.4"/>
+			<li Name="NpcFight_SpellPowerAddP" AddP="8"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="8"/>
+			<li Name="ToleranceTMax" AddV="100"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="5"/>
+			<li Name="FatigueConsumeConstant" AddV="-3"/>
+			<li Name="NutritionConsumeConstant" AddV="-3"/>
+			<li Name="WaterConsumeConstant" AddV="-3"/>
+			<li Name="HappyConsumeConstant" AddV="-3"/>
+			<li Name="GodPenaltyAddV" AddV="-4"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="TG_9_4" Type="Normal">
+		<DisplayName>TG_9_4</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="NpcLingMaxValue" AddP="250"/>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="10"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="10"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="10"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.4"/>
+			<li Name="NpcFight_SpellPowerAddP" AddP="8"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="8"/>
+			<li Name="ToleranceTMax" AddV="100"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="5"/>
+			<li Name="FatigueConsumeConstant" AddV="-3"/>
+			<li Name="NutritionConsumeConstant" AddV="-3"/>
+			<li Name="WaterConsumeConstant" AddV="-3"/>
+			<li Name="HappyConsumeConstant" AddV="-3"/>
+			<li Name="GodPenaltyAddV" AddV="-4"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="TG_9_5" Type="Normal">
+		<DisplayName>TG_9_5</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="NpcLingMaxValue" AddP="300"/>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="10"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="10"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="10"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.4"/>
+			<li Name="NpcFight_SpellPowerAddP" AddP="8"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="8"/>
+			<li Name="ToleranceTMax" AddV="100"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="5"/>
+			<li Name="FatigueConsumeConstant" AddV="-3"/>
+			<li Name="NutritionConsumeConstant" AddV="-3"/>
+			<li Name="WaterConsumeConstant" AddV="-3"/>
+			<li Name="HappyConsumeConstant" AddV="-3"/>
+			<li Name="GodPenaltyAddV" AddV="-4"/>
+		</Properties>
+	</Modifier> 
+	<Modifier Name="TG_9_6" Type="Normal">
+		<DisplayName>TG_9_6</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="NpcLingMaxValue" AddP="500"/>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="10"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="10"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="10"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.4"/>
+			<li Name="NpcFight_SpellPowerAddP" AddP="8"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="8"/>
+			<li Name="ToleranceTMax" AddV="100"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="5"/>
+			<li Name="FatigueConsumeConstant" AddV="-3"/>
+			<li Name="NutritionConsumeConstant" AddV="-3"/>
+			<li Name="WaterConsumeConstant" AddV="-3"/>
+			<li Name="HappyConsumeConstant" AddV="-3"/>
+		</Properties>
+	</Modifier> 
+
+		<Modifier Name="TG_Gold" Type="Normal">
+		<DisplayName>TG_Gold</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="MaxAge" AddV="30"/>
+			<li Name="NpcLingMaxValue" AddP="3"/>
+			
+			<li Name="NpcFight_FabaoPowerAddP" AddP="1"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="1"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="1"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.1"/>
+			
+			<li Name="NpcFight_SpellPowerAddP" AddP="2"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="2"/>
+			
+			<li Name="ToleranceTMin" AddV="-20"/>
+			<li Name="ToleranceTMax" AddV="80"/>
+			
+			
+			<li Name="WorldMapFlySpeedAddP" AddV="2"/>
+			
+			
+			<li Name="NutritionConsumeConstant" AddV="-0.5"/>
+			<li Name="WaterConsumeConstant" AddV="-0.5"/>
+			<li Name="FatigueConsumeConstant" AddV="-0.5"/>
+		</Properties>
+	</Modifier> 
+	
+
+
+	
+</List></ModifierDefs>

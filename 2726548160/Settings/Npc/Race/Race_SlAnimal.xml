@@ -1,0 +1,269 @@
+<RaceDefs><List>
+                 <RaceDef Name="Dragon">
+		<DisplayName>龙</DisplayName>
+		<Desc>龙乃天地间自然蕴生的奇异物种，是某种规则的具象。</Desc>
+		<Mod>Mod/Npc/LsDragon/Base</Mod>
+		<RaceType>Animal</RaceType>
+		<Revive>1</Revive>
+		<TexPath>tex://res/Sprs/tujian/TJ_lingchonglong01</TexPath>
+		<Rolepaint>res/Sprs/tujian/TJ_lingchonglong01</Rolepaint>
+		<TalkBefore>吼吼，</TalkBefore>
+		<TalkAfter>，吼!</TalkAfter>
+		<AnimatorAnimal>1</AnimatorAnimal>
+		<MaleName>公</MaleName>
+		<FemaleName>母</FemaleName>
+		<NormalAttack>Ls_Dragon_NormalAttack</NormalAttack>
+		<Body>QuadrupedBody</Body>
+		<HasGenders>1</HasGenders>
+		<HasEquip>0</HasEquip>
+		<GenerateMinAge>0.5</GenerateMinAge>
+		<GenerateMaxAge>12</GenerateMaxAge>
+		<AdultAge>3</AdultAge>
+		<FreeLength>2.7</FreeLength>
+		<WarningRange>0</WarningRange>
+		<StrikeBack>0.2</StrikeBack>
+		<WinterHide>1</WinterHide>
+		<YGRace>YGDragon</YGRace>
+		<JYRace>JYDragon</JYRace>
+		<IllustratedHandLabel>Animal</IllustratedHandLabel>
+
+		<!-- 
+		<Products>
+			<li>
+				<ProductTime>17</ProductTime>			
+				<ProductItems>
+					<li>
+						<ThingDef>Item_WolfLeather</ThingDef>
+						<Count>40</Count>
+						<Rate>1</Rate>
+					</li>
+				</ProductItems>
+			</li>
+		</Products> 
+		-->
+		<RacePregnant>
+			<PregnantTime>7200</PregnantTime>
+			<PregnantInterval>9600</PregnantInterval>
+			<PregnantRate>0.01</PregnantRate>
+			<MinBirthCount>2</MinBirthCount>
+			<MaxBirthCount>4</MaxBirthCount>
+			<PregnantItem></PregnantItem>
+		</RacePregnant>
+		
+		<SlaughterItems>
+		</SlaughterItems>
+		
+		<BaseFive>
+			<li Sex="Male" 	 AgeMin="0" 	AgeMax="4"	>2,4,1,1,2</li> 
+			<li Sex="Male" 	 AgeMin="5" 	AgeMax="20"	>5,7,2,1,3</li> 
+			<li Sex="Male" 	 AgeMin="21" 	AgeMax="42"	>5,5,2,2,3</li> 
+			<li Sex="Female" 	 AgeMin="0" 	AgeMax="4"	>2,4,1,1,2</li> 
+			<li Sex="Female" 	 AgeMin="5" 	AgeMax="20"	>5,7,2,1,3</li> 
+			<li Sex="Female" 	 AgeMin="21" 	AgeMax="42"	>5,5,2,2,3</li> 
+		</BaseFive>
+		<BaseP>
+			<li Name="RaceMaxAge" Value="MammalMaxAge_45"/>
+			<li Name="RaceMoveSpeed" Value="MammalMoveSpeed"/>
+			<li Name="RaceMaxHp" Value="MammalMaxHp"/>
+			<li Name="RaceComfyTMin" Value="MammalComfyTMin"/>
+			<li Name="RaceComfyTMax" Value="MammalComfyTMax"/>
+			<li Name="RaceToleranceTMin" Value="MammalToleranceTMin"/>
+			<li Name="RaceToleranceTMax" Value="MammalToleranceTMax"/>
+			<li Name="RaceVisionRadius" Value="MammalVisionRadius"/>
+			<li Name="RaceBaseWorkSpeed" Value="MammalBaseWorkSpeed"/>
+			<li Name="RaceRecoveryPower" Value="MammalRecoveryPower"/>
+		</BaseP>
+	</RaceDef>
+
+	<RaceDef Name="YGDragon">
+                                  <Template>Npc_YGDragon</Template>
+		<WisdomRaceKind>YaoGuai</WisdomRaceKind>
+		<RebornRace>YGDragon</RebornRace>
+		<FromRace>Dragon</FromRace>
+		<DisplayName>龙妖</DisplayName>
+		<GentrateNpc>1</GentrateNpc>
+		<Desc>觉醒灵智而化形为妖：龙妖</Desc>
+		<RaceType>Wisdom</RaceType>
+		<MaleName>男</MaleName>
+		<FemaleName>女</FemaleName>
+		<NameGeneratorPrefix>RaceName/Prefix_Human.txt</NameGeneratorPrefix>
+		<NameGeneratorMaleSuffix>RaceName/MSuffix.txt</NameGeneratorMaleSuffix>
+		<NameGeneratorFemaleSuffix>RaceName/FSuffix.txt</NameGeneratorFemaleSuffix>
+		<NormalAttack>Human_NormalAttack</NormalAttack>
+		<Body>HumanBody</Body>
+		<HasGenders>1</HasGenders>
+		<HasEquip>1</HasEquip>
+		<GenerateMinAge>14</GenerateMinAge>
+		<GenerateMaxAge>60</GenerateMaxAge>
+		<ChildhoodAge>6</ChildhoodAge>
+		<AdultAge>14</AdultAge>
+		<EventAge>1</EventAge>
+		<YearSkillPoint>0.15</YearSkillPoint>
+		<IllustratedHandLabel>YsAnimal</IllustratedHandLabel>
+		<TexPath>tex://res/Sprs/tujian/TJ_lingchonglong01</TexPath>
+		<BornMagic>
+			<li>Magic_YG_RealYinYang</li>
+		</BornMagic>
+		
+		<RaceSuperPart>
+		                 <li>SuperPart_Tiger_1</li>
+		                 <li>SuperPart_Tiger_2</li>
+		</RaceSuperPart>
+		
+		<AnimalModifier>
+			<li>Modifier_YG_NormalPower</li>
+		</AnimalModifier>
+		
+		<AnimalModifierRemove>
+			<li>Modifier_YG_NormalPower</li>
+			<li>Modifier_YG_RealPower</li>
+			<li>Modifier_YG_RealRecover</li>
+			<li>Modifier_YG_RealWisdom</li>
+			<li>Modifier_YG_RealShield</li>
+			<li>Modifier_YG_YinYangForce</li>
+		</AnimalModifierRemove>
+		
+		<BaseFive>
+			<li Sex="Male" 	 AgeMin="0" 	AgeMax="999"	>4,5,2,1,3</li> 
+			<li Sex="Female" 	 AgeMin="0" 	AgeMax="999"	>4,5,2,1,3</li> 
+		</BaseFive>
+		<BaseP>
+			<li Name="RaceMaxAge" Value="HumanRaceMaxAge"/>
+			<li Name="RaceMoveSpeed" Value="MammalMoveSpeed"/>
+			<li Name="RaceMaxHp" Value="MammalMaxHp"/>
+			<li Name="RaceComfyTMin" Value="MammalComfyTMin"/>
+			<li Name="RaceComfyTMax" Value="MammalComfyTMax"/>
+			<li Name="RaceToleranceTMin" Value="MammalToleranceTMin"/>
+			<li Name="RaceToleranceTMax" Value="MammalToleranceTMax"/>
+			<li Name="RaceVisionRadius" Value="MammalVisionRadius"/>
+			<li Name="RaceBaseWorkSpeed" Value="MammalBaseWorkSpeed"/>
+			<li Name="RaceRecoveryPower" Value="MammalRecoveryPower"/>
+		</BaseP>
+	</RaceDef>
+	
+	<RaceDef Name="JYDragon" Parent="JYBase">
+		<DisplayName>妖龙</DisplayName>
+		<Desc>未觉醒灵智而获得力量的动物：妖龙</Desc>
+		<Mod>Mod/Npc/LsDragonAdult/Base</Mod>
+		<NameGeneratorPrefix>RaceName/Prefix_Human.txt</NameGeneratorPrefix>
+		<NameGeneratorMaleSuffix>RaceName/MSuffix.txt</NameGeneratorMaleSuffix>
+		<NameGeneratorFemaleSuffix>RaceName/FSuffix.txt</NameGeneratorFemaleSuffix>
+		<Revive>0</Revive>
+		<RaceType>Animal</RaceType>
+		<AnimatorAnimal>1</AnimatorAnimal>
+		<MaleName>公</MaleName>
+		<FemaleName>母</FemaleName>
+		<NormalAttack>Ls_Dragon_NormalAttack</NormalAttack>
+		<Body>QuadrupedBody</Body>
+		<FreeAnis>
+			<li Name="Free" Length="2.0"/>
+			<li Name="Free2" Length="8.10"/>
+			<li Name="Free3" Length="9.10"/>
+		</FreeAnis>
+		<HasGenders>1</HasGenders>
+		<HasEquip>0</HasEquip>
+		<GenerateMinAge>3</GenerateMinAge>
+		<GenerateMaxAge>35</GenerateMaxAge>
+		<AdultAge>5</AdultAge>
+		<StrikeBack>1</StrikeBack>
+		<WarningRange>0</WarningRange>
+		<RebornRace>Dragon</RebornRace>
+		<IllustratedHandLabel>JYAnimal</IllustratedHandLabel>
+		<TexPath>tex://res/Sprs/tujian/TJ_lingchonglong01</TexPath>
+		<Rolepaint>res/Sprs/tujian/TJ_lingchonglong01</Rolepaint>
+		<Collider>
+			<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+			<Data>
+			[0,1,0],
+			[1,3,1],
+			[0,1,0],
+			</Data>
+		</Collider>
+		<ForbidFly>1</ForbidFly>
+		
+		<EliteDrops>
+			<Drop MinJinJie="1" MaxJinJie="12">
+				<Items>
+					<li>
+						<ThingDef>Item_MonsterBlood</ThingDef>
+						<Count>3</Count>
+						<Rate>0.25</Rate>
+					</li>
+					<li>
+						<ThingDef>Item_MonsterBlood</ThingDef>
+						<Count>1</Count>
+						<Rate>1</Rate>
+					</li>
+					<li>
+						<ThingDef>Item_YaoLeather</ThingDef>
+						<Count>15</Count>
+						<Rate>1</Rate>
+					</li>
+				</Items>
+			</Drop>
+			<Drop MinJinJie="4" MaxJinJie="9">
+				<Items>
+					<li>
+						<ThingDef>Item_YaoLeather</ThingDef>
+						<Count>35</Count>
+						<Rate>0.25</Rate>
+					</li>
+				</Items>
+			</Drop>
+			<Drop MinJinJie="7" MaxJinJie="12">
+				<Items>
+					<li>
+						<ThingDef>Item_SoulPearl</ThingDef>
+						<Count>1</Count>
+						<Rate>1</Rate>
+					</li>
+					<li>
+						<ThingDef>Item_MonsterBlood</ThingDef>
+						<Count>2</Count>
+						<Rate>0.25</Rate>
+					</li>
+				</Items>
+			</Drop>
+			<Drop MinJinJie="10" MaxJinJie="12">
+				<Items>
+					<li>
+						<ThingDef>Item_YaoLeather</ThingDef>
+						<Count>40</Count>
+						<Rate>1</Rate>
+					</li>
+					<li>
+						<ThingDef>Item_YaoLeather1</ThingDef>
+						<Count>15</Count>
+						<Rate>0.2</Rate>
+					</li>
+					<li>
+						<ThingDef>Item_MonsterBlood</ThingDef>
+						<Count>5</Count>
+						<Rate>0.25</Rate>
+					</li>
+				</Items>
+			</Drop>
+		</EliteDrops>
+		
+		<BaseFive>
+			<li Sex="Male" 	 AgeMin="0" 	AgeMax="4"	>2,4,1,1,2</li> 
+			<li Sex="Male" 	 AgeMin="5" 	AgeMax="20"	>5,7,2,1,3</li> 
+			<li Sex="Male" 	 AgeMin="21" 	AgeMax="42"	>5,5,2,2,3</li> 
+			<li Sex="Female" 	 AgeMin="0" 	AgeMax="4"	>2,4,1,1,2</li> 
+			<li Sex="Female" 	 AgeMin="5" 	AgeMax="20"	>5,7,2,1,3</li> 
+			<li Sex="Female" 	 AgeMin="21" 	AgeMax="42"	>5,5,2,2,3</li> 
+		</BaseFive>
+		<BaseP>
+			<li Name="RaceMaxAge" Value="MammalMaxAge_45"/>
+			<li Name="RaceMoveSpeed" Value="MammalMoveSpeed_Fast"/>
+			<li Name="RaceMaxHp" Value="MammalMaxHp"/>
+			<li Name="RaceComfyTMin" Value="MammalComfyTMin"/>
+			<li Name="RaceComfyTMax" Value="MammalComfyTMax"/>
+			<li Name="RaceToleranceTMin" Value="MammalToleranceTMin"/>
+			<li Name="RaceToleranceTMax" Value="MammalToleranceTMax"/>
+			<li Name="RaceVisionRadius" Value="MammalVisionRadius"/>
+			<li Name="RaceBaseWorkSpeed" Value="MammalBaseWorkSpeed"/>
+			<li Name="RaceRecoveryPower" Value="MammalRecoveryPower"/>
+		</BaseP>
+	</RaceDef>
+</List></RaceDefs>

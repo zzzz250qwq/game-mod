@@ -1,0 +1,62 @@
+﻿<Properties><List>
+
+	<Property Name="Fabao_1_5_25">
+		<BaseValue>0.1</BaseValue>
+		<MinValue>0</MinValue> 
+		<MaxValue>1</MaxValue>
+		
+		<Skills>
+			<li Name="Fabao" Weight="1" Base="0.5" Addion="0.2"/>
+		</Skills>
+	</Property>
+	
+	<Property Name="FightSkill_1_5_25">
+		<BaseValue>0.1</BaseValue>
+		<MinValue>0</MinValue> 
+		<MaxValue>1</MaxValue>
+		
+		<Skills>
+			<li Name="FightSkill" Weight="1" Base="0.5" Addion="0.2"/>
+		</Skills>
+	</Property>
+	
+	<Property Name="Barrier_1_5_25">
+		<BaseValue>0.1</BaseValue>
+		<MinValue>0</MinValue> 
+		<MaxValue>1</MaxValue>
+		
+		<Skills>
+			<li Name="Barrier" Weight="1" Base="0.5" Addion="0.2"/>
+		</Skills>
+	</Property>
+
+	<Property Name="Fabao_2_5_25">
+		<BaseValue>0.2</BaseValue>
+		<MinValue>0</MinValue> 
+		<MaxValue>1</MaxValue>
+		
+		<Skills>
+			<li Name="Fabao" Weight="1" Base="1.1" Addion="0.1"/>
+		</Skills>
+	</Property>
+	
+	<Property Name="FightSkill_2_5_25">
+		<BaseValue>0.2</BaseValue>
+		<MinValue>0</MinValue> 
+		<MaxValue>1</MaxValue>
+		
+		<Skills>
+			<li Name="FightSkill" Weight="1" Base="1.1" Addion="-0.1"/>
+		</Skills>
+	</Property>
+	
+	<Property Name="Barrier_2_5_25">
+		<BaseValue>0.2</BaseValue>
+		<MinValue>0</MinValue> 
+		<MaxValue>1</MaxValue>
+		
+		<Skills>
+			<li Name="Barrier" Weight="1" Base="1.1" Addion="-0.1"/>
+		</Skills>
+	</Property>
+</List></Properties>

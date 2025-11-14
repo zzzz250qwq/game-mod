@@ -1,0 +1,204 @@
+﻿<ModifierDefs><List>
+
+
+	<Modifier Name="TG_Esoterica_f1" Type="Normal">
+		<DisplayName>TG_Esoterica_f1</DisplayName>
+		<Desc>当踏入圣人境界之时，寿命将与天同寿。</Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="MaxAge" AddV="2000"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="TG_Esoterica_f2" Type="Normal">
+		<DisplayName>TG_Esoterica_f2</DisplayName>
+		<Desc>虚天三登，明悟生的力量。</Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="AbilityLvAddV" AddV="-30"/>
+			<li Name="LingAbsorbSpeed" AddV="50"/>
+			<li Name="RecoveryPower" AddP="2"/>
+		</Properties>
+		<Skills>
+			<li Name="Barrier" LevelOver="1"/>
+		</Skills>
+	</Modifier>
+
+	<Modifier Name="TG_Esoterica_f3" Type="Normal">
+		<DisplayName>TG_Esoterica_f3</DisplayName>
+		<Desc>虚天六登，明悟死的力量。</Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="AbilityLvAddV" AddV="-30"/>
+			<li Name="NpcFight_SpellPowerAddP" AddP="72"/>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="36"/>
+		</Properties>
+		<Skills>
+			<li Name="Fabao" LevelOver="1"/>
+		</Skills>
+	</Modifier>
+
+	<Modifier Name="TG_Esoterica_f4" Type="Normal">
+		<DisplayName>TG_Esoterica_f4</DisplayName>
+		<Desc>盘古虚影化为盘古圣体。</Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcLingMaxValue" AddP="60"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="2"/>
+		</Properties>
+		<Skills>
+			<li Name="Fabao" LevelOver="3"/>
+			<li Name="Barrier" LevelOver="2"/>
+		</Skills>
+	</Modifier>
+
+	<Modifier Name="TG_Esoterica_f5" Type="Normal">
+		<DisplayName>TG_Esoterica_f5</DisplayName>
+		<Desc>涅槃之时所诞生的一丝凤凰精血。可以提高身体灵气的防御力。</Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="0.5"/>
+		</Properties>
+		<Skills>
+			<li Name="Barrier" LevelOver="1"/>
+		</Skills>
+	</Modifier>
+
+	<Modifier Name="TG_Esoterica_f6" Type="Normal">
+		<DisplayName>TG_Esoterica_f6</DisplayName>
+		<Desc>神魄变强者的神魂将受天道洗礼。</Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcFight_SpellPowerAddP" AddP="72"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="TG_Esoterica_f7" Type="Normal">
+		<DisplayName>TG_Esoterica_f7</DisplayName>
+		<Desc>破天三变，可以走入虚空而不受干扰。</Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcFight_FabaoFlySpeedAddP" AddV="1"/>
+			<li Name="NpcFight_FabaoTurnSpeedAddP" AddV="1"/>
+		</Properties>
+		<Skills>
+			<li Name="Fabao" LevelOver="2"/>
+			<li Name="Barrier" LevelOver="2"/>
+		</Skills>
+	</Modifier>
+
+	<Modifier Name="TG_Esoterica_f8" Type="Normal">
+		<DisplayName>TG_Esoterica_f8</DisplayName>
+		<Desc>神身化为虚神，提高魂魄的防御力。</Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="3"/>
+		</Properties>
+		<Skills>
+			<li Name="Barrier" LevelOver="3"/>
+		</Skills>
+	</Modifier>
+
+	<Modifier Name="TG_Esoterica_f9" Type="Normal">
+		<DisplayName>TG_Esoterica_f9</DisplayName>
+		<Desc>五行变可以使五行元素化为实体。</Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="72"/>
+		</Properties>
+		<Skills>
+			<li Name="Barrier" LevelOver="3"/>
+			<li Name="Fabao" LevelOver="4"/>
+		</Skills>
+	</Modifier>
+
+	<Modifier Name="TG_Esoterica_f10" Type="Normal">
+		<DisplayName>TG_Esoterica_f10</DisplayName>
+		<Desc>可以化生死为阴阳二身。</Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcLingMaxValue" AddP="25"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="TG_Esoterica_f11" Type="Normal">
+		<DisplayName>TG_Esoterica_f11</DisplayName>
+		<Desc>化周围为自身领域。提高防御力。</Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="5"/>
+		</Properties>
+		<Skills>
+			<li Name="Barrier" LevelOver="3"/>
+		</Skills>
+	</Modifier>
+
+	<Modifier Name="TG_Esoterica_f12" Type="Normal">
+		<DisplayName>TG_Esoterica_f12</DisplayName>
+		<Desc>化盘古身为神魔变。</Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcFight_SpellPowerAddP" AddP="72"/>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="72"/>
+		</Properties>
+		<Skills>
+			<li Name="Fabao" LevelOver="6"/>
+		</Skills>
+	</Modifier>
+
+	<Modifier Name="TG_Esoterica_f13" Type="Normal">
+		<DisplayName>TG_Esoterica_f13</DisplayName>
+		<Desc>周围星辰化为自身守护领域，使自身无坚不摧。</Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcFight_SpellPowerAddP" AddP="108"/>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="108"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="5"/>
+		</Properties>
+		<Skills>
+			<li Name="Barrier" LevelOver="5"/>
+		</Skills>
+	</Modifier>
+
+	<Modifier Name="TG_Esoterica_f14" Type="Normal">
+		<DisplayName>TG_Esoterica_f14</DisplayName>
+		<Desc>明悟生之力与死之力，通天地之生死两极。</Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcFight_SpellPowerAddP" AddP="12"/>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="12"/>
+		</Properties>
+		<Skills>
+			<li Name="Fabao" LevelOver="4"/>
+		</Skills>
+	</Modifier>
+
+</List></ModifierDefs>

@@ -1,0 +1,89 @@
+﻿<ThingDefs><List>
+	
+	<ThingDef Type="Item" Name="Item_shengling" Parent="RockBlockBase">
+	<ThingName>圣灵石砖</ThingName>
+	<TexPath>res\Sprs\object\object_brick04</TexPath>	
+	<Desc>建造材料，此材料建造的建筑血量超高。</Desc>
+	<!--<Color>5F6D7BFF</Color>-->
+	<MaxStack>50000</MaxStack>
+	<Rate>20</Rate>
+	<Beauty>666</Beauty>
+	<NoElementKind>1</NoElementKind>
+	<ElementKind>None</ElementKind>
+	<Item>
+		<Prices>
+			<TalkType>5</TalkType>
+			<BaseCount>15</BaseCount>
+			<li PriceTag="School">
+				<BuyPrice Value="100"/>
+				<SalePrice Value="1" />
+			</li>
+			<li PriceTag="Trade">
+				<BuyPrice Value="200" />
+				<SalePrice Value="1" />
+			</li>
+			<li PriceTag="Auction">
+				<BuyPrice Value="100" />
+				<SalePrice Value="0" />
+			</li>
+		</Prices>
+		<PhysicalLables>
+			<li>Heavy1</li>
+			<li>Hard2</li>
+			<li>GreatThing_Ling</li>
+		</PhysicalLables>
+		<BeMaterial>
+			<NamePrefix>『圣灵之』</NamePrefix>
+			<StuffTexPath>res/mattex/mtl_marble</StuffTexPath>
+			<StuffColorWeight>-1.35</StuffColorWeight>
+			
+			<RateWhenBeMain>20</RateWhenBeMain>
+			<WorkSpeedCoefficientWhenBeMain>1.8</WorkSpeedCoefficientWhenBeMain>
+			
+			<ColorWhenBeMain>619FA1FF</ColorWhenBeMain>
+			
+			<CostMultiplier>2</CostMultiplier>
+			
+			<MaxHitPointsPerNum>999999999</MaxHitPointsPerNum>
+			<LingNumberRate>50</LingNumberRate>
+			<BeautyWhenBeMain>666</BeautyWhenBeMain>
+			<ElementPowerWhenBeMain>50</ElementPowerWhenBeMain>
+			<PracticeEffectivenessWhenBeMain>1</PracticeEffectivenessWhenBeMain>
+			
+			<WorktoMakeRate>1.6</WorktoMakeRate>
+			<WorktoBuildRate>1.6</WorktoBuildRate>
+		</BeMaterial>
+		<BeMade>
+			<CostItems>
+				<Item name = "Item_Wood" count = "1"/>
+			</CostItems>
+		</BeMade> 
+    </Item>
+	<Ling>
+		<AddionLing>0</AddionLing>
+		<AddionRadius>1</AddionRadius>
+		<AddionFailing>1</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0</Attenuation>
+		<Absorption>0</Absorption>
+		<Accommodate>0</Accommodate>
+	</Ling>
+	<Element>
+		<Kind>None</Kind>
+		<Value>0</Value>         
+		<Radius>1</Radius>
+		<Failing>0</Failing>
+		<FailRadius>0</FailRadius>
+	</Element>
+	
+	<Light>
+		<Value>70</Value>
+		<Failing>0.6</Failing>
+		<FailRadius>1</FailRadius>
+		<Radius>4</Radius>
+		<Color>0082ACFF</Color>
+	</Light>
+	</ThingDef>
+
+</List></ThingDefs>

@@ -1,0 +1,1601 @@
+﻿<Esotericas><List>
+
+	<Esoterica Name="WJ_Esoterica_A1">
+		<DisplayName>屠道魔启【一阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A1.png</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc>断仙缘，启魔道。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]巨幅降低修炼速度。[/color][/size]</EffectDesc>
+		<Modifier>WJ_Esoterica_A1</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A2">
+		<DisplayName>屠道魔启【二阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A2.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc></Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]从根本上提高灵气最大值[/color][/size]</EffectDesc>
+		<Modifier>WJ_Esoterica_A2</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A3">
+		<DisplayName>屠道魔启【三阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A3.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>12</Difficulty>
+		<Desc></Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]提高炉鼎的上限[/color][/size]</EffectDesc>
+		<Modifier>WJ_Esoterica_A3</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A4">
+		<DisplayName>魔染【一阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A4.png</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc>魔气染身，从此化魔。谁人知我，我便是魔。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]小幅减少历练获取声望\n小幅提高舒适温度忍耐[/color][/size]</EffectDesc>
+		<Modifier>WJ_Esoterica_A4</Modifier>
+		<Magics>
+			<li>WJ_Magic_6</li>
+		</Magics>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A5">
+		<DisplayName>魔染【二阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A5.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc></Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]减少历练获取声望\n提高舒适温度忍耐[/color][/size]</EffectDesc>
+		<Modifier>WJ_Esoterica_A5</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A6">
+		<DisplayName>魔染【三阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A6.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>12</Difficulty>
+		<Desc></Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅减少历练获取声望\n提高极限温度忍耐[/color][/size]</EffectDesc>
+		<Modifier>WJ_Esoterica_A6</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A7">
+		<DisplayName>魔染【四阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A7.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>16</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]巨幅减少历练获取声望\n大幅提高极限温度忍耐[/color][/size]</EffectDesc>
+		<Modifier>WJ_Esoterica_A7</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A8">
+		<DisplayName>魔染【五阶】</DisplayName>
+		<Icon>Spr\Ui\WJ_A8.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>20</Difficulty>
+		<Desc></Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]从根本上提高灵气最大值[/color][/size]</EffectDesc>
+		<Modifier>WJ_Esoterica_A8</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A9">
+		<DisplayName>魔染-战【一阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A9.png</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>炼魂入宝，魔即战，战即胜。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]小幅提高法宝威力\n魔染状态下根据魂魄数量小幅增加法宝威力加成[/color][/size]</EffectDesc>
+		<Modifier>WJ_Esoterica_A9</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A10">
+		<DisplayName>魔染-战【二阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A10.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>10</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]提高法宝威力\n魔染状态下根据魂魄增加法宝威力加成[/color][/size]</EffectDesc>
+		<Modifier>WJ_Esoterica_A10</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A11">
+		<DisplayName>魔染-战【三阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A11.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>15</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高法宝威力\n法宝数量加一\n魔染状态下根据魂魄数量大幅增加法宝威力加成[/color][/size]</EffectDesc>
+		<Modifier>WJ_Esoterica_A11</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A12">
+		<DisplayName>魔染-法【一阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A12.png</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>炼魂成术，魔魂缠绕，不死不休。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]小幅提高术法伤害\n魔染状态下根据魂魄小幅增加术法伤害加成[/color][/size]</EffectDesc>
+		<Modifier>WJ_Esoterica_A12</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A13">
+		<DisplayName>魔染-法【二阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A13.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>10</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]提高术法伤害\n魔染状态下根据魂魄增加术法伤害加成[/color][/size]</EffectDesc>
+		<Modifier>WJ_Esoterica_A13</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A14">
+		<DisplayName>魔染-法【三阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A14.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>15</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高术法伤害\n魔染状态下根据魂魄大幅增加术法伤害加成[/color][/size]</EffectDesc>
+		<Modifier>WJ_Esoterica_A14</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A15">
+		<DisplayName>魔染-护【一阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A15.png</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>炼魂化盾，魔魂凝盾，诸仙难破。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]小幅提高护盾强度\n魔染状态下根据魂魄小幅增加护盾强度加成[/color][/size]</EffectDesc>
+		<Modifier>WJ_Esoterica_A15</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A16">
+		<DisplayName>魔染-护【二阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A16.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>10</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]提高护盾强度\n魔染状态下根据魂魄增加护盾强度加成[/color][/size]</EffectDesc>
+		<Modifier>WJ_Esoterica_A16</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A17">
+		<DisplayName>魔染-护【三阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A17.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>15</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高护盾强度\n魔染状态下根据魂魄大幅增加护盾强度加成[/color][/size]</EffectDesc>
+		<Modifier>WJ_Esoterica_A17</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A18">
+		<DisplayName>魔神降临【极】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A18.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>30</Difficulty>
+		<Desc>魔血为引，献祭魂魄，唤来魔神降临。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]全面提升各属性\n习得【魔神降临】,根据魂魄巨幅提高战法护加成和五行抗性加成。[/color][/size]</EffectDesc>
+		<Modifier>WJ_Esoterica_A18</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A19">
+		<DisplayName>染魔锋芒【一阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A19.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>7</Difficulty>
+		<Desc>魂魄灭，魔火生。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]习得战斗技能【染魔锋芒】\n只能在【魔染/魔神降临】状态下使用\n【每次使用降低五维】\n【每次使用消耗魂魄】[/color][/size]</EffectDesc>
+		<Skills>
+			<li>WJ_Fabao_1</li>
+		</Skills>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A20">
+		<DisplayName>染魔利刃【二阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A20.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>10</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]【魔染状态/魔神降临】时攻击附带【燃魔】特效[/color][/size]</EffectDesc>
+		<Modifier>WJ_Esoterica_A20</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A21">
+		<DisplayName>染魔夺命【三阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A21.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>10</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]【魔染状态/魔神降临】时攻击敌方时减少敌方寿命[/color][/size]</EffectDesc>
+		<Modifier>WJ_Esoterica_A21</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A22">
+		<DisplayName>魔胎护盾【一阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A22.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>7</Difficulty>
+		<Desc>魂魄引，魔气升，周身魔域，万法不侵。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]习得战斗技能【魔胎护盾】\n只能在【魔染/魔神降临】状态下使用\n【每次使用降低五维】\n【每次使用消耗魂魄】[/color][/size]</EffectDesc>
+		<Skills>
+			<li>WJ_SheildSkill_1</li>
+		</Skills>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A23">
+		<DisplayName>魔婴附体【二阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A23.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>10</Difficulty>
+		<Desc></Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]【魔染状态/魔神降临】时被攻击时给予攻击者【魄染】特效[/color][/size]</EffectDesc>
+		<Modifier>WJ_Esoterica_A23</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A24">
+		<DisplayName>魔神护体【三阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A24.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>10</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]【魔染状态/魔神降临】时被攻击时增加自身五行抗性[/color][/size]</EffectDesc>
+		<Modifier>WJ_Esoterica_A24</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A25">
+		<DisplayName>魔染结界【一阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A25.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>10</Difficulty>
+		<Desc></Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]在结界中减少敌人五行抗性[/color][/size]</EffectDesc>
+
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A26">
+		<DisplayName>寿灵逝界【二阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A26.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>18</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]在结界中大幅提高结界内寿命流逝速度\n【只能魔染/魔神降临状态下使用】\n【每次使用降低五维】\n【每次使用消耗魂魄】[/color][/size]</EffectDesc>
+
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A27">
+		<DisplayName>命消魂【一阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A27.png</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc>命多何足惜，燃命！予我无尽魔气。</Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]进入【命消魂】状态，期间每秒消耗大量寿命，回复1%灵力最大值。[/color][/size]</EffectDesc>
+		<Magics>
+			<li>WJ_Magic_7</li>
+		</Magics>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A28">
+		<DisplayName>命消魂【二阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A28.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]进入【命消魂】状态，期间每秒消耗大量寿命，回复3%灵力最大值。[/color][/size]</EffectDesc>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A29">
+		<DisplayName>命消魂【三阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A29.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>12</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]进入【命消魂】状态，期间每秒消耗大量寿命，回复5%灵力最大值。[/color][/size]</EffectDesc>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A30">
+		<DisplayName>命消魂【四阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A30.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>16</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]进入【命消魂】状态，期间每秒消耗大量寿命，回复10%灵力最大值。[/color][/size]</EffectDesc>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A31">
+		<DisplayName>命消魂【战极】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A31.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>20</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]在战斗中使用，每次消耗一个魂魄，恢复8%灵力最大值。[/color][/size]</EffectDesc>
+		<Skills>
+			<li>WJ_Recovery_1</li>
+		</Skills>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A32">
+		<DisplayName>魔体灵【一阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A32.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc>献祭魂魄，唤妖魔恶灵。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]消耗xx个魂魄，召唤一堆恶灵\n恶灵实力与召唤者的实力有关\n【每次使用降低五维】[/color][/size]</EffectDesc>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A33">
+		<DisplayName>魄魔天【一阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A33.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>12</Difficulty>
+		<Desc></Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]消耗一个魂魄，对某个目标进行打击。对目标造成xxx*魂魄的伤害。【随机特效】\n【每次使用降低五维】[/color][/size]</EffectDesc>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A34">
+		<DisplayName>天魔乱舞【四阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A34.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>15</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]消耗大量灵力，对所有目标进行沉重打击[/color][/size]</EffectDesc>
+		<Skills>
+			<li>WJ_DamageSkill_1</li>
+		</Skills>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A35">
+		<DisplayName>五极【神识】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A35.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>1</Difficulty>
+		<Desc>神识灭，以望无极。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]巨幅减少神识[/color][/size]</EffectDesc>
+		<Modifier>WJ_Esoterica_A35</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A36">
+		<DisplayName>五极【根骨】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A36.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>1</Difficulty>
+		<Desc>根骨灭，以望无极。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]巨幅减少根骨[/color][/size]</EffectDesc>
+		<Modifier>WJ_Esoterica_A36</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A37">
+		<DisplayName>五极【魅力】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A37.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>1</Difficulty>
+		<Desc>魅力灭，以望无极。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]巨幅减少魅力[/color][/size]</EffectDesc>
+		<Modifier>WJ_Esoterica_A37</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A38">
+		<DisplayName>五极【悟性】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A38.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>1</Difficulty>
+		<Desc>悟性灭，以望无极。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]巨幅减少悟性[/color][/size]</EffectDesc>
+		<Modifier>WJ_Esoterica_A38</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A39">
+		<DisplayName>五极【机缘】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A39.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>1</Difficulty>
+		<Desc>机缘灭，以望无极。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]巨幅减少机缘[/color][/size]</EffectDesc>
+		<Modifier>WJ_Esoterica_A39</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A40">
+		<DisplayName>无极【神识】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A40.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc>神识已灭，无极可望。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]五维无极开启吸收【神识】[/color][/size]</EffectDesc>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A41">
+		<DisplayName>无极【根骨】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A41.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc>根骨已灭，无极可望。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]五维无极开启吸收【根骨】[/color][/size]</EffectDesc>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A42">
+		<DisplayName>无极【魅力】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A42.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc>魅力已灭，无极可望。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]五维无极开启吸收【魅力】[/color][/size]</EffectDesc>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A43">
+		<DisplayName>无极【悟性】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A43.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc>悟性已灭，无极可望。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]五维无极开启吸收【悟性】[/color][/size]</EffectDesc>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A44">
+		<DisplayName>无极【机缘】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A44.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc>机缘已灭，无极可望。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]五维无极开启吸收【机缘】[/color][/size]</EffectDesc>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A45">
+		<DisplayName>五维无极【一阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A45.png</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc>你的命我不要，你的属性归我了。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]习得魔技【五维无极】\n极慢吸收对象的五维[/color][/size]</EffectDesc>
+		<Magics>
+			<li>WJ_Magic_2</li>
+		</Magics>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A46">
+		<DisplayName>五维无极【二阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A46.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc></Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]【五维无极】较慢吸收对象的五维[/color][/size]</EffectDesc>
+
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A47">
+		<DisplayName>五维无极【三阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A47.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>12</Difficulty>
+		<Desc></Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]【五维无极】正常吸收对象的五维[/color][/size]</EffectDesc>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A48">
+		<DisplayName>五维无极【四阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A48.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>16</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]【五维无极】较快吸收对象的五维[/color][/size]</EffectDesc>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A49">
+		<DisplayName>五维无极【五阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A49.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>20</Difficulty>
+		<Desc></Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]【五维无极】极快吸收对象的五维[/color][/size]</EffectDesc>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A50">
+		<DisplayName>五维无极【极】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A50.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>25</Difficulty>
+		<Desc></Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]【五维无极】瞬间吸收对象的五维[/color][/size]</EffectDesc>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A51">
+		<DisplayName>寿元鼎炉【一阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A51.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>燃命修魔不难。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]习得魔技【寿元鼎炉】\n以大量消耗自身寿命为条件，快速增加鼎炉速率。[/color][/size]</EffectDesc>
+		<Magics>
+			<li>WJ_Magic_5</li>
+		</Magics>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A52">
+		<DisplayName>寿元鼎炉【二阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A52.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc></Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]提高寿元鼎炉的速率。[/color][/size]</EffectDesc>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A53">
+		<DisplayName>修为无极【一阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A53.png</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc>你的修为也是我的。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]习得魔技【修为无极】\n极慢吸收对象的修为[/color][/size]</EffectDesc>
+		<Magics>
+			<li>WJ_Magic_1</li>
+		</Magics>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A54">
+		<DisplayName>修为无极【二阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A54.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc></Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]【修为无极】较慢吸收对象的修为[/color][/size]</EffectDesc>
+
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A55">
+		<DisplayName>修为无极【三阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A55.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>12</Difficulty>
+		<Desc></Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]【修为无极】正常吸收对象的修为[/color][/size]</EffectDesc>
+
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A56">
+		<DisplayName>修为无极【四阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A56.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>16</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]【修为无极】较快吸收对象的修为[/color][/size]</EffectDesc>
+
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A57">
+		<DisplayName>修为无极【五阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A57.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>20</Difficulty>
+		<Desc></Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]【修为无极】极快吸收对象的修为\n当自身属于在世仙人境界之时，可以将敌方修为化为大量参悟。[/color][/size]</EffectDesc>
+
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A58">
+		<DisplayName>修为无极【极】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A58.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>25</Difficulty>
+		<Desc></Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]【修为无极】瞬间吸收对象的修为\n巨幅提高修为化参悟的比例[/color][/size]</EffectDesc>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A59">
+		<DisplayName>金丹无极【一阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A59.png</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc>你的金丹还是我的。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]习得魔技【金丹无极】\n极慢吸收对象的金丹数值[/color][/size]</EffectDesc>
+		<Magics>
+			<li>WJ_Magic_3</li>
+		</Magics>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A60">
+		<DisplayName>金丹无极【二阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A60.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc></Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]【金丹无极】较慢吸收对象的金丹数值[/color][/size]</EffectDesc>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A61">
+		<DisplayName>金丹无极【三阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A61.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>12</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]【金丹无极】正常吸收对象的金丹数值[/color][/size]</EffectDesc>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A62">
+		<DisplayName>金丹无极【四阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A62.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>16</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]【金丹无极】较快吸收对象的金丹数值[/color][/size]</EffectDesc>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A63">
+		<DisplayName>金丹无极【五阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A63.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>20</Difficulty>
+		<Desc></Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]【金丹无极】极快吸收对象的金丹数值[/color][/size]</EffectDesc>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A64">
+		<DisplayName>金丹无极【极】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A64.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>25</Difficulty>
+		<Desc></Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]【金丹无极】瞬间吸收对象的金丹数值[/color][/size]</EffectDesc>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A65">
+		<DisplayName>寿命无极【一阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A65.png</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc>你的命，我还是要。</Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]习得魔技【寿命无极】\n极慢吸收对象的寿命[/color][/size]</EffectDesc>
+		<Magics>
+			<li>WJ_Magic_4</li>
+		</Magics>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A66">
+		<DisplayName>寿命无极【二阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A66.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]【寿命无极】较慢吸收对象的寿命[/color][/size]</EffectDesc>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A67">
+		<DisplayName>寿命无极【三阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A67.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>12</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]【寿命无极】正常吸收对象的寿命[/color][/size]</EffectDesc>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A68">
+		<DisplayName>寿命无极【四阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A68.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>16</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]【寿命无极】较快吸收对象的寿命[/color][/size]</EffectDesc>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A69">
+		<DisplayName>寿命无极【五阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A69.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>20</Difficulty>
+		<Desc></Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]【寿命无极】极快吸收对象的寿命[/color][/size]</EffectDesc>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A70">
+		<DisplayName>寿命无极【极】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A70.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>25</Difficulty>
+		<Desc></Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]【寿命无极】瞬间吸收对象的寿命[/color][/size]</EffectDesc>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A71">
+		<DisplayName>炉鼎无极【三阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A71.png</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc></Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]习得魔技【炉鼎无极】\n可以吸收对象的炉鼎精元[/color][/size]</EffectDesc>
+		<Magics>
+			<li>WJ_Magic_8</li>
+		</Magics>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A72">
+		<DisplayName>炉鼎无极【四阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A72.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]【炉鼎无极】可以吸收对象的炉鼎上限化为己用[/color][/size]</EffectDesc>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A73">
+		<DisplayName>炉鼎无极【极】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A73.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>15</Difficulty>
+		<Desc></Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]【炉鼎无极】可以瞬间吸收对象的所有鼎炉华自身所用[/color][/size]</EffectDesc>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A74">
+		<DisplayName>御器之极【一阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A74.png</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>御器之道，魔者难悟。破而后生，可无极。</Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]巨幅降低自身御器等级[/color][/size]</EffectDesc>
+		<Modifier>WJ_Esoterica_A74</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A75">
+		<DisplayName>术法之极【一阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A75.png</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>术法之道，魔者难悟。破而后生，可无极。</Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]巨幅降低自身术法等级[/color][/size]</EffectDesc>
+		<Modifier>WJ_Esoterica_A75</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A76">
+		<DisplayName>护体之极【一阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A76.png</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>护体之道，魔者难悟。破而后生，可无极。</Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]巨幅降低自身护体等级[/color][/size]</EffectDesc>
+		<Modifier>WJ_Esoterica_A76</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A77">
+		<DisplayName>御器之极【二阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A77.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]巨幅降低自身御器极限等级[/color][/size]</EffectDesc>
+		<Modifier>WJ_Esoterica_A77</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A78">
+		<DisplayName>术法之极【二阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A78.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]巨幅降低自身术法极限等级[/color][/size]</EffectDesc>
+		<Modifier>WJ_Esoterica_A78</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A79">
+		<DisplayName>护体之极【二阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A79.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]巨幅降低自身护体极限等级[/color][/size]</EffectDesc>
+		<Modifier>WJ_Esoterica_A79</Modifier>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A80">
+		<DisplayName>御器之极【三阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A80.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>15</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]魔·极限【开启吸收御器等级】[/color][/size]</EffectDesc>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A81">
+		<DisplayName>术法之极【三阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A81.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>15</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]魔·极限【开启吸收术法等级】[/color][/size]</EffectDesc>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A82">
+		<DisplayName>护体之极【三阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A82.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>15</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]魔·极限【开启吸收护体等级】[/color][/size]</EffectDesc>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A83">
+		<DisplayName>御器无极【四阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A83.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>20</Difficulty>
+		<Desc></Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]魔·极限【开启吸收转化极限等级】\n每吸收20级御器等级转化1级御器极限等级[/color][/size]</EffectDesc>
+
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A84">
+		<DisplayName>术法无极【四阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A84.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>20</Difficulty>
+		<Desc></Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]魔·极限【开启吸收转化极限等级】\n每吸收20级术法等级转化1级术法极限等级[/color][/size]</EffectDesc>
+
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A85">
+		<DisplayName>护体无极【四阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A85.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>20</Difficulty>
+		<Desc></Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]魔·极限【开启吸收转化极限等级】\n每吸收20级护体等级转化1级护体极限等级[/color][/size]</EffectDesc>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A86">
+		<DisplayName>魔·极限【极】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A86.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>无极之道，器术盾，殊而同也。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]吸收对象の御器,术法,护体等级【突破自动习得】[/color][/size]</EffectDesc>
+		<Magics>
+			<li>WJ_Magic_9</li>
+		</Magics>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A87">
+		<DisplayName>无极炼魂【一阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A87.png</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc>炼魂乃魔典至高奥秘。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]收集对象的魂魄[/color][/size]</EffectDesc>
+		<Magics>
+			<li>WJ_Magic_10</li>
+		</Magics>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A88">
+		<DisplayName>无极炼魂【二阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A88.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>9</Difficulty>
+		<Desc></Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]收集小范围内的魂魄[/color][/size]</EffectDesc>
+		<Magics>
+			<li>WJ_Magic_11</li>
+		</Magics>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A89">
+		<DisplayName>无极炼魂【三阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A89.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>12</Difficulty>
+		<Desc></Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]收集大范围内的魂魄[/color][/size]</EffectDesc>
+		<Magics>
+			<li>WJ_Magic_12</li>
+		</Magics>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A90">
+		<DisplayName>无极·魂【极】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A90.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc></Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]收集全图内的魂魄[/color][/size]</EffectDesc>
+		<Magics>
+			<li>WJ_Magic_13</li>
+		</Magics>
+	</Esoterica>
+	
+	<Esoterica Name="WJ_Esoterica_A91">
+		<DisplayName>无极魔功【极】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A91.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>100</Difficulty>
+		<Desc></Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]无极魔典中所记载的顶级魔技。[/color][/size]</EffectDesc>
+		<Magics>
+			<li>WJ_Magic_14</li>
+		</Magics>
+	</Esoterica>
+
+	<Esoterica Name="WJ_Esoterica_A92">
+		<DisplayName>不死不灭【极】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A92.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>100</Difficulty>
+		<Desc>不死不灭，谁可杀我？</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]无极魔典中所记载的终极魔技，在弥留之际选中自身，消耗50个魂魄，将重返魔道。[/color][/size]</EffectDesc>
+	</Esoterica>
+
+	<Esoterica Name="WJ_Esoterica_A93">
+		<DisplayName>无极魔傀【一阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A93.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>秘典制傀（无数量上限）</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]习得魔技【无极魔傀】\n可以将死亡的无修为同类炼制成工傀\n有修为的同类炼制成魔傀\n习得魔技【魔傀武装】\n消耗10个幽珀以及大量灵力对魔傀进行武器法宝武装。[/color][/size]</EffectDesc>
+		<Magics>
+			<li>WJ_Magic_15</li>
+			<li>WJ_Magic_19</li>
+		</Magics>
+	</Esoterica>
+
+	<Esoterica Name="WJ_Esoterica_A94">
+		<DisplayName>无极魔傀【二阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A94.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc></Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]提高无极魔傀炼制魔儡的等级限制至练气期\n工傀炼制提高至三阶傀儡[/color][/size]</EffectDesc>
+	</Esoterica>
+
+	<Esoterica Name="WJ_Esoterica_A95">
+		<DisplayName>无极魔傀【三阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A95.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>14</Difficulty>
+		<Desc></Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]提高无极魔傀炼制魔儡的等级限制至结丹期\n工傀炼制提高至六阶傀儡[/color][/size]</EffectDesc>
+	</Esoterica>
+
+	<Esoterica Name="WJ_Esoterica_A96">
+		<DisplayName>无极魔傀【四阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A96.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>18</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]提高无极魔傀炼制魔儡的等级限制至金丹期\n工傀炼制提高至九阶傀儡[/color][/size]</EffectDesc>
+	</Esoterica>
+
+	<Esoterica Name="WJ_Esoterica_A97">
+		<DisplayName>无极魔傀【五阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A97.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>25</Difficulty>
+		<Desc></Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]提高无极魔傀炼制魔儡的等级限制至元神期\n工傀炼制提高至十二阶傀儡[/color][/size]</EffectDesc>
+	</Esoterica>
+
+	<Esoterica Name="WJ_Esoterica_A98">
+		<DisplayName>魔傀升阶【一阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A98.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>注魂魄入魔傀以升阶。</Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]习得魔技【魔傀升阶】\n消耗傀儡品阶*3个魂魄对傀儡进行升阶提高其属性\n傀儡最高阶数为3阶[/color][/size]</EffectDesc>
+		<Magics>
+			<li>WJ_Magic_16</li>
+		</Magics>
+	</Esoterica>
+
+	<Esoterica Name="WJ_Esoterica_A99">
+		<DisplayName>魔傀升星【一阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A99.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>注魂魄入魔傀以升星。</Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]习得魔技【魔傀升星】\n消耗傀儡星级*5个魂魄对傀儡进行升星提高其属性[/color][/size]</EffectDesc>
+		<Magics>
+			<li>WJ_Magic_17</li>
+		</Magics>
+	</Esoterica>
+
+	<Esoterica Name="WJ_Esoterica_A100">
+		<DisplayName>魔傀特技【一阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A100.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>以魔魂为引，传授魔技予魔傀。</Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]习得魔技【魔傀特技】\n消耗15个魂魄以及20个幽珀对傀儡进行特殊强化，使其拥有特技\n魔傀最高可拥有一个特技[/color][/size]</EffectDesc>
+		<Magics>
+			<li>WJ_Magic_18</li>
+		</Magics>
+	</Esoterica>
+
+	<Esoterica Name="WJ_Esoterica_A101">
+		<DisplayName>魔傀升阶【二阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A101.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>10</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]傀儡最高阶数提高为6阶[/color][/size]</EffectDesc>
+	</Esoterica>
+
+	<Esoterica Name="WJ_Esoterica_A102">
+		<DisplayName>魔傀升阶【三阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A102.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>15</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]傀儡最高阶数提高为9阶[/color][/size]</EffectDesc>
+	</Esoterica>
+
+	<Esoterica Name="WJ_Esoterica_A103">
+		<DisplayName>魔傀升阶【四阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A103.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>20</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]魔傀最高阶数提高为12阶[/color][/size]</EffectDesc>
+	</Esoterica>
+
+	<Esoterica Name="WJ_Esoterica_A104">
+		<DisplayName>魔傀升星【二阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A104.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>10</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]魔傀最高星级提高至二星</EffectDesc>
+	</Esoterica>
+
+
+	<Esoterica Name="WJ_Esoterica_A105">
+		<DisplayName>魔傀升星【三阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A105.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>15</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]魔傀最高星级提高至三星</EffectDesc>
+	</Esoterica>
+
+
+	<Esoterica Name="WJ_Esoterica_A106">
+		<DisplayName>魔傀升星【四阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A106.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>20</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]魔傀最高星级提高至四星</EffectDesc>
+	</Esoterica>
+
+	<Esoterica Name="WJ_Esoterica_A107">
+		<DisplayName>魔傀升星【五阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A107.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>25</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]魔傀最高星级提高至五星</EffectDesc>
+	</Esoterica>
+
+	<Esoterica Name="WJ_Esoterica_A108">
+		<DisplayName>魔傀特技【二阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A108.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>10</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]魔傀最高可拥有二个特技[/color][/size]</EffectDesc>
+	</Esoterica>
+
+	<Esoterica Name="WJ_Esoterica_A109">
+		<DisplayName>魔傀特技【三阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A109.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>15</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]魔傀最高可拥有三个特技[/color][/size]</EffectDesc>
+	</Esoterica>
+
+	<Esoterica Name="WJ_Esoterica_A110">
+		<DisplayName>魔傀特技【四阶】</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A110.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>20</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]魔傀最高可拥有四个特技[/color][/size]</EffectDesc>
+	</Esoterica>
+
+	<Esoterica Name="WJ_Esoterica_A111">
+		<DisplayName>魔傀武装</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A111.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc></Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]虚拟秘籍[/color][/size]</EffectDesc>
+	</Esoterica>
+
+	<Esoterica Name="WJ_Esoterica_A112">
+		<DisplayName>元识出窍</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A112.png</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>魔典中离识期所悟魔技，可以运用血池将元识脱离肉身前往魔界探索，但是会对神魂造成一定伤害。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]习得魔技【元识出窍】\n消耗15个魂魄使元识脱离肉身借助血池之力穿越魔界与修仙界的裂缝，前去探索魔界。期间脱离时间越久对神魂伤害越大。[/color][/size]</EffectDesc>
+		<Magics>
+			<li>WJ_Magic_20</li>
+		</Magics>
+	</Esoterica>
+
+	<Esoterica Name="WJ_Esoterica_A113">
+		<DisplayName>神魂出窍</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A113.png</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>元识出窍的进阶版，以神魂保护元识前往魔界探索历练，使得历练的时间更加长久。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]魔技【元识出窍】对神魂的伤害变小，且历练的时间变得更长。[/color][/size]</EffectDesc>
+	</Esoterica>
+
+	<Esoterica Name="WJ_Esoterica_A114">
+		<DisplayName>魔化灵石</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\WJ_A114.png</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>0</Difficulty>
+		<Desc>魔典中入门的魔技，可以用自身100点灵气值以及灵力将修仙界的灵石通过特殊方式转化成魔化灵石，食用可以提高自身修为和参悟。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]习得魔技【魔化灵石】\n消耗100点最大灵气值和5个灵石转换成魔化灵石，食用可以增加自身的修为和参悟。[/color][/size]</EffectDesc>
+		<Magics>
+			<li>WJ_Magic_21</li>
+		</Magics>
+	</Esoterica>
+
+</List></Esotericas>

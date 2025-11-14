@@ -1,0 +1,16 @@
+﻿<ModifierDefs><List>
+	<Modifier Name="Story_HongMeng" Type="Normal">
+		<DisplayName>鸿蒙之运</DisplayName>
+		<Desc>获取鸿蒙之力，神识+1，机缘+1，悟性+1，修炼速度+100%，从根本灵气最大值增加50%，御剑飞行速度+100%。</Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>1,0,0,1,1</BaseFive>
+		<Properties>
+			<li Name="NpcLingMaxValue" BAddP="0.5"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="1"/>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddV="1"/>
+		</Properties>
+	</Modifier>
+
+</List></ModifierDefs>

@@ -1,0 +1,50 @@
+﻿<TerrainDefs><List>
+	
+	<TerrainDef Name="BloodSoil" Parent="TerrainBase">
+		<DisplayName>血土</DisplayName>
+		<StoryDesc>土地因被血池长时间浸染产生了轻度污染。</StoryDesc>
+		<Tags>
+			<Tag Name="Land_FSZW" Level="1"/>
+		</Tags>
+		<RenderLayer>11</RenderLayer>
+		<IsSnowed>0</IsSnowed>
+		<DustPower>1</DustPower>
+		<NextBase>1</NextBase>
+		<TerrainType>Ground</TerrainType>
+		<PathCost>20</PathCost>
+		<OverLayer>1</OverLayer>
+		<Fertility>4</Fertility>
+		<Beauty>0</Beauty>
+		<Color>C02F2F66</Color>
+		<MiniColor>00454566</MiniColor>
+		<AddionLing>10</AddionLing>
+		<Elements>
+			<li Kind="Shui" Power="2"/>
+		</Elements>
+	</TerrainDef>
+
+	<TerrainDef Name="DeepBloodSoil" Parent="TerrainBase">
+		<DisplayName>血地</DisplayName>
+		<StoryDesc>土地因被血池长时间浸染产生了重度污染。</StoryDesc>
+		<Tags>
+			<Tag Name="LingDi_FSZW" Level="1"/>
+			<Tag Name="Land_FSZW" Level="1"/>
+		</Tags>
+		<RenderLayer>11</RenderLayer>
+		<DustPower>2</DustPower>
+		<IsSnowed>0</IsSnowed>
+		<NextBase>1</NextBase>
+		<TerrainType>Ground</TerrainType>
+		<PathCost>50</PathCost>
+		<OverLayer>1</OverLayer>
+		<Fertility>6</Fertility>
+		<Beauty>0</Beauty>
+		<Color>761D1D66</Color>
+		<MiniColor>00454500</MiniColor>
+		<AddionLing>40</AddionLing>
+		<Elements>
+			<li Kind="Shui" Power="5"/>
+		</Elements>
+	</TerrainDef>
+
+</List></TerrainDefs>

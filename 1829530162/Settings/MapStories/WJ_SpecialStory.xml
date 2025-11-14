@@ -1,0 +1,269 @@
+﻿<Stories><List>	
+
+<Story Name="Secrets_WJ"  Parent="BaseFillingStory">
+		<DisplayName>异界深渊</DisplayName>
+		<Desc>传说中第一次神魔大战时，魔界与修仙界之间的战斗十分惨烈，在持续了几年的战斗后，最终修仙界各位大能集合力量将魔界的掌管者打入异界深渊，自身也因此陨落，从此修仙界各门派元气大伤，有些门派隐世不再出现，有些门派因此陨落，剩余的苟延残喘直至今日。此时[NAME]站在深渊裂缝不远处，稍有不慎就会被吸入深渊万劫不复。</Desc>
+		<Selections>
+			<li>
+				<Display>深入</Display> 
+				<DisplayCondition><![CDATA[
+				world:GetWorldFlag(292) == 0
+				]]>
+				</DisplayCondition>
+				<Condition><![CDATA[
+				me:CheckFeature("DemonBlood") == true and CS.XiaWorld.PracticeMgr.Instance:GetGongDef("Gong_TG").Name ~= "Gong_LOST"
+				]]>
+				</Condition>
+				<OKResult>GameMain:GetMod("WJGONG"):Hension();world:SetWorldFlag(292,1)</OKResult>
+				<NOResult>me:AddMsg("[NAME]不符合条件【魔血者】或者没有搭载核心模组【太古鸿蒙诀】无法获取传承");me:TriggerStory("Secrets_WJ");</NOResult>
+			</li>
+			<li>
+				<Display>重得传承</Display> 
+				<Tip>传人死亡</Tip>
+				<DisplayCondition>
+				<![CDATA[
+				GameMain:GetMod("WJGONG"):AgainJust();
+				]]>
+				</DisplayCondition>
+				<Condition><![CDATA[
+				me:CheckFeature("DemonBlood") == true
+				]]>
+				</Condition>
+				<OKResult>
+				me:AddMsg("[NAME]重新得到了该传承。");
+				GameMain:GetMod("WJGONG"):Hension();
+				</OKResult>
+				<NOResult>me:AddMsg("不符合条件【魔血者】");me:TriggerStory("Secrets_WJ");</NOResult>
+			</li>
+			<li>
+				<Display>离开</Display>
+				<OKResult><![CDATA[	
+				me:AddMsg("[NAME]想了想，决定还是不冒险，转身离去。");
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+
+
+<Story Name="Secrets_WJ2"  Parent="BaseFillingStory">
+		<DisplayName>宝物降世</DisplayName>
+		<Desc>小凉山上有奇光，一定是宝物，抓紧时间去找找！</Desc>
+		<Selections>
+			<li>
+				<Display>搜索</Display> 
+				<Tip>金丹期</Tip>
+				<Condition><![CDATA[	
+				me:GetGLevel() >= 7
+				]]>
+				</Condition>
+				<OKResult>me:AddMsg("[NAME]搜索了许久，就在快要离开的时候，[NAME]竟然发现一张神秘符篆，[NAME]赶紧藏好符篆返回门派。");
+				me:DropEsoteric("WJ_1");
+				story:FinishSecret();</OKResult>
+				<NOResult>me:AddMsg("应该是机缘未到，[NAME]并没有找到宝物。");</NOResult>
+			</li>
+			<li>
+				<Display>离开</Display>
+				<OKResult><![CDATA[	
+				me:AddMsg("[NAME]想了想，决定还是不冒险，转身离去。");
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+
+
+
+<Story Name="WJ_StoryBroken_1"  Parent="BaseFillingStory">
+		<DisplayName>凡间历练</DisplayName>
+		<Desc>魔界传人四处游历，此时颇有几分闲情逸致，便准备在这里感悟突破。</Desc>
+		<Selections>
+			<li>
+				<Display>感悟</Display> 
+				<Condition><![CDATA[
+				CS.XiaWorld.PracticeMgr.Instance:GetGongDef("Gong_TG").Name ~= "Gong_LOST"
+				]]>
+				</Condition>
+				<OKResult>me:AddMsg("[NAME]出门四处历练感悟周围的魔界气息，不想却被路过的正派人士看见，随即正派人士便前来追击。[NAME]修为浅薄，在突破后只得赶紧返回门派。注意——【正义人士】即将进攻！");me:NeckBroken();me:AddEnemy(5,0.5)</OKResult>
+				<NOResult>me:AddMsg("没有搭载核心模组【太古鸿蒙诀】无法开启剧情。");</NOResult>
+			</li>
+		</Selections>
+	</Story>
+
+<Story Name="WJ_StoryBroken_2"  Parent="BaseFillingStory">
+		<DisplayName>魔界感悟</DisplayName>
+		<Desc>魔界传人四处游历感悟异界裂缝中魔界的气息，在返回的途中被一位素不相识不友善的道友拦截，“呵呵呵，想必这位小兄弟就是近日闻名于修仙界的傀儡师吧？”，“正是在下，不知道这位道友今日找我有什么事吗？”，只见道友说道：“我乃傀尸宗第五十二代关门弟子，今日来找你切磋一下控傀术，不知你师承何脉？”</Desc>
+		<Selections>
+			<li>
+				<Display>霸气回应</Display> 
+				<Condition><![CDATA[
+				CS.XiaWorld.PracticeMgr.Instance:GetGongDef("Gong_TG").Name ~= "Gong_LOST"
+				]]>
+				</Condition>
+				<OKResult>me:AddMsg("我师承何脉你无需知道，我只知道今天切磋一事你必败无疑。傀尸宗弟子：“看来今天我得好好领教一下你的控傀术了，看看是否有传闻那么厉害？”注意——【傀尸宗弟子】进攻！");GameMain:GetMod("WJGONG"):BrokenOne();me:NeckBroken();</OKResult>
+				<NOResult>me:AddMsg("没有搭载核心模组【太古鸿蒙诀】无法开启剧情。");</NOResult>
+			</li>
+		</Selections>
+	</Story>
+
+<Story Name="WJ_StoryBroken_3"  Parent="BaseFillingStory">
+		<DisplayName>魔乱天下【序章】</DisplayName>
+		<Desc>魔界传人出门四处去寻找城镇居民进行屠戮贡献祭品，民不聊生，生灵涂炭。四处屠戮，收获到了许多的祭品，但是在返回途中遭到城镇附近的几名正义的散修进行围剿。“何方魔道？在此处危害人间，今天我们要为民除害！束手就擒吧！”</Desc>
+		<Selections>
+			<li>
+				<Display>战斗</Display> 
+				<Condition><![CDATA[
+				CS.XiaWorld.PracticeMgr.Instance:GetGongDef("Gong_TG").Name ~= "Gong_LOST"
+				]]>
+				</Condition>
+				<OKResult>GameMain:GetMod("WJGONG"):Broken1();me:NeckBroken();</OKResult>
+				<NOResult>me:AddMsg("没有搭载核心模组【太古鸿蒙诀】无法开启剧情。");</NOResult>
+			</li>
+		</Selections>
+	</Story>
+
+<Story Name="WJ_StoryBroken_4"  Parent="BaseFillingStory">
+		<DisplayName>魔乱天下【第二章】</DisplayName>
+		<Desc>魔界传人杀完城镇散修们后继续出门四处去寻找城镇居民进行屠戮贡献祭品，民不聊生，生灵涂炭。天道无法看管，只见正道门派中的弟子们自告奋勇，前来讨伐魔界传人。</Desc>
+		<Selections>
+			<li>
+				<Display>战斗</Display> 
+				<Condition><![CDATA[
+				CS.XiaWorld.PracticeMgr.Instance:GetGongDef("Gong_TG").Name ~= "Gong_LOST"
+				]]>
+				</Condition>
+				<OKResult>GameMain:GetMod("WJGONG"):Broken2();me:NeckBroken();</OKResult>
+				<NOResult>me:AddMsg("没有搭载核心模组【太古鸿蒙诀】无法开启剧情。");</NOResult>
+			</li>
+		</Selections>
+	</Story>
+
+
+<Story Name="WJ_StoryBroken_5"  Parent="BaseFillingStory">
+		<DisplayName>魔乱天下【第三章】</DisplayName>
+		<Desc>魔界传人杀完门派弟子们后继续出门四处去寻找城镇居民进行屠戮贡献祭品，民不聊生，生灵涂炭。正道门派的精英们见自己的小师弟有去无回，十分愤怒，便自告奋勇前来讨伐魔界传人。</Desc>
+		<Selections>
+			<li>
+				<Display>战斗</Display> 
+				<Condition><![CDATA[
+				CS.XiaWorld.PracticeMgr.Instance:GetGongDef("Gong_TG").Name ~= "Gong_LOST"
+				]]>
+				</Condition>
+				<OKResult>GameMain:GetMod("WJGONG"):Broken3();me:NeckBroken();</OKResult>
+				<NOResult>me:AddMsg("没有搭载核心模组【太古鸿蒙诀】无法开启剧情。");</NOResult>
+			</li>
+		</Selections>
+	</Story>
+
+
+<Story Name="WJ_StoryBroken_6"  Parent="BaseFillingStory">
+		<DisplayName>魔乱天下【第四章】</DisplayName>
+		<Desc>魔界传人杀完门派精英们后继续出门四处去寻找城镇居民进行屠戮贡献祭品，民不聊生，生灵涂炭。正派大弟子们为了展现自己强大的实力，私自集结前来讨伐魔界传人。</Desc>
+		<Selections>
+			<li>
+				<Display>战斗</Display> 
+				<Condition><![CDATA[
+				CS.XiaWorld.PracticeMgr.Instance:GetGongDef("Gong_TG").Name ~= "Gong_LOST"
+				]]>
+				</Condition>
+				<OKResult>GameMain:GetMod("WJGONG"):Broken4();me:NeckBroken();</OKResult>
+				<NOResult>me:AddMsg("没有搭载核心模组【太古鸿蒙诀】无法开启剧情。");</NOResult>
+			</li>
+		</Selections>
+	</Story>
+
+<Story Name="WJ_StoryBroken_7"  Parent="BaseFillingStory">
+		<DisplayName>魔乱天下【第五章】</DisplayName>
+		<Desc>魔界传人杀完门派大弟子们后继续出门四处去寻找城镇居民进行屠戮贡献祭品，民不聊生，生灵涂炭。此时各位正派长老们集中在一起，前来讨伐魔界传人。</Desc>
+		<Selections>
+			<li>
+				<Display>战斗</Display> 
+				<Condition><![CDATA[
+				CS.XiaWorld.PracticeMgr.Instance:GetGongDef("Gong_TG").Name ~= "Gong_LOST"
+				]]>
+				</Condition>
+				<OKResult>GameMain:GetMod("WJGONG"):Broken5();me:NeckBroken();</OKResult>
+				<NOResult>me:AddMsg("没有搭载核心模组【太古鸿蒙诀】无法开启剧情。");</NOResult>
+			</li>
+		</Selections>
+	</Story>
+
+<Story Name="WJ_StoryBroken_8"  Parent="BaseFillingStory">
+		<DisplayName>魔乱天下【第六章】</DisplayName>
+		<Desc>魔界传人杀完门派长老们后继续出门四处去寻找城镇居民进行屠戮贡献祭品，民不聊生，生灵涂炭。正道掌门发现自己的弟子们都伤亡惨重，必须尽一切力量铲除这个摸头，于是各位正派掌门集中在一起，前来攻打魔界传人。</Desc>
+		<Selections>
+			<li>
+				<Display>战斗</Display>
+				<Condition><![CDATA[
+				CS.XiaWorld.PracticeMgr.Instance:GetGongDef("Gong_TG").Name ~= "Gong_LOST"
+				]]>
+				</Condition> 
+				<OKResult>GameMain:GetMod("WJGONG"):Broken6();me:NeckBroken();</OKResult>
+				<NOResult>me:AddMsg("没有搭载核心模组【太古鸿蒙诀】无法开启剧情。");</NOResult>
+			</li>
+		</Selections>
+	</Story>
+
+
+<Story Name="WJ_StoryBroken_9"  Parent="BaseFillingStory">
+		<DisplayName>魔乱天下【最终章】</DisplayName>
+		<Desc>魔界传人收拾完各大掌门后，远方天际突然斜来一束光，定睛一看，竟是一个光影交间的青年。青蓝色光芒在他体内不时游龙般摇动，这是一具投影！青年扫了一眼掌门们的尸体，许久才摇摇头道：“看来这场战争还是不可避免了，只能尽力阻止你！”【该战斗难度极其艰难，请选择难度适当体验，避免灭门】</Desc>
+		<Selections>
+			<li>
+				<Display>战斗【最终战】</Display> 
+				<Condition><![CDATA[
+				CS.XiaWorld.PracticeMgr.Instance:GetGongDef("Gong_TG").Name ~= "Gong_LOST"
+				]]>
+				</Condition>
+				<Tip>简单难度</Tip>
+				<OKResult>GameMain:GetMod("WJGONG"):Broken74();me:NeckBroken();</OKResult>
+				<NOResult>me:AddMsg("没有搭载核心模组【太古鸿蒙诀】无法开启剧情。");</NOResult>
+			</li>
+			<li>
+				<Display>战斗【最终战】</Display> 
+				<Condition><![CDATA[
+				CS.XiaWorld.PracticeMgr.Instance:GetGongDef("Gong_TG").Name ~= "Gong_LOST"
+				]]>
+				</Condition>
+				<Tip>普通难度</Tip>
+				<OKResult>GameMain:GetMod("WJGONG"):Broken73();me:NeckBroken();</OKResult>
+				<NOResult>me:AddMsg("没有搭载核心模组【太古鸿蒙诀】无法开启剧情。");</NOResult>
+			</li>
+			<li>
+				<Display>战斗【最终战】</Display> 
+				<Condition><![CDATA[
+				CS.XiaWorld.PracticeMgr.Instance:GetGongDef("Gong_TG").Name ~= "Gong_LOST"
+				]]>
+				</Condition>
+				<Tip>困难难度</Tip>
+				<OKResult>GameMain:GetMod("WJGONG"):Broken72();me:NeckBroken();</OKResult>
+				<NOResult>me:AddMsg("没有搭载核心模组【太古鸿蒙诀】无法开启剧情。");</NOResult>
+			</li>
+			<li>
+				<Display>战斗【最终战】</Display> 
+				<Condition><![CDATA[
+				CS.XiaWorld.PracticeMgr.Instance:GetGongDef("Gong_TG").Name ~= "Gong_LOST"
+				]]>
+				</Condition>
+				<Tip>真仙难度</Tip>
+				<OKResult>GameMain:GetMod("WJGONG"):Broken71();me:NeckBroken();</OKResult>
+				<NOResult>me:AddMsg("没有搭载核心模组【太古鸿蒙诀】无法开启剧情。");</NOResult>
+			</li>
+		</Selections>
+	</Story>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</List></Stories>

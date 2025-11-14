@@ -1,0 +1,3 @@
+﻿ID	Race	Grades	Sex	Name	Desc	BeginYear	Perception	Physique	Charisma	Intelligence	Luck	Fight	Qi	SocialContact	Medicine	Cooking	Building	Farming	Mining	Art	Manual	DouFa	DanQi	Fabao	FightSkill	Barrier	F1	F2	F3	F4	F5	F6	IsCreat
+ID	种族	阶段 0童年 1成年 2重大事件 	性别 0均可 1男 2女	名字	描述	触发开始年份	感知	体质	魅力	悟性	运气	战斗	气感	社交 （所有技能等级后面可以附加,X。X为热爱程度 1为热爱 2为痴迷）	医术	厨艺	建筑	农事	采掘	艺术	制造	斗法	丹器	御物	术法	护体	特性1	特性2	特性3	特性4	特性5	特性6
+1971881312	Human	2	2	手办狂魔	丹朱发现这个文明纪元的早期人类对超自然现象有着特别的信仰，从而萌生了使用传说来传播前纪元知识的想法，她将自己与苍玄的种种行为加工成具有神秘色彩的故事流传了出去，在无意识中促成了神州神话的诞生。为了能让故事更深入人心，丹朱还仔细地为故事中登场的角色设计了形象，并用黄土捏成了泥人。然而不知为何，她所创造的形象大多都是端庄美丽的少女——据苍玄所说，这可能是受到了前文明纪元某种亚文化的影响。	0	0	0	0	0	0	0,0	0,0	0,0	0,0	0,0	20,0	20,0	20,0	0,0	20,0	0,0	0,0	0,0	0,0	0,0							2

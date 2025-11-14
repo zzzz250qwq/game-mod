@@ -1,0 +1,480 @@
+﻿<Esotericas><List>
+
+	<Esoterica Name="TG_Esoterica_a1">
+		<DisplayName>玉石淬体诀</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_a5.png</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>2</Difficulty>
+		<Desc>利用鸿蒙之气的强大元气不断的改造着你体内经脉、内脏以及肌肉的坚硬程度，以一种淬炼的方式在短时间内，将你的躯体锻造的如精铁钢筋一般刀枪不入。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]提高根骨。\n从根本提高灵气最大值。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_a1</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="TG_Esoterica_a2">
+		<DisplayName>万衍真经</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_a1.png</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>3</Difficulty>
+		<Desc>万衍真经，是一种分化精神力的秘技，据说修炼到巅峰，可以将精神力分化出万千多条。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]提高神识。\n提高灵气吸收速度。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_a2</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="TG_Esoterica_a3">
+		<DisplayName>断浪分涛诀</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_a6.png</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>2</Difficulty>
+		<Desc>以先天真水补气脉之元，抵至真形之境。修大成可以气断浪涛。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高气感。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_a3</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="TG_Esoterica_a4">
+		<DisplayName>大日涅槃</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_a2.png</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>3</Difficulty>
+		<Desc>是一种由内而外锻体的法门，修炼有成的话，将会达到肉身不灭的程度，想要达到不死不灭的境界，必须内在不灭，才能外在不灭。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]提高根骨，神识。\n提高灵气吸收率。\n增加寿命。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_a4</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="TG_Esoterica_a5">
+		<DisplayName>血魔降临</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_a4.png</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>3</Difficulty>
+		<Desc>独一无二的禁法血魔降临，以自己精血为引，召唤远古血魔之魂降临己身，获得不可思议的力量！</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]习得神通：血魔降临。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_a5</Modifier>
+		<Magics>
+			<li>TG_Magic_1</li>
+		</Magics>	
+	</Esoterica>
+
+	<Esoterica Name="TG_Esoterica_a6">
+		<DisplayName>鸿蒙之气</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_a3.png</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc>天地混沌之初的一丝精气。</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高灵气最大值。\n提高悟性，神识，机缘。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_a6</Modifier>	
+	</Esoterica>
+
+
+
+
+	<Esoterica Name="TG_Esoterica_b1">
+		<DisplayName>不动明王</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_b3.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>在多种地火淬炼下，形成百丈四头八臂之躯，化身不动明王。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高神识，机缘。\n提高术法威力。\n减少术法消耗。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_b1</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="TG_Esoterica_b2">
+		<DisplayName>佛魔眼</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_b7.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc>一念皆空，佛魔眼现。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高神识。\n大幅提高术法威力。\n大幅提高法宝威力。\n消除地图迷雾。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_b2</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="TG_Esoterica_b3">
+		<DisplayName>太魔战诀</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_b5.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>5</Difficulty>
+		<Desc>太魔之主所创的魔修法典，此法典可彻底掌握入魔的力量，使得魔修不再因入魔之力而备受煎熬，而且太魔战诀更能够将天地元力灌体，从而将其转化成太魔战气。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>Fabao</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高法宝威力。\n提高最大灵气值。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_b3</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="TG_Esoterica_b4">
+		<DisplayName>九霄紫玄翼</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_b1.png</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>3</Difficulty>
+		<Desc>九天玄雷所化的雷翼，一念千里。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>Fabao</Type>
+		<EffectDesc>[size=10][color=#D06508]提高移动速度。\n提高历练速度。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_b4</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="TG_Esoterica_b5">
+		<DisplayName>虚空仙经</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_b2.png</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>4</Difficulty>
+		<Desc>虚空仙经中蕴含着真正的虚空法则，习得后可以增加自身的领悟能力。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]提高灵气吸收速度。\n提高修炼速度。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_b5</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="TG_Esoterica_b6">
+		<DisplayName>杀戮黄泉指</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_b6.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc>杀戮黄泉指乃上古苍龙道人所创，上通九天，下入九幽的滔天黄泉所凝聚的一指，威力惊天。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]习得秘术：杀戮黄泉指。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_b6</Modifier>
+		<Skills>
+			<li>TG_DamageSkill_1</li>
+		</Skills>	
+	</Esoterica>
+
+	<Esoterica Name="TG_Esoterica_b7">
+		<DisplayName>鸿蒙诀</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_b4.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>此功法既可以修炼肉身，也可修炼神魂。修炼此功法，破天可期。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高根骨，机缘，悟性。\n巨幅提升神识。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_b7</Modifier>	
+	</Esoterica>
+
+
+
+
+
+	<Esoterica Name="TG_Esoterica_c1">
+		<DisplayName>破灭真经</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_c2.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>破灭真经的力量，可以将一切事物都破灭成虚无的力量。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高术法威力。\n大幅增加术法消耗。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_c1</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="TG_Esoterica_c2">
+		<DisplayName>紫气道意</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_c5.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc>紫气化紫雾,紫雾下紫雨，使自身修炼速度大幅提高，自身灵气大幅提升。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高修炼速度。\n大幅提高灵气最大值。\n大幅提高灵气回复速度。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_c2</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="TG_Esoterica_c3">
+		<DisplayName>烛龙残翼</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_c1.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc>这烛龙残翼是有残缺的，并没能完全挥出烛龙九婴的强度。或许可以通过机缘使其完整。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>Fabao</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高历练速度。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_c3</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="TG_Esoterica_c4">
+		<DisplayName>吞天魔经</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_c9.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>吞天魔典主要的作用，其实就是增强魔修天赋吞噬之力，据说修炼到圆满的话，连天都能够吞下。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>Fabao</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高修炼速度。\n大幅提高法宝威力。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_c4</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="TG_Esoterica_c5">
+		<DisplayName>屠道霸术</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_c8.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc>非常霸道的战斗经。威力巨大，但由于局限性大，所以比较少人去练。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>Fabao</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高法宝威力。\n大幅提高法宝回灵速度。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_c5</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="TG_Esoterica_c6">
+		<DisplayName>众妙之门</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_c7.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc>道，可道也，非恒道也；名，可名也，非恒名也。无名，万物之始也；有名，万物之母也。故常恒无欲也，以观其妙；恒有欲也，以观其所徼。两者同出，异名同谓，玄之又玄，众妙之门。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]巨幅提高机缘，悟性。\n大幅提高修炼速度。\n大幅提高灵气最大值。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_c6</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="TG_Esoterica_c7">
+		<DisplayName>净莲之力</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_c4.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc>由涅槃而生的莲花火，吞噬万物，威力无穷。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高术法威力。\n提高灵气恢复速度。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_c7</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="TG_Esoterica_c8">
+		<DisplayName>涅槃重生</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_c3.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>6</Difficulty>
+		<Desc>涅槃重生，先死而后生。能量越强，威力越大。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高寿命。\n大幅提高术法威力。\n大幅提高灵气恢复速度。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_c8</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="TG_Esoterica_c9">
+		<DisplayName>盘古虚影</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_c6.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>10</Difficulty>
+		<Desc>盘古的庞大虚影，赤裸着上半身，全身如琉璃般晶莹剔透。所逸散出来的恐怖气势，仿若无数山岳碾压下来般。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]巨幅提高灵气最大值。\n大幅提高修炼速度。\n大幅提高悟性，神识。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_b7</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="TG_Esoterica_c10">
+		<DisplayName>佛魔交融</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_c10.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>10</Difficulty>
+		<Desc>佛前九叩天，魔前十绝地。九天十地，佛魔无双。</Desc>
+		<GLevel>Dan2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高法宝威力。\n大幅提高术法威力。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_c10</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="TG_Esoterica_d1">
+		<DisplayName>六道轮回之体</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_d6.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>12</Difficulty>
+		<Desc>通悟生死，贯穿六道，身体已经成为六道之体。</Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高灵气最大值。\n大幅提高极限温度。\n从此不会感到疼痛。\n不用进食。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_d1</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="TG_Esoterica_d2">
+		<DisplayName>神魂剑意</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_d1.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>12</Difficulty>
+		<Desc>修炼神魂，并且以神魂为媒介，衍生出神魂剑意的秘法。</Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>Fabao</Type>
+		<EffectDesc>[size=10][color=#D06508]巨幅提高悟性。\n增加灵气化为护盾的速率。\n提高术法威力。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_d2</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="TG_Esoterica_d3">
+		<DisplayName>命运时空杀</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_d5.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>10</Difficulty>
+		<Desc>由时空神通和天算之术内的命运之力所结合而成的，使身在其中的修士寿命流逝如光。</Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>Fabao</Type>
+		<EffectDesc>[size=10][color=#D06508]习得秘术：命运时空杀。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_d3</Modifier>
+		<Skills>
+			<li>TG_DamageSkill_2</li>
+		</Skills>	
+	</Esoterica>
+
+	<Esoterica Name="TG_Esoterica_d4">
+		<DisplayName>天地鸿蒙一线天</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_d4.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>12</Difficulty>
+		<Desc>鸿蒙兵决，乃是众多神通地集大成者，融合了许多强大的神通，威力无穷。可以巨幅提高法宝威力。</Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]习得秘术：天地鸿蒙一线天。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_d4</Modifier>
+		<Skills>
+			<li>TG_Fabao_1</li>
+		</Skills>		
+	</Esoterica>
+
+	<Esoterica Name="TG_Esoterica_d5">
+		<DisplayName>七情无欲</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_d3.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>10</Difficulty>
+		<Desc>七情圣主所传下的功法大成，可以无视情绪。</Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]心境值加满。\n提高心境最大值。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_d5</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="TG_Esoterica_d6">
+		<DisplayName>天地浩然经</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_d2.png</Icon>
+		<StarLevel>1</StarLevel>
+		<Difficulty>8</Difficulty>
+		<Desc>集天地正气，使体内孕养着天地浩然气，这股天地浩然气是邪魅的克星。</Desc>
+		<GLevel>God</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高修炼速度。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_d6</Modifier>	
+	</Esoterica>
+
+
+
+
+
+	<Esoterica Name="TG_Esoterica_e1">
+		<DisplayName>乾坤逍遥</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_e1.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>12</Difficulty>
+		<Desc>乾坤大能者，一念行逍遥。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>Fabao</Type>
+		<EffectDesc>[size=10][color=#D06508]历练速度巨幅提高。\n移动速度巨幅提高。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_e1</Modifier>	
+	</Esoterica>
+
+
+	<Esoterica Name="TG_Esoterica_e2">
+		<DisplayName>法相之力</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_e2.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>12</Difficulty>
+		<Desc>宇宙法相衍生的法相之火的力量，可化万物为灰烬。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>Skill</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高术法威力。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_e2</Modifier>	
+	</Esoterica>
+
+
+	<Esoterica Name="TG_Esoterica_e3">
+		<DisplayName>逆转星光</DisplayName>
+		<Hide>1</Hide>
+		<Icon>Spr\Ui\TG_e3.png</Icon>
+		<StarLevel>2</StarLevel>
+		<Difficulty>12</Difficulty>
+		<Desc>逆转星光大能者，可以使时光逆转，恢复自身的灵气。</Desc>
+		<GLevel>God2</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]大幅提高灵气最大值。\n从根本上提升灵气最大值。[/color][/size]</EffectDesc>
+		<Modifier>TG_Esoterica_e3</Modifier>	
+	</Esoterica>
+
+
+
+	
+
+</List></Esotericas>

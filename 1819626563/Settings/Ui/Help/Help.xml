@@ -1,0 +1,19 @@
+﻿<Helps><List>
+	<Help Name="888556">
+		<Title>神器锻铁台说明</Title>
+		<Text>神器锻铁台说明</Text>
+	</Help>
+
+	<Help Name="888556_1" Root="888556">   
+		<Title>神器锻铁台</Title>  <!--需要一张概括性的图-->
+		<Text>    
+		<![CDATA[[img]ui/Help/002[/img]
+		   
+		  功能和介绍及使用方法：
+                   无
+               
+		]]>
+		</Text>
+	</Help>
+	
+</List></Helps>

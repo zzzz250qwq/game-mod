@@ -1,0 +1,82 @@
+﻿<ThingDefs><List>
+	
+<ThingDef Type="Item" Name="Item_TGSJ" >
+	<ThingName>太幽圣剑</ThingName>
+	<TexPath>Spr\Object\TGSJ.png</TexPath>
+	<TexScale>0.8</TexScale>
+	<Desc>[size=11]            【尚未认主的神器】            [/size][size=12][color=#FF9C0A]传说中曾经太古仙人所使用的佩剑，由血仙剑，赤练剑，雷火剑三把神剑熔锻而成，威力无法想象，乃是最顶级的神兵利器。[/color][/size]
+	</Desc>
+	<Rate>12</Rate>
+	<BindWeather>LingRarefiedWave</BindWeather>
+	<MaxStack>1</MaxStack>
+	<MaxHitPoints>1000</MaxHitPoints>
+	<Beauty>100</Beauty>
+	<ElementKind>None</ElementKind>
+	<Flammability>
+	</Flammability>
+	<Item Lable="TreasureFabao" Kind="Equipment">
+		<FabaoSuffix>圣剑</FabaoSuffix>
+		<PhysicalLables>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Rot</li>
+				<li>Heavy2</li>
+				<li>Hard2</li>
+				<li>HighDensity2</li>
+				<li>Rough2</li>
+				<li>GreatThing_Rot</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Fly</li>
+				<li>Sharp</li>
+				<li>Sharp</li>
+				<li>Sharp</li>
+				<li>GreatThing_Knock</li>
+		</PhysicalLables>
+		<NotRandom>1</NotRandom>
+		<Equip>
+			<ToolModifier></ToolModifier>
+		</Equip>
+	</Item>
+	<Ling>
+		<AddionLing>100</AddionLing>
+		<AddionRadius>5</AddionRadius>
+		<AddionFailing>0.8</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		
+		<Attenuation>0.1</Attenuation>
+		<Absorption>0.4</Absorption>
+		<Accommodate>5</Accommodate>
+	</Ling>
+	<Element>
+		<Kind>None</Kind>
+		<Value>5</Value>         
+		<Radius>2</Radius>
+		<Failing>1</Failing>
+		<FailRadius>1</FailRadius>
+	</Element>
+	<Light>
+		<Value>60</Value>
+		<Failing>0.8</Failing>
+		<FailRadius>1</FailRadius>
+		<Radius>1</Radius>
+		<Color>#E50698</Color>
+	</Light>
+	<StoryBnts>
+		<li Name="认主" Desc="尝试成为神器的主人" Story="Story_TG_TGSJ" Cost="30" Icon="res/Sprs/ui/icon_hand" Appoint="2"/>
+	</StoryBnts>
+	</ThingDef>
+
+
+
+
+
+
+
+
+
+
+
+
+	
+</List></ThingDefs>
